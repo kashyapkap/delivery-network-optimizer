@@ -10,6 +10,9 @@ ROOT = Path(__file__).resolve().parents[1]
 START, END = "2017-09-01", "2018-09-01"  # the last twelve complete months
 
 
+REGION = {s: r for r, states in {"São Paulo": "SP", "Rio de Janeiro": "RJ", "Minas Gerais": "MG", "South": "PR SC RS", "Northeast": "BA PE CE MA PB RN AL SE PI"}.items() for s in states.split()}
+
+
 def haversine(lat1, lon1, lat2, lon2):
     """Straight-line distance in km."""
     lat1, lon1, lat2, lon2 = (np.radians(np.asarray(x, float)) for x in (lat1, lon1, lat2, lon2))
@@ -31,9 +34,20 @@ def locate(geo, zips):
     return out
 
 
+def lateness(orders, customers, reviews):
+    """Real late deliveries: how many, where, and what customers scored them."""
+    o = orders[orders.order_status == "delivered"].dropna(subset=["order_delivered_carrier_date", "order_delivered_customer_date"]).merge(customers[["customer_id", "customer_state"]], on="customer_id")
+    o["late"] = o.order_delivered_customer_date.dt.normalize() > o.order_estimated_delivery_date
+    o["score"] = o.order_id.map(reviews.groupby("order_id").review_score.mean())
+    o["region"] = o.customer_state.map(REGION).fillna("Other")
+    o["days"] = pd.cut((o.order_delivered_customer_date - o.order_delivered_carrier_date).dt.total_seconds() / 86400, [-1, 7, 14, 21, 999], labels=["7 or less", "8 to 14", "15 to 21", "over 21"]).astype(str)
+    return {"delivered": len(o), "late": float(o.late.mean()), "score on time": float(o.score[~o.late].mean()), "score late": float(o.score[o.late].mean()), "late by region": o.groupby("region").late.mean().to_dict(),
+            "by days in transit": {k: {"orders": len(g), "late": float(g.late.mean()), "score": float(g.score.mean())} for k, g in o.groupby("days")}}
+
+
 def main(raw=ROOT / "raw"):
     read = lambda name, **k: pd.read_csv(Path(raw) / f"olist_{name}_dataset.csv", **k)
-    orders = read("orders", parse_dates=["order_purchase_timestamp", "order_delivered_carrier_date", "order_delivered_customer_date"])
+    orders = read("orders", parse_dates=["order_purchase_timestamp", "order_delivered_carrier_date", "order_delivered_customer_date", "order_estimated_delivery_date"])
     items = read("order_items")
     products = read("products")
     customers = read("customers", dtype={"customer_zip_code_prefix": str})
@@ -45,6 +59,8 @@ def main(raw=ROOT / "raw"):
     keep = orders.order_status.isin(["delivered", "shipped"]) & orders.order_purchase_timestamp.between(START, END, inclusive="left")
     quality["orders_not_shipped_or_outside_year"] = int((~keep).sum())
     orders = orders[keep]
+    late = lateness(orders, customers, read("order_reviews", usecols=["order_id", "review_score"]))
+    json.dump(late, open(ROOT / "outputs/lateness.json", "w"), indent=1)
     # billable weight: the larger of real weight and size weight, as parcel carriers charge
     products["kg"] = products.product_weight_g / 1000
     products["litres"] = products.product_length_cm * products.product_height_cm * products.product_width_cm / 1000

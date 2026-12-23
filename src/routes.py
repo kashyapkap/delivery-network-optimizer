@@ -1,5 +1,6 @@
 """Plan van routes: which van visits which stops, and in what order."""
 import json
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -54,20 +55,54 @@ def calibrate(ship, cand, per_area=90, cities=8):
     return m
 
 
-class Roads:
-    def __init__(self, path=ROOT / "data/local_roads.json"):
-        self.t = json.loads(Path(path).read_text())
+def city_factors(ship, cand, reach_km=50, size=130, tries=2, fewest=250):
+    """Some cities have harder roads than the average curve says: Rio has a bay and mountains.
 
-    def matrix(self, lat, lng):
-        """Estimated road km and free-flow hours between all points."""
+    Plan vans for random customers around each city, drive those routes on the real map, and keep the ratio.
+    """
+    from costs import Costs
+    from distances import ask
+    rng, roads, out = np.random.default_rng(17), Roads(cities=False), {}
+    for w, c in cand.iterrows():
+        near = ship[haversine(c.lat, c.lng, ship.to_lat, ship.to_lng) < reach_km]
+        if len(near) < fewest:  # too few orders for own vans
+            continue
+        est, real = np.zeros(2), np.zeros(2)
+        for _ in range(tries if len(near) >= 2000 else 1):
+            p = near.iloc[rng.choice(len(near), min(size, len(near)), replace=False)]
+            lat, lng = np.r_[c.lat, p.to_lat], np.r_[c.lng, p.to_lng]
+            km, hours = roads.matrix(lat, lng)
+            for r in plan(km, hours, p.kg.to_numpy(), p.litres.to_numpy(), Costs(), 2)[2]:
+                loop = np.array([*r, 0])
+                leg = ask("/route/v1/driving/" + ";".join(f"{lng[i]:.5f},{lat[i]:.5f}" for i in loop) + "?overview=false&continue_straight=false")["routes"][0]
+                est += km[loop[:-1], loop[1:]].sum(), hours[loop[:-1], loop[1:]].sum()
+                real += leg["distance"] / 1000, leg["duration"] / 3600
+        out[str(w)] = {"city": c.to_city, "km": real[0] / est[0], "hours": real[1] / est[1], "sample_km": real[0]}
+        print(c.to_city, len(near), {k: round(v, 3) for k, v in out[str(w)].items() if k != "city"}, flush=True)
+    return out
+
+
+class Roads:
+    def __init__(self, path=ROOT / "data/local_roads.json", cities=True):
+        self.t = json.loads(Path(path).read_text(encoding="utf-8"))
+        self.city = self.t.get("cities", {}) if cities else {}
+
+    def matrix(self, lat, lng, w=None):
+        """Estimated road km and free-flow hours between all points. w: the candidate city, for its own correction."""
         lat, lng = np.asarray(lat, float), np.asarray(lng, float)
         line = haversine(lat[:, None], lng[:, None], lat, lng)
         x, last = self.t["line"], self.t["line"][-1]
         scale = np.maximum(line / last, 1)
-        out = [np.interp(line, x, self.t[k]) * scale for k in ("km", "hours")]
+        own = self.city.get(str(w), {})
+        out = [np.interp(line, x, self.t[k]) * scale * own.get(k, 1) for k in ("km", "hours")]
         for m in out:
             np.fill_diagonal(m, 0)
         return tuple(out)
+
+    def one_way(self, lat, lng, to_lat, to_lng, w=None):
+        """Estimated free-flow hours from one place to many."""
+        line, x = haversine(lat, lng, to_lat, to_lng), self.t["line"]
+        return np.interp(line, x, self.t["hours"]) * np.maximum(line / x[-1], 1) * self.city.get(str(w), {}).get("hours", 1)
 
 
 def travel_times(hours, c):
@@ -77,7 +112,7 @@ def travel_times(hours, c):
     return t
 
 
-def plan(km, hours, kg, litres, c, seconds=0):
+def plan(km, hours, kg, litres, c, seconds=0, spare=1):
     """Cheapest set of vans and routes found. Point 0 is the warehouse. Returns cost, km, routes."""
     n = len(km)
     if n < 2:
@@ -86,7 +121,7 @@ def plan(km, hours, kg, litres, c, seconds=0):
     cost = np.rint(km * c.van_km * 100).astype(int)
     mins = np.ceil(t * 600).astype(int)
     vans = int(max(np.sum(kg) / c.van_kg, np.sum(litres) / c.van_litres, (t[1:, 0].mean() + np.partition(t[:, 1:] + np.eye(n)[:, 1:] * 99, 1, axis=0)[0].sum()) / c.shift_hours) * 2.0) + 4
-    vans = min(vans, n - 1)
+    vans = min(vans * spare, n - 1)
     mgr = pywrapcp.RoutingIndexManager(n, vans, 0)
     m = pywrapcp.RoutingModel(mgr)
     m.SetArcCostEvaluatorOfAllVehicles(m.RegisterTransitMatrix(cost.tolist()))
@@ -101,10 +136,10 @@ def plan(km, hours, kg, litres, c, seconds=0):
         p.local_search_metaheuristic = E.LocalSearchMetaheuristic.GUIDED_LOCAL_SEARCH
         p.time_limit.FromMilliseconds(int(seconds * 1000))
     else:
-        p.time_limit.FromMilliseconds(4000)
+        p.time_limit.FromMilliseconds(4000 * spare)
     s = m.SolveWithParameters(p)
-    if s is None:
-        return None
+    if s is None:  # spread-out days can need more vans, and busy ones more time
+        return plan(km, hours, kg, litres, c, seconds, spare * 3) if spare < 27 else None
     routes = []
     for v in range(vans):
         i, r = m.Start(v), []
@@ -142,6 +177,9 @@ def dispatch_day(ordered, per_week):
 
 
 if __name__ == "__main__":
-    ship, cand = pd.read_parquet(ROOT / "data/shipments.parquet"), pd.read_csv(ROOT / "data/candidates.csv")
-    m = calibrate(ship, cand); m["detour"], m["kmh"] = m.km / m.line, m.km / m.hours
-    print(m.round(2).to_string())
+    ship, cand, path = pd.read_parquet(ROOT / "data/shipments.parquet"), pd.read_csv(ROOT / "data/candidates.csv"), ROOT / "data/local_roads.json"
+    if "cities" not in sys.argv:
+        m = calibrate(ship, cand); m["detour"], m["kmh"] = m.km / m.line, m.km / m.hours
+        print(m.round(2).to_string())
+    curve = json.loads(path.read_text(encoding="utf-8"))
+    path.write_text(json.dumps({**curve, "cities": city_factors(ship, cand)}, indent=1), encoding="utf-8")

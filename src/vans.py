@@ -40,7 +40,7 @@ def price(job):
         day = o[leaves.isin(group)]
         if day.empty:
             continue
-        k, h = _r.matrix(np.r_[here.lat, day.lat], np.r_[here.lng, day.lng])
+        k, h = _r.matrix(np.r_[here.lat, day.lat], np.r_[here.lng, day.lng], w)
         r = plan(k, h, day.kg.to_numpy(), day.litres.to_numpy(), c, seconds)
         if r is None:
             return None
@@ -52,13 +52,20 @@ def price(job):
             "km_per_order": km / stops, "stops_per_van": stops / vans, "vans_per_day": vans / count}
 
 
+def too_far(d, roads, c, w):
+    """Areas with a customer no van could reach and return from in one shift. They stay with the parcel carrier."""
+    here, o = d.cand.loc[w], d.orders
+    hours = roads.one_way(here.lat, here.lng, o.lat, o.lng, w)
+    return np.unique(o.zone[2 * hours * c.traffic + c.stop_minutes / 60 > c.shift_hours])
+
+
 def jobs(d, c, count, seconds=0):
     """Options worth pricing: skip those that lose to the parcel carrier even with full vans."""
-    u, out = unit_costs(d, c), []
+    u, out, roads = unit_costs(d, c), [], Roads()
     for w in range(len(d.cand)):
-        seen = set()
+        seen, skip = set(), too_far(d, roads, c, w)
         for radius in RADII:
-            zones = np.flatnonzero((d.km[w] <= radius) & (d.count > 0))
+            zones = np.setdiff1d(np.flatnonzero((d.km[w] <= radius) & (d.count > 0)), skip)
             if len(zones) == 0 or len(zones) in seen:
                 continue
             seen.add(len(zones))
@@ -74,7 +81,10 @@ def jobs(d, c, count, seconds=0):
 def options(c, pool, d, count=None):
     todo = jobs(d, c, count or max(4, int(round(8 / np.sqrt(c.volume)))))
     todo.sort(key=lambda j: -d.count[j[1]].sum())
-    return [o for o in pool.imap_unordered(price, todo) if o]
+    out = [o for o in pool.imap_unordered(price, todo) if o]
+    if len(out) < len(todo):
+        print(f"warning: {len(todo) - len(out)} van options could not be planned", flush=True)
+    return out
 
 
 if __name__ == "__main__":

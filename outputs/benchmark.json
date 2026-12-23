@@ -1,0 +1,162 @@
+{
+ "sites": [
+  {
+   "volume": 5,
+   "size": {
+    "gap": 0.0,
+    "variables": 45295,
+    "yes or no choices": 245,
+    "rules": 50689
+   },
+   "one solve seconds": 0.581092800013721,
+   "exact": {
+    "total": 14337236.684016911,
+    "above best": 0.0,
+    "cities": [],
+    "seconds": 1.5795861999504268
+   },
+   "add one city at a time": {
+    "total": 14337236.684016911,
+    "above best": 0.0,
+    "cities": [],
+    "seconds": 0.0019396999850869179
+   },
+   "swap cities": {
+    "total": 14337236.684016911,
+    "above best": 0.0,
+    "cities": [],
+    "seconds": 0.053830499993637204,
+    "worst start above best": 0.0
+   }
+  },
+  {
+   "volume": 7,
+   "size": {
+    "gap": 0.0,
+    "variables": 45330,
+    "yes or no choices": 280,
+    "rules": 50961
+   },
+   "one solve seconds": 0.32079740008339286,
+   "exact": {
+    "total": 19580731.44997593,
+    "above best": 0.0,
+    "cities": [
+     "S\u00e3o Paulo",
+     "Rio de Janeiro",
+     "Feira de Santana"
+    ],
+    "seconds": 2.108599300030619
+   },
+   "add one city at a time": {
+    "total": 19580731.44997593,
+    "above best": 0.0,
+    "cities": [
+     "S\u00e3o Paulo",
+     "Rio de Janeiro",
+     "Feira de Santana"
+    ],
+    "seconds": 0.011823999928310513
+   },
+   "swap cities": {
+    "total": 19580731.44997593,
+    "above best": 0.0,
+    "cities": [
+     "S\u00e3o Paulo",
+     "Rio de Janeiro",
+     "Feira de Santana"
+    ],
+    "seconds": 0.05312259995844215,
+    "worst start above best": 0.0
+   }
+  },
+  {
+   "volume": 10,
+   "size": {
+    "gap": 0.0,
+    "variables": 45370,
+    "yes or no choices": 320,
+    "rules": 51226
+   },
+   "one solve seconds": 0.3342005000449717,
+   "exact": {
+    "total": 27262860.833544746,
+    "above best": 2.220446049250313e-16,
+    "cities": [
+     "S\u00e3o Paulo",
+     "Rio de Janeiro",
+     "Salvador"
+    ],
+    "seconds": 2.098705400014296
+   },
+   "add one city at a time": {
+    "total": 27262860.833544742,
+    "above best": 0.0,
+    "cities": [
+     "S\u00e3o Paulo",
+     "Rio de Janeiro",
+     "Salvador"
+    ],
+    "seconds": 0.012311600032262504
+   },
+   "swap cities": {
+    "total": 27262860.833544742,
+    "above best": 0.0,
+    "cities": [
+     "S\u00e3o Paulo",
+     "Rio de Janeiro",
+     "Salvador"
+    ],
+    "seconds": 0.05433610000181943,
+    "worst start above best": 0.0
+   }
+  }
+ ],
+ "routes": {
+  "days": 12,
+  "stops": [
+   420,
+   541,
+   211,
+   300,
+   222,
+   453,
+   948,
+   920,
+   518,
+   998,
+   976,
+   528
+  ],
+  "methods": {
+   "nearest stop": {
+    "cost": 95868.27811216966,
+    "km": 25468.278112169668,
+    "vans": 176,
+    "seconds": 0.15610100831448412,
+    "above best": 0.06130486845133598
+   },
+   "savings method": {
+    "cost": 91278.66740754712,
+    "km": 22478.667407547113,
+    "vans": 172,
+    "seconds": 2.543456450007701,
+    "above best": 0.010495817939204954
+   },
+   "savings, then 8 s of search": {
+    "cost": 90669.28179049888,
+    "km": 22269.281790498888,
+    "vans": 171,
+    "seconds": 8.052982358339554,
+    "above best": 0.003749645640367838
+   },
+   "savings, then 30 s of search": {
+    "cost": 90330.57414695682,
+    "km": 21930.57414695681,
+    "vans": 171,
+    "seconds": 30.0535620416728,
+    "above best": 0.0
+   }
+  }
+ }
+}

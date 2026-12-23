@@ -85,26 +85,26 @@
    "3": {
     "cities": [
      "Rio de Janeiro",
-     "Belo Horizonte",
+     "Vit\u00f3ria",
      "Jo\u00e3o Pessoa"
     ],
     "sites": [
      1,
-     2,
+     17,
      27
     ],
-    "total": 3861220.5510473177,
+    "total": 3846041.1629358307,
     "cost": {
-     "sites": 1037400.0,
-     "goods in": 127242.82264949277,
-     "handling": 74181.0,
-     "extra stock": 214331.01144775574,
+     "sites": 1003800.0,
+     "goods in": 104359.54025832046,
+     "handling": 53298.0,
+     "extra stock": 188183.46584193964,
      "own vans": 0.0,
-     "parcel from warehouse": 691772.1845136773,
-     "direct from sellers": 1716293.5324363918
+     "parcel from warehouse": 502687.62553844263,
+     "direct from sellers": 1993712.531297128
     },
     "van_share": 0.0,
-    "direct_share": 0.6702187249933316,
+    "direct_share": 0.7630568151507069,
     "vans": []
    }
   },
@@ -181,13 +181,13 @@
    "sites": [
     0
    ],
-   "total": 3451897.0111351945,
+   "total": 3451179.646153904,
    "cost": {
     "sites": 382200.0,
     "goods in": 199437.0189545016,
     "handling": 224940.0,
     "extra stock": 0.0,
-    "own vans": 213459.82390133326,
+    "own vans": 212742.45892004273,
     "parcel from warehouse": 2431860.1682793596,
     "direct from sellers": 0.0
    },
@@ -199,10 +199,10 @@
      "w": 0,
      "per_week": 2,
      "reach_km": 23.641799926757812,
-     "per_order": 16.63107315164264,
+     "per_order": 16.57518184028381,
      "stops_per_van": 32.05882352941177,
      "vans_per_day": 2.8333333333333335,
-     "km_per_order": 4.154008931459154
+     "km_per_order": 4.098117620100326
     }
    ]
   },
@@ -214,13 +214,13 @@
     "sites": [
      0
     ],
-    "total": 3451897.0111351945,
+    "total": 3451179.646153904,
     "cost": {
      "sites": 382200.0,
      "goods in": 199437.0189545016,
      "handling": 224940.0,
      "extra stock": 0.0,
-     "own vans": 213459.82390133326,
+     "own vans": 212742.45892004273,
      "parcel from warehouse": 2431860.1682793596,
      "direct from sellers": 0.0
     },
@@ -232,30 +232,30 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 23.641799926757812,
-      "per_order": 16.63107315164264,
+      "per_order": 16.57518184028381,
       "stops_per_van": 32.05882352941177,
       "vans_per_day": 2.8333333333333335,
-      "km_per_order": 4.154008931459154
+      "km_per_order": 4.098117620100326
      }
     ]
    },
    "2": {
     "cities": [
      "S\u00e3o Paulo",
-     "Rio de Janeiro"
+     "Jo\u00e3o Pessoa"
     ],
     "sites": [
      0,
-     1
+     27
     ],
-    "total": 3730639.662452457,
+    "total": 3707192.961614554,
     "cost": {
-     "sites": 741000.0,
-     "goods in": 224525.02349953743,
+     "sites": 696600.0,
+     "goods in": 254804.025343756,
      "handling": 224940.0,
-     "extra stock": 102286.8182746817,
-     "own vans": 213459.82390133326,
-     "parcel from warehouse": 2224427.9967769044,
+     "extra stock": 72341.65468278997,
+     "own vans": 212742.45892004273,
+     "parcel from warehouse": 2245764.822667965,
      "direct from sellers": 0.0
     },
     "van_share": 0.17117898106161644,
@@ -266,10 +266,10 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 23.641799926757812,
-      "per_order": 16.63107315164264,
+      "per_order": 16.57518184028381,
       "stops_per_van": 32.05882352941177,
       "vans_per_day": 2.8333333333333335,
-      "km_per_order": 4.154008931459154
+      "km_per_order": 4.098117620100326
      }
     ]
    },
@@ -277,21 +277,21 @@
     "cities": [
      "S\u00e3o Paulo",
      "Rio de Janeiro",
-     "Feira de Santana"
+     "Jo\u00e3o Pessoa"
     ],
     "sites": [
      0,
      1,
-     43
+     27
     ],
-    "total": 3993992.289277528,
+    "total": 3991695.6938626803,
     "cost": {
-     "sites": 1099800.0,
-     "goods in": 257769.65868964518,
+     "sites": 1055400.0,
+     "goods in": 272064.8320249262,
      "handling": 224940.0,
-     "extra stock": 165747.44541375627,
-     "own vans": 213459.82390133326,
-     "parcel from warehouse": 2032275.3612727933,
+     "extra stock": 163342.77685609373,
+     "own vans": 212742.45892004273,
+     "parcel from warehouse": 2063205.6260616179,
      "direct from sellers": 0.0
     },
     "van_share": 0.17117898106161644,
@@ -302,10 +302,10 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 23.641799926757812,
-      "per_order": 16.63107315164264,
+      "per_order": 16.57518184028381,
       "stops_per_van": 32.05882352941177,
       "vans_per_day": 2.8333333333333335,
-      "km_per_order": 4.154008931459154
+      "km_per_order": 4.098117620100326
      }
     ]
    }
@@ -380,13 +380,13 @@
    "sites": [
     0
    ],
-   "total": 3451897.0111351945,
+   "total": 3451179.646153904,
    "cost": {
     "sites": 382200.0,
     "goods in": 199437.0189545016,
     "handling": 224940.0,
     "extra stock": 0.0,
-    "own vans": 213459.82390133326,
+    "own vans": 212742.45892004273,
     "parcel from warehouse": 2431860.1682793596,
     "direct from sellers": 0.0
    },
@@ -398,10 +398,10 @@
      "w": 0,
      "per_week": 2,
      "reach_km": 23.641799926757812,
-     "per_order": 16.63107315164264,
+     "per_order": 16.57518184028381,
      "stops_per_van": 32.05882352941177,
      "vans_per_day": 2.8333333333333335,
-     "km_per_order": 4.154008931459154
+     "km_per_order": 4.098117620100326
     }
    ]
   },
@@ -412,13 +412,13 @@
    "sites": [
     0
    ],
-   "total": 3451897.0111351945,
+   "total": 3451179.646153904,
    "cost": {
     "sites": 382200.0,
     "goods in": 199437.0189545016,
     "handling": 224940.0,
     "extra stock": 0.0,
-    "own vans": 213459.82390133326,
+    "own vans": 212742.45892004273,
     "parcel from warehouse": 2431860.1682793596,
     "direct from sellers": 0.0
    },
@@ -430,10 +430,10 @@
      "w": 0,
      "per_week": 2,
      "reach_km": 23.641799926757812,
-     "per_order": 16.63107315164264,
+     "per_order": 16.57518184028381,
      "stops_per_van": 32.05882352941177,
      "vans_per_day": 2.8333333333333335,
-     "km_per_order": 4.154008931459154
+     "km_per_order": 4.098117620100326
     }
    ]
   },
@@ -486,13 +486,13 @@
     "sites": [
      1
     ],
-    "total": 5987420.3961277455,
+    "total": 6000297.43971216,
     "cost": {
      "sites": 358800.0,
      "goods in": 79987.28660132455,
      "handling": 60072.0,
      "extra stock": 155564.57977111492,
-     "own vans": 125269.18507442763,
+     "own vans": 138146.22865884198,
      "parcel from warehouse": 286588.0452339663,
      "direct from sellers": 4921139.2994469125
     },
@@ -504,10 +504,10 @@
       "w": 1,
       "per_week": 2,
       "reach_km": 22.803600311279297,
-      "per_order": 14.88111013001041,
-      "stops_per_van": 34.90909090909091,
-      "vans_per_day": 1.8333333333333333,
-      "km_per_order": 3.422776796677075
+      "per_order": 16.410813573157753,
+      "stops_per_van": 32.0,
+      "vans_per_day": 2.0,
+      "km_per_order": 3.9108135731577534
      }
     ]
    },
@@ -520,13 +520,13 @@
      1,
      43
     ],
-    "total": 6248725.26426898,
+    "total": 6261602.307853395,
     "cost": {
      "sites": 717600.0,
      "goods in": 195248.15539389272,
      "handling": 103098.0,
      "extra stock": 299769.3149679989,
-     "own vans": 125269.18507442763,
+     "own vans": 138146.22865884198,
      "parcel from warehouse": 821199.2313461141,
      "direct from sellers": 3986541.377486547
     },
@@ -538,10 +538,10 @@
       "w": 1,
       "per_week": 2,
       "reach_km": 22.803600311279297,
-      "per_order": 14.88111013001041,
-      "stops_per_van": 34.90909090909091,
-      "vans_per_day": 1.8333333333333333,
-      "km_per_order": 3.422776796677075
+      "per_order": 16.410813573157753,
+      "stops_per_van": 32.0,
+      "vans_per_day": 2.0,
+      "km_per_order": 3.9108135731577534
      }
     ]
    },
@@ -556,13 +556,13 @@
      1,
      43
     ],
-    "total": 6590303.407630023,
+    "total": 6601148.00244646,
     "cost": {
      "sites": 1099800.0,
      "goods in": 304405.2683290879,
      "handling": 238170.0,
      "extra stock": 478643.3749314456,
-     "own vans": 480820.41716474935,
+     "own vans": 491665.0119811866,
      "parcel from warehouse": 1236717.8960574148,
      "direct from sellers": 2751746.4511473253
     },
@@ -570,24 +570,24 @@
     "direct_share": 0.4705921579087757,
     "vans": [
      {
-      "city": "Rio de Janeiro",
-      "w": 1,
-      "per_week": 2,
-      "reach_km": 22.803600311279297,
-      "per_order": 14.88111013001041,
-      "stops_per_van": 34.90909090909091,
-      "vans_per_day": 1.8333333333333333,
-      "km_per_order": 3.422776796677075
-     },
-     {
       "city": "S\u00e3o Paulo",
       "w": 0,
       "per_week": 2,
       "reach_km": 23.641799926757812,
-      "per_order": 13.850846594870344,
+      "per_order": 13.771670561836563,
       "stops_per_van": 37.78787878787879,
       "vans_per_day": 5.5,
-      "km_per_order": 3.265441622937707
+      "km_per_order": 3.186265589903925
+     },
+     {
+      "city": "Rio de Janeiro",
+      "w": 1,
+      "per_week": 2,
+      "reach_km": 22.803600311279297,
+      "per_order": 16.410813573157753,
+      "stops_per_van": 32.0,
+      "vans_per_day": 2.0,
+      "km_per_order": 3.9108135731577534
      }
     ]
    }
@@ -665,13 +665,13 @@
    "sites": [
     0
    ],
-   "total": 6450225.6065580435,
+   "total": 6448193.157790067,
    "cost": {
     "sites": 382200.0,
     "goods in": 398874.0379090032,
     "handling": 449880.0,
     "extra stock": 0.0,
-    "own vans": 355551.2320903217,
+    "own vans": 353518.7833223446,
     "parcel from warehouse": 4863720.336558719,
     "direct from sellers": 0.0
    },
@@ -683,10 +683,10 @@
      "w": 0,
      "per_week": 2,
      "reach_km": 23.641799926757812,
-     "per_order": 13.850846594870344,
+     "per_order": 13.771670561836563,
      "stops_per_van": 37.78787878787879,
      "vans_per_day": 5.5,
-     "km_per_order": 3.265441622937707
+     "km_per_order": 3.186265589903925
     }
    ]
   },
@@ -698,13 +698,13 @@
     "sites": [
      0
     ],
-    "total": 6450225.6065580435,
+    "total": 6448193.157790067,
     "cost": {
      "sites": 382200.0,
      "goods in": 398874.0379090032,
      "handling": 449880.0,
      "extra stock": 0.0,
-     "own vans": 355551.2320903217,
+     "own vans": 353518.7833223446,
      "parcel from warehouse": 4863720.336558719,
      "direct from sellers": 0.0
     },
@@ -716,54 +716,44 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 23.641799926757812,
-      "per_order": 13.850846594870344,
+      "per_order": 13.771670561836563,
       "stops_per_van": 37.78787878787879,
       "vans_per_day": 5.5,
-      "km_per_order": 3.265441622937707
+      "km_per_order": 3.186265589903925
      }
     ]
    },
    "2": {
     "cities": [
      "S\u00e3o Paulo",
-     "Rio de Janeiro"
+     "Feira de Santana"
     ],
     "sites": [
      0,
-     1
+     43
     ],
-    "total": 6593616.641171228,
+    "total": 6601430.83414978,
     "cost": {
      "sites": 741000.0,
-     "goods in": 449050.04699907487,
+     "goods in": 479378.62646666256,
      "handling": 449880.0,
-     "extra stock": 204573.6365493634,
-     "own vans": 480820.41716474935,
-     "parcel from warehouse": 4268292.54045804,
+     "extra stock": 151990.27339845846,
+     "own vans": 353518.7833223446,
+     "parcel from warehouse": 4425663.150962315,
      "direct from sellers": 0.0
     },
-    "van_share": 0.2273139503867698,
+    "van_share": 0.17117898106161644,
     "direct_share": 0.0,
     "vans": [
-     {
-      "city": "Rio de Janeiro",
-      "w": 1,
-      "per_week": 2,
-      "reach_km": 22.803600311279297,
-      "per_order": 14.88111013001041,
-      "stops_per_van": 34.90909090909091,
-      "vans_per_day": 1.8333333333333333,
-      "km_per_order": 3.422776796677075
-     },
      {
       "city": "S\u00e3o Paulo",
       "w": 0,
       "per_week": 2,
       "reach_km": 23.641799926757812,
-      "per_order": 13.850846594870344,
+      "per_order": 13.771670561836563,
       "stops_per_van": 37.78787878787879,
       "vans_per_day": 5.5,
-      "km_per_order": 3.265441622937707
+      "km_per_order": 3.186265589903925
      }
     ]
    },
@@ -778,13 +768,13 @@
      1,
      43
     ],
-    "total": 6761521.89482137,
+    "total": 6772366.489637807,
     "cost": {
      "sites": 1099800.0,
      "goods in": 515539.31737929035,
      "handling": 449880.0,
      "extra stock": 331494.89082751254,
-     "own vans": 480820.41716474935,
+     "own vans": 491665.0119811866,
      "parcel from warehouse": 3883987.269449818,
      "direct from sellers": 0.0
     },
@@ -792,24 +782,24 @@
     "direct_share": 0.0,
     "vans": [
      {
-      "city": "Rio de Janeiro",
-      "w": 1,
-      "per_week": 2,
-      "reach_km": 22.803600311279297,
-      "per_order": 14.88111013001041,
-      "stops_per_van": 34.90909090909091,
-      "vans_per_day": 1.8333333333333333,
-      "km_per_order": 3.422776796677075
-     },
-     {
       "city": "S\u00e3o Paulo",
       "w": 0,
       "per_week": 2,
       "reach_km": 23.641799926757812,
-      "per_order": 13.850846594870344,
+      "per_order": 13.771670561836563,
       "stops_per_van": 37.78787878787879,
       "vans_per_day": 5.5,
-      "km_per_order": 3.265441622937707
+      "km_per_order": 3.186265589903925
+     },
+     {
+      "city": "Rio de Janeiro",
+      "w": 1,
+      "per_week": 2,
+      "reach_km": 22.803600311279297,
+      "per_order": 16.410813573157753,
+      "stops_per_van": 32.0,
+      "vans_per_day": 2.0,
+      "km_per_order": 3.9108135731577534
      }
     ]
    }
@@ -884,13 +874,13 @@
    "sites": [
     0
    ],
-   "total": 6450225.6065580435,
+   "total": 6448193.157790067,
    "cost": {
     "sites": 382200.0,
     "goods in": 398874.0379090032,
     "handling": 449880.0,
     "extra stock": 0.0,
-    "own vans": 355551.2320903217,
+    "own vans": 353518.7833223446,
     "parcel from warehouse": 4863720.336558719,
     "direct from sellers": 0.0
    },
@@ -902,10 +892,10 @@
      "w": 0,
      "per_week": 2,
      "reach_km": 23.641799926757812,
-     "per_order": 13.850846594870344,
+     "per_order": 13.771670561836563,
      "stops_per_van": 37.78787878787879,
      "vans_per_day": 5.5,
-     "km_per_order": 3.265441622937707
+     "km_per_order": 3.186265589903925
     }
    ]
   },
@@ -916,13 +906,13 @@
    "sites": [
     0
    ],
-   "total": 6450225.6065580435,
+   "total": 6448193.157790067,
    "cost": {
     "sites": 382200.0,
     "goods in": 398874.0379090032,
     "handling": 449880.0,
     "extra stock": 0.0,
-    "own vans": 355551.2320903217,
+    "own vans": 353518.7833223446,
     "parcel from warehouse": 4863720.336558719,
     "direct from sellers": 0.0
    },
@@ -934,10 +924,10 @@
      "w": 0,
      "per_week": 2,
      "reach_km": 23.641799926757812,
-     "per_order": 13.850846594870344,
+     "per_order": 13.771670561836563,
      "stops_per_van": 37.78787878787879,
      "vans_per_day": 5.5,
-     "km_per_order": 3.265441622937707
+     "km_per_order": 3.186265589903925
     }
    ]
   },
@@ -990,13 +980,13 @@
     "sites": [
      1
     ],
-    "total": 8776826.877924243,
+    "total": 8805712.371971933,
     "cost": {
      "sites": 358800.0,
      "goods in": 119980.92990198683,
      "handling": 90108.0,
      "extra stock": 233346.8696566724,
-     "own vans": 163000.06134426527,
+     "own vans": 191885.55539195612,
      "parcel from warehouse": 429882.0678509495,
      "direct from sellers": 7381708.949170369
     },
@@ -1008,54 +998,44 @@
       "w": 1,
       "per_week": 2,
       "reach_km": 22.803600311279297,
-      "per_order": 12.908850981568486,
-      "stops_per_van": 39.61538461538461,
-      "vans_per_day": 2.6,
-      "km_per_order": 2.8117636029277087
+      "per_order": 15.19644851444968,
+      "stops_per_van": 33.94117647058823,
+      "vans_per_day": 2.8333333333333335,
+      "km_per_order": 3.4113531938257635
      }
     ]
    },
    "2": {
     "cities": [
-     "S\u00e3o Paulo",
-     "Rio de Janeiro"
+     "Rio de Janeiro",
+     "Feira de Santana"
     ],
     "sites": [
-     0,
-     1
+     1,
+     43
     ],
-    "total": 9026091.850367181,
+    "total": 9018269.674183786,
     "cost": {
-     "sites": 741000.0,
-     "goods in": 284633.60631039203,
-     "handling": 293976.0,
-     "extra stock": 513463.3005735213,
-     "own vans": 935501.1925691009,
-     "parcel from warehouse": 738361.9587757173,
-     "direct from sellers": 5519155.79213845
+     "sites": 717600.0,
+     "goods in": 292872.23309083906,
+     "handling": 154647.0,
+     "extra stock": 449653.9724519983,
+     "own vans": 191885.55539195612,
+     "parcel from warehouse": 1231798.8470191709,
+     "direct from sellers": 5979812.06622982
     },
-    "van_share": 0.2979994665244065,
-    "direct_share": 0.5643638303547612,
+    "van_share": 0.056134969325153376,
+    "direct_share": 0.7708322219258469,
     "vans": [
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 22.803600311279297,
-      "per_order": 12.908850981568486,
-      "stops_per_van": 39.61538461538461,
-      "vans_per_day": 2.6,
-      "km_per_order": 2.8117636029277087
-     },
-     {
-      "city": "S\u00e3o Paulo",
-      "w": 0,
-      "per_week": 2,
-      "reach_km": 49.42060089111328,
-      "per_order": 14.199083378822456,
-      "stops_per_van": 37.94444444444444,
-      "vans_per_day": 12.0,
-      "km_per_order": 3.6573557067873135
+      "per_order": 15.19644851444968,
+      "stops_per_van": 33.94117647058823,
+      "vans_per_day": 2.8333333333333335,
+      "km_per_order": 3.4113531938257635
      }
     ]
    },
@@ -1070,13 +1050,13 @@
      1,
      43
     ],
-    "total": 9227105.388283115,
+    "total": 9258958.723393392,
     "cost": {
      "sites": 1099800.0,
      "goods in": 457524.90949924424,
      "handling": 358515.0,
      "extra stock": 718226.6390729295,
-     "own vans": 935501.1925691009,
+     "own vans": 967354.5276793782,
      "parcel from warehouse": 1540278.737943939,
      "direct from sellers": 4117258.9091979014
     },
@@ -1088,20 +1068,20 @@
       "w": 1,
       "per_week": 2,
       "reach_km": 22.803600311279297,
-      "per_order": 12.908850981568486,
-      "stops_per_van": 39.61538461538461,
-      "vans_per_day": 2.6,
-      "km_per_order": 2.8117636029277087
+      "per_order": 15.19644851444968,
+      "stops_per_van": 33.94117647058823,
+      "vans_per_day": 2.8333333333333335,
+      "km_per_order": 3.4113531938257635
      },
      {
       "city": "S\u00e3o Paulo",
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 14.199083378822456,
-      "stops_per_van": 37.94444444444444,
-      "vans_per_day": 12.0,
-      "km_per_order": 3.6573557067873135
+      "per_order": 14.253634266839851,
+      "stops_per_van": 37.42465753424658,
+      "vans_per_day": 12.166666666666666,
+      "km_per_order": 3.565493710470889
      }
     ]
    }
@@ -1179,13 +1159,13 @@
    "sites": [
     0
    ],
-   "total": 9400303.314300498,
+   "total": 9403271.155363085,
    "cost": {
     "sites": 382200.0,
     "goods in": 598311.0568635048,
     "handling": 674820.0,
     "extra stock": 0.0,
-    "own vans": 772501.1312248356,
+    "own vans": 775468.972287422,
     "parcel from warehouse": 6972471.126212157,
     "direct from sellers": 0.0
    },
@@ -1197,10 +1177,10 @@
      "w": 0,
      "per_week": 2,
      "reach_km": 49.42060089111328,
-     "per_order": 14.199083378822456,
-     "stops_per_van": 37.94444444444444,
-     "vans_per_day": 12.0,
-     "km_per_order": 3.6573557067873135
+     "per_order": 14.253634266839851,
+     "stops_per_van": 37.42465753424658,
+     "vans_per_day": 12.166666666666666,
+     "km_per_order": 3.565493710470889
     }
    ]
   },
@@ -1212,13 +1192,13 @@
     "sites": [
      0
     ],
-    "total": 9400303.314300498,
+    "total": 9403271.155363085,
     "cost": {
      "sites": 382200.0,
      "goods in": 598311.0568635048,
      "handling": 674820.0,
      "extra stock": 0.0,
-     "own vans": 772501.1312248356,
+     "own vans": 775468.972287422,
      "parcel from warehouse": 6972471.126212157,
      "direct from sellers": 0.0
     },
@@ -1230,10 +1210,10 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 14.199083378822456,
-      "stops_per_van": 37.94444444444444,
-      "vans_per_day": 12.0,
-      "km_per_order": 3.6573557067873135
+      "per_order": 14.253634266839851,
+      "stops_per_van": 37.42465753424658,
+      "vans_per_day": 12.166666666666666,
+      "km_per_order": 3.565493710470889
      }
     ]
    },
@@ -1246,13 +1226,13 @@
      0,
      1
     ],
-    "total": 9411086.149952896,
+    "total": 9442939.485063175,
     "cost": {
      "sites": 741000.0,
      "goods in": 673575.0704986125,
      "handling": 674820.0,
      "extra stock": 306860.4548240451,
-     "own vans": 935501.1925691009,
+     "own vans": 967354.5276793782,
      "parcel from warehouse": 6079329.432061139,
      "direct from sellers": 0.0
     },
@@ -1264,20 +1244,20 @@
       "w": 1,
       "per_week": 2,
       "reach_km": 22.803600311279297,
-      "per_order": 12.908850981568486,
-      "stops_per_van": 39.61538461538461,
-      "vans_per_day": 2.6,
-      "km_per_order": 2.8117636029277087
+      "per_order": 15.19644851444968,
+      "stops_per_van": 33.94117647058823,
+      "vans_per_day": 2.8333333333333335,
+      "km_per_order": 3.4113531938257635
      },
      {
       "city": "S\u00e3o Paulo",
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 14.199083378822456,
-      "stops_per_van": 37.94444444444444,
-      "vans_per_day": 12.0,
-      "km_per_order": 3.6573557067873135
+      "per_order": 14.253634266839851,
+      "stops_per_van": 37.42465753424658,
+      "vans_per_day": 12.166666666666666,
+      "km_per_order": 3.565493710470889
      }
     ]
    },
@@ -1285,24 +1265,24 @@
     "cities": [
      "S\u00e3o Paulo",
      "Rio de Janeiro",
-     "Belo Horizonte"
+     "Feira de Santana"
     ],
     "sites": [
      0,
      1,
-     2
+     43
     ],
-    "total": 9495355.98408239,
+    "total": 9515397.365538387,
     "cost": {
-     "sites": 1105200.0,
-     "goods in": 702491.8301293987,
+     "sites": 1099800.0,
+     "goods in": 773308.9760689356,
      "handling": 674820.0,
-     "extra stock": 518420.91344994085,
-     "own vans": 1104772.2596129244,
-     "parcel from warehouse": 5389650.980890125,
+     "extra stock": 497242.3362412689,
+     "own vans": 967354.5276793782,
+     "parcel from warehouse": 5502871.525548805,
      "direct from sellers": 0.0
     },
-    "van_share": 0.33889037076553746,
+    "van_share": 0.2979994665244065,
     "direct_share": 0.0,
     "vans": [
      {
@@ -1310,30 +1290,20 @@
       "w": 1,
       "per_week": 2,
       "reach_km": 22.803600311279297,
-      "per_order": 12.908850981568486,
-      "stops_per_van": 39.61538461538461,
-      "vans_per_day": 2.6,
-      "km_per_order": 2.8117636029277087
-     },
-     {
-      "city": "Belo Horizonte",
-      "w": 2,
-      "per_week": 2,
-      "reach_km": 47.399898529052734,
-      "per_order": 18.403029685129763,
-      "stops_per_van": 29.90909090909091,
-      "vans_per_day": 2.2,
-      "km_per_order": 5.029169502758942
+      "per_order": 15.19644851444968,
+      "stops_per_van": 33.94117647058823,
+      "vans_per_day": 2.8333333333333335,
+      "km_per_order": 3.4113531938257635
      },
      {
       "city": "S\u00e3o Paulo",
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 14.199083378822456,
-      "stops_per_van": 37.94444444444444,
-      "vans_per_day": 12.0,
-      "km_per_order": 3.6573557067873135
+      "per_order": 14.253634266839851,
+      "stops_per_van": 37.42465753424658,
+      "vans_per_day": 12.166666666666666,
+      "km_per_order": 3.565493710470889
      }
     ]
    }
@@ -1408,13 +1378,13 @@
    "sites": [
     0
    ],
-   "total": 9400303.314300498,
+   "total": 9403271.155363085,
    "cost": {
     "sites": 382200.0,
     "goods in": 598311.0568635048,
     "handling": 674820.0,
     "extra stock": 0.0,
-    "own vans": 772501.1312248356,
+    "own vans": 775468.972287422,
     "parcel from warehouse": 6972471.126212157,
     "direct from sellers": 0.0
    },
@@ -1426,10 +1396,10 @@
      "w": 0,
      "per_week": 2,
      "reach_km": 49.42060089111328,
-     "per_order": 14.199083378822456,
-     "stops_per_van": 37.94444444444444,
-     "vans_per_day": 12.0,
-     "km_per_order": 3.6573557067873135
+     "per_order": 14.253634266839851,
+     "stops_per_van": 37.42465753424658,
+     "vans_per_day": 12.166666666666666,
+     "km_per_order": 3.565493710470889
     }
    ]
   },
@@ -1440,13 +1410,13 @@
    "sites": [
     0
    ],
-   "total": 9400303.314300498,
+   "total": 9403271.155363085,
    "cost": {
     "sites": 382200.0,
     "goods in": 598311.0568635048,
     "handling": 674820.0,
     "extra stock": 0.0,
-    "own vans": 772501.1312248356,
+    "own vans": 775468.972287422,
     "parcel from warehouse": 6972471.126212157,
     "direct from sellers": 0.0
    },
@@ -1458,10 +1428,10 @@
      "w": 0,
      "per_week": 2,
      "reach_km": 49.42060089111328,
-     "per_order": 14.199083378822456,
-     "stops_per_van": 37.94444444444444,
-     "vans_per_day": 12.0,
-     "km_per_order": 3.6573557067873135
+     "per_order": 14.253634266839851,
+     "stops_per_van": 37.42465753424658,
+     "vans_per_day": 12.166666666666666,
+     "km_per_order": 3.565493710470889
     }
    ]
   },
@@ -1509,33 +1479,33 @@
    },
    "1": {
     "cities": [
-     "S\u00e3o Paulo"
+     "Rio de Janeiro"
     ],
     "sites": [
-     0
+     1
     ],
-    "total": 11601157.825998325,
+    "total": 11581255.717493795,
     "cost": {
-     "sites": 382200.0,
-     "goods in": 219682.83799230785,
-     "handling": 272052.0,
-     "extra stock": 387358.2840931714,
-     "own vans": 942735.1701667906,
-     "parcel from warehouse": 415282.5146040968,
-     "direct from sellers": 8981847.019141957
+     "sites": 358800.0,
+     "goods in": 159974.5732026491,
+     "handling": 120144.0,
+     "extra stock": 311129.15954222984,
+     "own vans": 423657.3169845419,
+     "parcel from warehouse": 365272.06887054973,
+     "direct from sellers": 9842278.598893825
     },
-    "van_share": 0.24186449719925313,
-    "direct_share": 0.6976393704987996,
+    "van_share": 0.08855694851960523,
+    "direct_share": 0.8664710589490531,
     "vans": [
      {
-      "city": "S\u00e3o Paulo",
-      "w": 0,
+      "city": "Rio de Janeiro",
+      "w": 1,
       "per_week": 2,
-      "reach_km": 49.42060089111328,
-      "per_order": 12.9960734790018,
-      "stops_per_van": 41.02105263157895,
-      "vans_per_day": 15.833333333333334,
-      "km_per_order": 3.244982896502443
+      "reach_km": 43.548500061035156,
+      "per_order": 15.950953199719198,
+      "stops_per_van": 34.75675675675676,
+      "vans_per_day": 6.166666666666667,
+      "km_per_order": 4.4423995449758085
      }
     ]
    },
@@ -1548,17 +1518,17 @@
      0,
      1
     ],
-    "total": 11668711.73443655,
+    "total": 11727477.799774999,
     "cost": {
      "sites": 741000.0,
      "goods in": 379511.4750805227,
      "handling": 391968.0,
      "extra stock": 684617.7340980283,
-     "own vans": 1341661.811485603,
-     "parcel from warehouse": 771078.3242544618,
+     "own vans": 1394927.6109749414,
+     "parcel from warehouse": 776578.5901035735,
      "direct from sellers": 7358874.389517933
     },
-    "van_share": 0.3314083755668178,
+    "van_share": 0.33042144571885834,
     "direct_share": 0.5643638303547612,
     "vans": [
      {
@@ -1566,20 +1536,20 @@
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 14.8542836356424,
-      "stops_per_van": 36.083333333333336,
-      "vans_per_day": 6.0,
-      "km_per_order": 3.7688332892220764
+      "per_order": 15.950953199719198,
+      "stops_per_van": 34.75675675675676,
+      "vans_per_day": 6.166666666666667,
+      "km_per_order": 4.4423995449758085
      },
      {
       "city": "S\u00e3o Paulo",
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 12.9960734790018,
-      "stops_per_van": 41.02105263157895,
-      "vans_per_day": 15.833333333333334,
-      "km_per_order": 3.244982896502443
+      "per_order": 13.389444361599113,
+      "stops_per_van": 39.36363636363637,
+      "vans_per_day": 16.5,
+      "km_per_order": 3.227781544047151
      }
     ]
    },
@@ -1594,17 +1564,17 @@
      1,
      43
     ],
-    "total": 11817129.784991127,
+    "total": 11875895.850329578,
     "cost": {
      "sites": 1099800.0,
      "goods in": 610033.212665659,
      "handling": 478020.0,
      "extra stock": 957635.518763906,
-     "own vans": 1341661.811485603,
-     "parcel from warehouse": 1840300.696478757,
+     "own vans": 1394927.6109749414,
+     "parcel from warehouse": 1845800.962327869,
      "direct from sellers": 5489678.545597202
     },
-    "van_share": 0.3314083755668178,
+    "van_share": 0.33042144571885834,
     "direct_share": 0.4687249933315551,
     "vans": [
      {
@@ -1612,20 +1582,20 @@
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 14.8542836356424,
-      "stops_per_van": 36.083333333333336,
-      "vans_per_day": 6.0,
-      "km_per_order": 3.7688332892220764
+      "per_order": 15.950953199719198,
+      "stops_per_van": 34.75675675675676,
+      "vans_per_day": 6.166666666666667,
+      "km_per_order": 4.4423995449758085
      },
      {
       "city": "S\u00e3o Paulo",
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 12.9960734790018,
-      "stops_per_van": 41.02105263157895,
-      "vans_per_day": 15.833333333333334,
-      "km_per_order": 3.244982896502443
+      "per_order": 13.389444361599113,
+      "stops_per_van": 39.36363636363637,
+      "vans_per_day": 16.5,
+      "km_per_order": 3.227781544047151
      }
     ]
    }
@@ -1700,24 +1670,24 @@
    "cities": [
     "S\u00e3o Paulo",
     "Rio de Janeiro",
-    "Belo Horizonte"
+    "Feira de Santana"
    ],
    "sites": [
     0,
     1,
-    2
+    43
    ],
-   "total": 12134649.907132734,
+   "total": 12217814.039856236,
    "cost": {
-    "sites": 1105200.0,
-    "goods in": 936655.773505865,
+    "sites": 1099800.0,
+    "goods in": 1031078.6347585807,
     "handling": 899760.0,
-    "extra stock": 691227.8845999211,
-    "own vans": 1503746.9871294606,
-    "parcel from warehouse": 6998059.261897488,
+    "extra stock": 662989.7816550251,
+    "own vans": 1394927.6109749414,
+    "parcel from warehouse": 7129258.012467691,
     "direct from sellers": 0.0
    },
-   "van_share": 0.36845825553480926,
+   "van_share": 0.33042144571885834,
    "direct_share": 0.0,
    "vans": [
     {
@@ -1725,30 +1695,20 @@
      "w": 1,
      "per_week": 2,
      "reach_km": 43.548500061035156,
-     "per_order": 14.8542836356424,
-     "stops_per_van": 36.083333333333336,
-     "vans_per_day": 6.0,
-     "km_per_order": 3.7688332892220764
-    },
-    {
-     "city": "Belo Horizonte",
-     "w": 2,
-     "per_week": 2,
-     "reach_km": 23.080900192260742,
-     "per_order": 14.586498888036152,
-     "stops_per_van": 36.625,
-     "vans_per_day": 2.6666666666666665,
-     "km_per_order": 3.6649971815515077
+     "per_order": 15.950953199719198,
+     "stops_per_van": 34.75675675675676,
+     "vans_per_day": 6.166666666666667,
+     "km_per_order": 4.4423995449758085
     },
     {
      "city": "S\u00e3o Paulo",
      "w": 0,
      "per_week": 2,
      "reach_km": 49.42060089111328,
-     "per_order": 12.9960734790018,
-     "stops_per_van": 41.02105263157895,
-     "vans_per_day": 15.833333333333334,
-     "km_per_order": 3.244982896502443
+     "per_order": 13.389444361599113,
+     "stops_per_van": 39.36363636363637,
+     "vans_per_day": 16.5,
+     "km_per_order": 3.227781544047151
     }
    ]
   },
@@ -1760,13 +1720,13 @@
     "sites": [
      0
     ],
-    "total": 12319071.414267674,
+    "total": 12347606.538091283,
     "cost": {
      "sites": 382200.0,
      "goods in": 797748.0758180064,
      "handling": 899760.0,
      "extra stock": 0.0,
-     "own vans": 942735.1701667906,
+     "own vans": 971270.2939903996,
      "parcel from warehouse": 9296628.168282878,
      "direct from sellers": 0.0
     },
@@ -1778,10 +1738,10 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 12.9960734790018,
-      "stops_per_van": 41.02105263157895,
-      "vans_per_day": 15.833333333333334,
-      "km_per_order": 3.244982896502443
+      "per_order": 13.389444361599113,
+      "stops_per_van": 39.36363636363637,
+      "vans_per_day": 16.5,
+      "km_per_order": 3.227781544047151
      }
     ]
    },
@@ -1794,17 +1754,17 @@
      0,
      1
     ],
-    "total": 12182037.467217505,
+    "total": 12240803.532555955,
     "cost": {
      "sites": 741000.0,
      "goods in": 898100.0939981497,
      "handling": 899760.0,
      "extra stock": 409147.2730987268,
-     "own vans": 1341661.811485603,
-     "parcel from warehouse": 7892368.288635024,
+     "own vans": 1394927.6109749414,
+     "parcel from warehouse": 7897868.554484136,
      "direct from sellers": 0.0
     },
-    "van_share": 0.3314083755668178,
+    "van_share": 0.33042144571885834,
     "direct_share": 0.0,
     "vans": [
      {
@@ -1812,20 +1772,20 @@
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 14.8542836356424,
-      "stops_per_van": 36.083333333333336,
-      "vans_per_day": 6.0,
-      "km_per_order": 3.7688332892220764
+      "per_order": 15.950953199719198,
+      "stops_per_van": 34.75675675675676,
+      "vans_per_day": 6.166666666666667,
+      "km_per_order": 4.4423995449758085
      },
      {
       "city": "S\u00e3o Paulo",
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 12.9960734790018,
-      "stops_per_van": 41.02105263157895,
-      "vans_per_day": 15.833333333333334,
-      "km_per_order": 3.244982896502443
+      "per_order": 13.389444361599113,
+      "stops_per_van": 39.36363636363637,
+      "vans_per_day": 16.5,
+      "km_per_order": 3.227781544047151
      }
     ]
    },
@@ -1833,24 +1793,24 @@
     "cities": [
      "S\u00e3o Paulo",
      "Rio de Janeiro",
-     "Belo Horizonte"
+     "Feira de Santana"
     ],
     "sites": [
      0,
      1,
-     2
+     43
     ],
-    "total": 12134649.907132734,
+    "total": 12217814.039856236,
     "cost": {
-     "sites": 1105200.0,
-     "goods in": 936655.773505865,
+     "sites": 1099800.0,
+     "goods in": 1031078.6347585807,
      "handling": 899760.0,
-     "extra stock": 691227.8845999211,
-     "own vans": 1503746.9871294606,
-     "parcel from warehouse": 6998059.261897488,
+     "extra stock": 662989.7816550251,
+     "own vans": 1394927.6109749414,
+     "parcel from warehouse": 7129258.012467691,
      "direct from sellers": 0.0
     },
-    "van_share": 0.36845825553480926,
+    "van_share": 0.33042144571885834,
     "direct_share": 0.0,
     "vans": [
      {
@@ -1858,30 +1818,20 @@
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 14.8542836356424,
-      "stops_per_van": 36.083333333333336,
-      "vans_per_day": 6.0,
-      "km_per_order": 3.7688332892220764
-     },
-     {
-      "city": "Belo Horizonte",
-      "w": 2,
-      "per_week": 2,
-      "reach_km": 23.080900192260742,
-      "per_order": 14.586498888036152,
-      "stops_per_van": 36.625,
-      "vans_per_day": 2.6666666666666665,
-      "km_per_order": 3.6649971815515077
+      "per_order": 15.950953199719198,
+      "stops_per_van": 34.75675675675676,
+      "vans_per_day": 6.166666666666667,
+      "km_per_order": 4.4423995449758085
      },
      {
       "city": "S\u00e3o Paulo",
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 12.9960734790018,
-      "stops_per_van": 41.02105263157895,
-      "vans_per_day": 15.833333333333334,
-      "km_per_order": 3.244982896502443
+      "per_order": 13.389444361599113,
+      "stops_per_van": 39.36363636363637,
+      "vans_per_day": 16.5,
+      "km_per_order": 3.227781544047151
      }
     ]
    },
@@ -1898,17 +1848,17 @@
      2,
      43
     ],
-    "total": 12258708.833090315,
+    "total": 12348655.33827851,
     "cost": {
      "sites": 1464000.0,
      "goods in": 1055109.2535891822,
      "handling": 899760.0,
      "extra stock": 925785.6197240485,
-     "own vans": 1503746.9871294606,
-     "parcel from warehouse": 6410306.972647624,
+     "own vans": 1613455.4679590254,
+     "parcel from warehouse": 6390544.997006253,
      "direct from sellers": 0.0
     },
-    "van_share": 0.36845825553480926,
+    "van_share": 0.37131234995998935,
     "direct_share": 0.0,
     "vans": [
      {
@@ -1916,30 +1866,30 @@
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 14.8542836356424,
-      "stops_per_van": 36.083333333333336,
-      "vans_per_day": 6.0,
-      "km_per_order": 3.7688332892220764
+      "per_order": 15.950953199719198,
+      "stops_per_van": 34.75675675675676,
+      "vans_per_day": 6.166666666666667,
+      "km_per_order": 4.4423995449758085
      },
      {
       "city": "Belo Horizonte",
       "w": 2,
       "per_week": 2,
-      "reach_km": 23.080900192260742,
-      "per_order": 14.586498888036152,
-      "stops_per_van": 36.625,
-      "vans_per_day": 2.6666666666666665,
-      "km_per_order": 3.6649971815515077
+      "reach_km": 47.399898529052734,
+      "per_order": 17.81864456817385,
+      "stops_per_van": 30.523809523809526,
+      "vans_per_day": 3.5,
+      "km_per_order": 4.714120387206611
      },
      {
       "city": "S\u00e3o Paulo",
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 12.9960734790018,
-      "stops_per_van": 41.02105263157895,
-      "vans_per_day": 15.833333333333334,
-      "km_per_order": 3.244982896502443
+      "per_order": 13.389444361599113,
+      "stops_per_van": 39.36363636363637,
+      "vans_per_day": 16.5,
+      "km_per_order": 3.227781544047151
      }
     ]
    },
@@ -1948,27 +1898,27 @@
      "S\u00e3o Paulo",
      "Rio de Janeiro",
      "Belo Horizonte",
-     "Curitiba",
+     "Porto Alegre",
      "Feira de Santana"
     ],
     "sites": [
      0,
      1,
      2,
-     4,
+     6,
      43
     ],
-    "total": 12622550.790917952,
+    "total": 12643910.278631827,
     "cost": {
      "sites": 1822800.0,
-     "goods in": 1085195.698536277,
+     "goods in": 1105856.4053379213,
      "handling": 899760.0,
-     "extra stock": 1214372.6070264755,
-     "own vans": 1503746.9871294606,
-     "parcel from warehouse": 6096675.498225738,
+     "extra stock": 1136313.5775385504,
+     "own vans": 1613455.4679590254,
+     "parcel from warehouse": 6065724.827796329,
      "direct from sellers": 0.0
     },
-    "van_share": 0.36845825553480926,
+    "van_share": 0.37131234995998935,
     "direct_share": 0.0,
     "vans": [
      {
@@ -1976,49 +1926,51 @@
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 14.8542836356424,
-      "stops_per_van": 36.083333333333336,
-      "vans_per_day": 6.0,
-      "km_per_order": 3.7688332892220764
+      "per_order": 15.950953199719198,
+      "stops_per_van": 34.75675675675676,
+      "vans_per_day": 6.166666666666667,
+      "km_per_order": 4.4423995449758085
      },
      {
       "city": "Belo Horizonte",
       "w": 2,
       "per_week": 2,
-      "reach_km": 23.080900192260742,
-      "per_order": 14.586498888036152,
-      "stops_per_van": 36.625,
-      "vans_per_day": 2.6666666666666665,
-      "km_per_order": 3.6649971815515077
+      "reach_km": 47.399898529052734,
+      "per_order": 17.81864456817385,
+      "stops_per_van": 30.523809523809526,
+      "vans_per_day": 3.5,
+      "km_per_order": 4.714120387206611
      },
      {
       "city": "S\u00e3o Paulo",
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 12.9960734790018,
-      "stops_per_van": 41.02105263157895,
-      "vans_per_day": 15.833333333333334,
-      "km_per_order": 3.244982896502443
+      "per_order": 13.389444361599113,
+      "stops_per_van": 39.36363636363637,
+      "vans_per_day": 16.5,
+      "km_per_order": 3.227781544047151
      }
     ]
    }
   },
   "parcel carrier only": {
    "cities": [
-    "S\u00e3o Paulo"
+    "S\u00e3o Paulo",
+    "Feira de Santana"
    ],
    "sites": [
-    0
+    0,
+    43
    ],
-   "total": 12843799.356959991,
+   "total": 12791474.709679417,
    "cost": {
-    "sites": 382200.0,
-    "goods in": 797748.0758180064,
+    "sites": 741000.0,
+    "goods in": 958757.2529333251,
     "handling": 899760.0,
-    "extra stock": 0.0,
+    "extra stock": 303980.5467969169,
     "own vans": 0.0,
-    "parcel from warehouse": 10764091.281141985,
+    "parcel from warehouse": 9887976.909949176,
     "direct from sellers": 0.0
    },
    "van_share": 0.0,
@@ -2078,17 +2030,17 @@
     1,
     2
    ],
-   "total": 12134649.907132734,
+   "total": 12224596.412320929,
    "cost": {
     "sites": 1105200.0,
     "goods in": 936655.773505865,
     "handling": 899760.0,
     "extra stock": 691227.8845999211,
-    "own vans": 1503746.9871294606,
-    "parcel from warehouse": 6998059.261897488,
+    "own vans": 1613455.4679590254,
+    "parcel from warehouse": 6978297.286256118,
     "direct from sellers": 0.0
    },
-   "van_share": 0.36845825553480926,
+   "van_share": 0.37131234995998935,
    "direct_share": 0.0,
    "vans": [
     {
@@ -2096,48 +2048,50 @@
      "w": 1,
      "per_week": 2,
      "reach_km": 43.548500061035156,
-     "per_order": 14.8542836356424,
-     "stops_per_van": 36.083333333333336,
-     "vans_per_day": 6.0,
-     "km_per_order": 3.7688332892220764
+     "per_order": 15.950953199719198,
+     "stops_per_van": 34.75675675675676,
+     "vans_per_day": 6.166666666666667,
+     "km_per_order": 4.4423995449758085
     },
     {
      "city": "Belo Horizonte",
      "w": 2,
      "per_week": 2,
-     "reach_km": 23.080900192260742,
-     "per_order": 14.586498888036152,
-     "stops_per_van": 36.625,
-     "vans_per_day": 2.6666666666666665,
-     "km_per_order": 3.6649971815515077
+     "reach_km": 47.399898529052734,
+     "per_order": 17.81864456817385,
+     "stops_per_van": 30.523809523809526,
+     "vans_per_day": 3.5,
+     "km_per_order": 4.714120387206611
     },
     {
      "city": "S\u00e3o Paulo",
      "w": 0,
      "per_week": 2,
      "reach_km": 49.42060089111328,
-     "per_order": 12.9960734790018,
-     "stops_per_van": 41.02105263157895,
-     "vans_per_day": 15.833333333333334,
-     "km_per_order": 3.244982896502443
+     "per_order": 13.389444361599113,
+     "stops_per_van": 39.36363636363637,
+     "vans_per_day": 16.5,
+     "km_per_order": 3.227781544047151
     }
    ]
   },
   "sites chosen on carrier prices, vans added later": {
    "cities": [
-    "S\u00e3o Paulo"
+    "S\u00e3o Paulo",
+    "Feira de Santana"
    ],
    "sites": [
-    0
+    0,
+    43
    ],
-   "total": 12319071.414267674,
+   "total": 12295281.89081071,
    "cost": {
-    "sites": 382200.0,
-    "goods in": 797748.0758180064,
+    "sites": 741000.0,
+    "goods in": 958757.2529333251,
     "handling": 899760.0,
-    "extra stock": 0.0,
-    "own vans": 942735.1701667906,
-    "parcel from warehouse": 9296628.168282878,
+    "extra stock": 303980.5467969169,
+    "own vans": 971270.2939903996,
+    "parcel from warehouse": 8420513.797090068,
     "direct from sellers": 0.0
    },
    "van_share": 0.24186449719925313,
@@ -2148,63 +2102,36 @@
      "w": 0,
      "per_week": 2,
      "reach_km": 49.42060089111328,
-     "per_order": 12.9960734790018,
-     "stops_per_van": 41.02105263157895,
-     "vans_per_day": 15.833333333333334,
-     "km_per_order": 3.244982896502443
+     "per_order": 13.389444361599113,
+     "stops_per_van": 39.36363636363637,
+     "vans_per_day": 16.5,
+     "km_per_order": 3.227781544047151
     }
    ]
   },
   "average days: sellers direct": 7.1855787294847575,
-  "average days: ours": 5.135387248954719
+  "average days: ours": 5.02599620793872
  },
  {
   "volume": 5,
   "direct allowed": true,
   "all sellers direct": 14337236.684016911,
   "ours": {
-   "cities": [
-    "S\u00e3o Paulo",
-    "Rio de Janeiro"
-   ],
-   "sites": [
-    0,
-    1
-   ],
-   "total": 14292432.268515972,
+   "cities": [],
+   "sites": [],
+   "total": 14337236.684016911,
    "cost": {
-    "sites": 741000.0,
-    "goods in": 474389.34385065344,
-    "handling": 489960.0,
-    "extra stock": 855772.1676225353,
-    "own vans": 1568869.86482729,
-    "parcel from warehouse": 963847.9053180773,
-    "direct from sellers": 9198592.986897416
+    "sites": 0.0,
+    "goods in": 0.0,
+    "handling": 0.0,
+    "extra stock": 0.0,
+    "own vans": 0.0,
+    "parcel from warehouse": 0.0,
+    "direct from sellers": 14337236.684016911
    },
-   "van_share": 0.3314083755668178,
-   "direct_share": 0.5643638303547612,
-   "vans": [
-    {
-     "city": "Rio de Janeiro",
-     "w": 1,
-     "per_week": 2,
-     "reach_km": 43.548500061035156,
-     "per_order": 13.45841047613661,
-     "stops_per_van": 39.266666666666666,
-     "vans_per_day": 7.5,
-     "km_per_order": 3.271653260516913
-    },
-    {
-     "city": "S\u00e3o Paulo",
-     "w": 0,
-     "per_week": 2,
-     "reach_km": 49.42060089111328,
-     "per_order": 12.319503999375616,
-     "stops_per_van": 42.76470588235294,
-     "vans_per_day": 19.833333333333332,
-     "km_per_order": 2.9659964340386153
-    }
-   ]
+   "van_share": 0.0,
+   "direct_share": 1.0,
+   "vans": []
   },
   "by number of sites": {
    "0": {
@@ -2226,33 +2153,33 @@
    },
    "1": {
     "cities": [
-     "S\u00e3o Paulo"
+     "Rio de Janeiro"
     ],
     "sites": [
-     0
+     1
     ],
-    "total": 14344549.344932802,
+    "total": 14341380.468924647,
     "cost": {
-     "sites": 382200.0,
-     "goods in": 274603.5474903849,
-     "handling": 340065.0,
-     "extra stock": 484197.8551164642,
-     "own vans": 1117071.025143384,
-     "parcel from warehouse": 519103.14325512113,
-     "direct from sellers": 11227308.773927448
+     "sites": 358800.0,
+     "goods in": 199968.2165033114,
+     "handling": 150180.0,
+     "extra stock": 388911.4494277873,
+     "own vans": 484082.4682880784,
+     "parcel from warehouse": 456590.08608818724,
+     "direct from sellers": 12302848.248617282
     },
-    "van_share": 0.24186449719925313,
-    "direct_share": 0.6976393704987996,
+    "van_share": 0.08855694851960523,
+    "direct_share": 0.8664710589490531,
     "vans": [
      {
-      "city": "S\u00e3o Paulo",
-      "w": 0,
+      "city": "Rio de Janeiro",
+      "w": 1,
       "per_week": 2,
-      "reach_km": 49.42060089111328,
-      "per_order": 12.319503999375616,
-      "stops_per_van": 42.76470588235294,
-      "vans_per_day": 19.833333333333332,
-      "km_per_order": 2.9659964340386153
+      "reach_km": 43.548500061035156,
+      "per_order": 14.580797237592723,
+      "stops_per_van": 37.255319148936174,
+      "vans_per_day": 7.833333333333333,
+      "km_per_order": 3.8440753643774186
      }
     ]
    },
@@ -2265,17 +2192,17 @@
      0,
      1
     ],
-    "total": 14292432.268515972,
+    "total": 14355266.38706724,
     "cost": {
      "sites": 741000.0,
      "goods in": 474389.34385065344,
      "handling": 489960.0,
      "extra stock": 855772.1676225353,
-     "own vans": 1568869.86482729,
-     "parcel from warehouse": 963847.9053180773,
+     "own vans": 1624828.651067168,
+     "parcel from warehouse": 970723.2376294668,
      "direct from sellers": 9198592.986897416
     },
-    "van_share": 0.3314083755668178,
+    "van_share": 0.33042144571885834,
     "direct_share": 0.5643638303547612,
     "vans": [
      {
@@ -2283,20 +2210,20 @@
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 13.45841047613661,
-      "stops_per_van": 39.266666666666666,
-      "vans_per_day": 7.5,
-      "km_per_order": 3.271653260516913
+      "per_order": 14.580797237592723,
+      "stops_per_van": 37.255319148936174,
+      "vans_per_day": 7.833333333333333,
+      "km_per_order": 3.8440753643774186
      },
      {
       "city": "S\u00e3o Paulo",
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 12.319503999375616,
-      "stops_per_van": 42.76470588235294,
-      "vans_per_day": 19.833333333333332,
-      "km_per_order": 2.9659964340386153
+      "per_order": 12.58060306345839,
+      "stops_per_van": 41.71311475409836,
+      "vans_per_day": 20.333333333333332,
+      "km_per_order": 2.9912927863902046
      }
     ]
    },
@@ -2311,17 +2238,17 @@
      1,
      43
     ],
-    "total": 14388254.831709195,
+    "total": 14451088.950260462,
     "cost": {
      "sites": 1099800.0,
      "goods in": 762541.5158320738,
      "handling": 597525.0,
      "extra stock": 1197044.3984548822,
-     "own vans": 1568869.86482729,
-     "parcel from warehouse": 2300375.8705984466,
+     "own vans": 1624828.651067168,
+     "parcel from warehouse": 2307251.202909836,
      "direct from sellers": 6862098.181996502
     },
-    "van_share": 0.3314083755668178,
+    "van_share": 0.33042144571885834,
     "direct_share": 0.4687249933315551,
     "vans": [
      {
@@ -2329,78 +2256,20 @@
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 13.45841047613661,
-      "stops_per_van": 39.266666666666666,
-      "vans_per_day": 7.5,
-      "km_per_order": 3.271653260516913
+      "per_order": 14.580797237592723,
+      "stops_per_van": 37.255319148936174,
+      "vans_per_day": 7.833333333333333,
+      "km_per_order": 3.8440753643774186
      },
      {
       "city": "S\u00e3o Paulo",
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 12.319503999375616,
-      "stops_per_van": 42.76470588235294,
-      "vans_per_day": 19.833333333333332,
-      "km_per_order": 2.9659964340386153
-     }
-    ]
-   },
-   "4": {
-    "cities": [
-     "S\u00e3o Paulo",
-     "Rio de Janeiro",
-     "Belo Horizonte",
-     "Feira de Santana"
-    ],
-    "sites": [
-     0,
-     1,
-     2,
-     43
-    ],
-    "total": 14665321.53033724,
-    "cost": {
-     "sites": 1464000.0,
-     "goods in": 922793.7569966393,
-     "handling": 722280.0,
-     "extra stock": 1519930.1188039728,
-     "own vans": 1770809.9180875553,
-     "parcel from warehouse": 3057648.116910749,
-     "direct from sellers": 5207859.619538326
-    },
-    "van_share": 0.36845825553480926,
-    "direct_share": 0.3578020805548146,
-    "vans": [
-     {
-      "city": "Belo Horizonte",
-      "w": 2,
-      "per_week": 2,
-      "reach_km": 23.080900192260742,
-      "per_order": 14.538520753078862,
-      "stops_per_van": 35.09090909090909,
-      "vans_per_day": 3.6666666666666665,
-      "km_per_order": 3.1395570225089133
-     },
-     {
-      "city": "Rio de Janeiro",
-      "w": 1,
-      "per_week": 2,
-      "reach_km": 43.548500061035156,
-      "per_order": 13.45841047613661,
-      "stops_per_van": 39.266666666666666,
-      "vans_per_day": 7.5,
-      "km_per_order": 3.271653260516913
-     },
-     {
-      "city": "S\u00e3o Paulo",
-      "w": 0,
-      "per_week": 2,
-      "reach_km": 49.42060089111328,
-      "per_order": 12.319503999375616,
-      "stops_per_van": 42.76470588235294,
-      "vans_per_day": 19.833333333333332,
-      "km_per_order": 2.9659964340386153
+      "per_order": 12.58060306345839,
+      "stops_per_van": 41.71311475409836,
+      "vans_per_day": 20.333333333333332,
+      "km_per_order": 2.9912927863902046
      }
     ]
    }
@@ -2464,52 +2333,8 @@
    "direct_share": 0.9660442784742598,
    "vans": []
   },
-  "biggest cities, same number, with vans": {
-   "cities": [
-    "S\u00e3o Paulo",
-    "Rio de Janeiro"
-   ],
-   "sites": [
-    0,
-    1
-   ],
-   "total": 14292432.268515972,
-   "cost": {
-    "sites": 741000.0,
-    "goods in": 474389.34385065344,
-    "handling": 489960.0,
-    "extra stock": 855772.1676225353,
-    "own vans": 1568869.86482729,
-    "parcel from warehouse": 963847.9053180773,
-    "direct from sellers": 9198592.986897416
-   },
-   "van_share": 0.3314083755668178,
-   "direct_share": 0.5643638303547612,
-   "vans": [
-    {
-     "city": "Rio de Janeiro",
-     "w": 1,
-     "per_week": 2,
-     "reach_km": 43.548500061035156,
-     "per_order": 13.45841047613661,
-     "stops_per_van": 39.266666666666666,
-     "vans_per_day": 7.5,
-     "km_per_order": 3.271653260516913
-    },
-    {
-     "city": "S\u00e3o Paulo",
-     "w": 0,
-     "per_week": 2,
-     "reach_km": 49.42060089111328,
-     "per_order": 12.319503999375616,
-     "stops_per_van": 42.76470588235294,
-     "vans_per_day": 19.833333333333332,
-     "km_per_order": 2.9659964340386153
-    }
-   ]
-  },
   "average days: sellers direct": 7.1855787294847575,
-  "average days: ours": 5.792642368909718
+  "average days: ours": 7.1855787294847575
  },
  {
   "volume": 5,
@@ -2526,48 +2351,48 @@
     1,
     2
    ],
-   "total": 14783138.56809165,
+   "total": 14849513.33311678,
    "cost": {
     "sites": 1105200.0,
     "goods in": 1170819.7168823313,
     "handling": 1124700.0,
     "extra stock": 864034.8557499013,
-    "own vans": 1770809.9180875553,
-    "parcel from warehouse": 8747574.077371862,
+    "own vans": 1830309.3508012968,
+    "parcel from warehouse": 8754449.40968325,
     "direct from sellers": 0.0
    },
-   "van_share": 0.36845825553480926,
+   "van_share": 0.3674713256868498,
    "direct_share": 0.0,
    "vans": [
-    {
-     "city": "Belo Horizonte",
-     "w": 2,
-     "per_week": 2,
-     "reach_km": 23.080900192260742,
-     "per_order": 14.538520753078862,
-     "stops_per_van": 35.09090909090909,
-     "vans_per_day": 3.6666666666666665,
-     "km_per_order": 3.1395570225089133
-    },
     {
      "city": "Rio de Janeiro",
      "w": 1,
      "per_week": 2,
      "reach_km": 43.548500061035156,
-     "per_order": 13.45841047613661,
-     "stops_per_van": 39.266666666666666,
-     "vans_per_day": 7.5,
-     "km_per_order": 3.271653260516913
+     "per_order": 14.580797237592723,
+     "stops_per_van": 37.255319148936174,
+     "vans_per_day": 7.833333333333333,
+     "km_per_order": 3.8440753643774186
+    },
+    {
+     "city": "Belo Horizonte",
+     "w": 2,
+     "per_week": 2,
+     "reach_km": 23.080900192260742,
+     "per_order": 14.793426906704738,
+     "stops_per_van": 35.09090909090909,
+     "vans_per_day": 3.6666666666666665,
+     "km_per_order": 3.394463176134791
     },
     {
      "city": "S\u00e3o Paulo",
      "w": 0,
      "per_week": 2,
      "reach_km": 49.42060089111328,
-     "per_order": 12.319503999375616,
-     "stops_per_van": 42.76470588235294,
-     "vans_per_day": 19.833333333333332,
-     "km_per_order": 2.9659964340386153
+     "per_order": 12.58060306345839,
+     "stops_per_van": 41.71311475409836,
+     "vans_per_day": 20.333333333333332,
+     "km_per_order": 2.9912927863902046
     }
    ]
   },
@@ -2579,13 +2404,13 @@
     "sites": [
      0
     ],
-    "total": 15241941.330269488,
+    "total": 15265616.487905193,
     "cost": {
      "sites": 382200.0,
      "goods in": 997185.094772508,
      "handling": 1124700.0,
      "extra stock": 0.0,
-     "own vans": 1117071.025143384,
+     "own vans": 1140746.1827790895,
      "parcel from warehouse": 11620785.210353596,
      "direct from sellers": 0.0
     },
@@ -2597,10 +2422,10 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 12.319503999375616,
-      "stops_per_van": 42.76470588235294,
-      "vans_per_day": 19.833333333333332,
-      "km_per_order": 2.9659964340386153
+      "per_order": 12.58060306345839,
+      "stops_per_van": 41.71311475409836,
+      "vans_per_day": 20.333333333333332,
+      "km_per_order": 2.9912927863902046
      }
     ]
    },
@@ -2613,17 +2438,17 @@
      0,
      1
     ],
-    "total": 14934089.434492167,
+    "total": 14996923.553043433,
     "cost": {
      "sites": 741000.0,
      "goods in": 1122625.1174976872,
      "handling": 1124700.0,
      "extra stock": 511434.09137340845,
-     "own vans": 1568869.86482729,
-     "parcel from warehouse": 9865460.36079378,
+     "own vans": 1624828.651067168,
+     "parcel from warehouse": 9872335.693105169,
      "direct from sellers": 0.0
     },
-    "van_share": 0.3314083755668178,
+    "van_share": 0.33042144571885834,
     "direct_share": 0.0,
     "vans": [
      {
@@ -2631,20 +2456,20 @@
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 13.45841047613661,
-      "stops_per_van": 39.266666666666666,
-      "vans_per_day": 7.5,
-      "km_per_order": 3.271653260516913
+      "per_order": 14.580797237592723,
+      "stops_per_van": 37.255319148936174,
+      "vans_per_day": 7.833333333333333,
+      "km_per_order": 3.8440753643774186
      },
      {
       "city": "S\u00e3o Paulo",
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 12.319503999375616,
-      "stops_per_van": 42.76470588235294,
-      "vans_per_day": 19.833333333333332,
-      "km_per_order": 2.9659964340386153
+      "per_order": 12.58060306345839,
+      "stops_per_van": 41.71311475409836,
+      "vans_per_day": 20.333333333333332,
+      "km_per_order": 2.9912927863902046
      }
     ]
    },
@@ -2659,48 +2484,48 @@
      1,
      2
     ],
-    "total": 14783138.56809165,
+    "total": 14849513.33311678,
     "cost": {
      "sites": 1105200.0,
      "goods in": 1170819.7168823313,
      "handling": 1124700.0,
      "extra stock": 864034.8557499013,
-     "own vans": 1770809.9180875553,
-     "parcel from warehouse": 8747574.077371862,
+     "own vans": 1830309.3508012968,
+     "parcel from warehouse": 8754449.40968325,
      "direct from sellers": 0.0
     },
-    "van_share": 0.36845825553480926,
+    "van_share": 0.3674713256868498,
     "direct_share": 0.0,
     "vans": [
-     {
-      "city": "Belo Horizonte",
-      "w": 2,
-      "per_week": 2,
-      "reach_km": 23.080900192260742,
-      "per_order": 14.538520753078862,
-      "stops_per_van": 35.09090909090909,
-      "vans_per_day": 3.6666666666666665,
-      "km_per_order": 3.1395570225089133
-     },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 13.45841047613661,
-      "stops_per_van": 39.266666666666666,
-      "vans_per_day": 7.5,
-      "km_per_order": 3.271653260516913
+      "per_order": 14.580797237592723,
+      "stops_per_van": 37.255319148936174,
+      "vans_per_day": 7.833333333333333,
+      "km_per_order": 3.8440753643774186
+     },
+     {
+      "city": "Belo Horizonte",
+      "w": 2,
+      "per_week": 2,
+      "reach_km": 23.080900192260742,
+      "per_order": 14.793426906704738,
+      "stops_per_van": 35.09090909090909,
+      "vans_per_day": 3.6666666666666665,
+      "km_per_order": 3.394463176134791
      },
      {
       "city": "S\u00e3o Paulo",
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 12.319503999375616,
-      "stops_per_van": 42.76470588235294,
-      "vans_per_day": 19.833333333333332,
-      "km_per_order": 2.9659964340386153
+      "per_order": 12.58060306345839,
+      "stops_per_van": 41.71311475409836,
+      "vans_per_day": 20.333333333333332,
+      "km_per_order": 2.9912927863902046
      }
     ]
    },
@@ -2717,48 +2542,48 @@
      2,
      43
     ],
-    "total": 14848512.225538626,
+    "total": 14914886.990563754,
     "cost": {
      "sites": 1464000.0,
      "goods in": 1318886.5669864777,
      "handling": 1124700.0,
      "extra stock": 1157232.0246550606,
-     "own vans": 1770809.9180875553,
-     "parcel from warehouse": 8012883.7158095315,
+     "own vans": 1830309.3508012968,
+     "parcel from warehouse": 8019759.04812092,
      "direct from sellers": 0.0
     },
-    "van_share": 0.36845825553480926,
+    "van_share": 0.3674713256868498,
     "direct_share": 0.0,
     "vans": [
-     {
-      "city": "Belo Horizonte",
-      "w": 2,
-      "per_week": 2,
-      "reach_km": 23.080900192260742,
-      "per_order": 14.538520753078862,
-      "stops_per_van": 35.09090909090909,
-      "vans_per_day": 3.6666666666666665,
-      "km_per_order": 3.1395570225089133
-     },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 13.45841047613661,
-      "stops_per_van": 39.266666666666666,
-      "vans_per_day": 7.5,
-      "km_per_order": 3.271653260516913
+      "per_order": 14.580797237592723,
+      "stops_per_van": 37.255319148936174,
+      "vans_per_day": 7.833333333333333,
+      "km_per_order": 3.8440753643774186
+     },
+     {
+      "city": "Belo Horizonte",
+      "w": 2,
+      "per_week": 2,
+      "reach_km": 23.080900192260742,
+      "per_order": 14.793426906704738,
+      "stops_per_van": 35.09090909090909,
+      "vans_per_day": 3.6666666666666665,
+      "km_per_order": 3.394463176134791
      },
      {
       "city": "S\u00e3o Paulo",
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 12.319503999375616,
-      "stops_per_van": 42.76470588235294,
-      "vans_per_day": 19.833333333333332,
-      "km_per_order": 2.9659964340386153
+      "per_order": 12.58060306345839,
+      "stops_per_van": 41.71311475409836,
+      "vans_per_day": 20.333333333333332,
+      "km_per_order": 2.9912927863902046
      }
     ]
    },
@@ -2777,58 +2602,58 @@
      6,
      43
     ],
-    "total": 15110151.452253891,
+    "total": 15182191.470657375,
     "cost": {
      "sites": 1822800.0,
      "goods in": 1382320.5066724014,
      "handling": 1124700.0,
      "extra stock": 1420391.9719231876,
-     "own vans": 1889112.3403084981,
-     "parcel from warehouse": 7470826.633349804,
+     "own vans": 1954277.0264005922,
+     "parcel from warehouse": 7477701.965661195,
      "direct from sellers": 0.0
     },
-    "van_share": 0.3860496132301947,
+    "van_share": 0.38506268338223526,
     "direct_share": 0.0,
     "vans": [
-     {
-      "city": "Belo Horizonte",
-      "w": 2,
-      "per_week": 2,
-      "reach_km": 23.080900192260742,
-      "per_order": 14.538520753078862,
-      "stops_per_van": 35.09090909090909,
-      "vans_per_day": 3.6666666666666665,
-      "km_per_order": 3.1395570225089133
-     },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 13.45841047613661,
-      "stops_per_van": 39.266666666666666,
-      "vans_per_day": 7.5,
-      "km_per_order": 3.271653260516913
+      "per_order": 14.580797237592723,
+      "stops_per_van": 37.255319148936174,
+      "vans_per_day": 7.833333333333333,
+      "km_per_order": 3.8440753643774186
      },
      {
-      "city": "Porto Alegre",
-      "w": 6,
+      "city": "Belo Horizonte",
+      "w": 2,
       "per_week": 2,
-      "reach_km": 21.932899475097656,
-      "per_order": 17.93819897209139,
-      "stops_per_van": 29.285714285714285,
-      "vans_per_day": 1.75,
-      "km_per_order": 4.279662386725534
+      "reach_km": 23.080900192260742,
+      "per_order": 14.793426906704738,
+      "stops_per_van": 35.09090909090909,
+      "vans_per_day": 3.6666666666666665,
+      "km_per_order": 3.394463176134791
      },
      {
       "city": "S\u00e3o Paulo",
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 12.319503999375616,
-      "stops_per_van": 42.76470588235294,
-      "vans_per_day": 19.833333333333332,
-      "km_per_order": 2.9659964340386153
+      "per_order": 12.58060306345839,
+      "stops_per_van": 41.71311475409836,
+      "vans_per_day": 20.333333333333332,
+      "km_per_order": 2.9912927863902046
+     },
+     {
+      "city": "Porto Alegre",
+      "w": 6,
+      "per_week": 2,
+      "reach_km": 21.932899475097656,
+      "per_order": 18.7972214707044,
+      "stops_per_van": 27.416666666666668,
+      "vans_per_day": 2.0,
+      "km_per_order": 4.207555817208958
      }
     ]
    }
@@ -2911,48 +2736,48 @@
     1,
     2
    ],
-   "total": 14783138.56809165,
+   "total": 14849513.33311678,
    "cost": {
     "sites": 1105200.0,
     "goods in": 1170819.7168823313,
     "handling": 1124700.0,
     "extra stock": 864034.8557499013,
-    "own vans": 1770809.9180875553,
-    "parcel from warehouse": 8747574.077371862,
+    "own vans": 1830309.3508012968,
+    "parcel from warehouse": 8754449.40968325,
     "direct from sellers": 0.0
    },
-   "van_share": 0.36845825553480926,
+   "van_share": 0.3674713256868498,
    "direct_share": 0.0,
    "vans": [
-    {
-     "city": "Belo Horizonte",
-     "w": 2,
-     "per_week": 2,
-     "reach_km": 23.080900192260742,
-     "per_order": 14.538520753078862,
-     "stops_per_van": 35.09090909090909,
-     "vans_per_day": 3.6666666666666665,
-     "km_per_order": 3.1395570225089133
-    },
     {
      "city": "Rio de Janeiro",
      "w": 1,
      "per_week": 2,
      "reach_km": 43.548500061035156,
-     "per_order": 13.45841047613661,
-     "stops_per_van": 39.266666666666666,
-     "vans_per_day": 7.5,
-     "km_per_order": 3.271653260516913
+     "per_order": 14.580797237592723,
+     "stops_per_van": 37.255319148936174,
+     "vans_per_day": 7.833333333333333,
+     "km_per_order": 3.8440753643774186
+    },
+    {
+     "city": "Belo Horizonte",
+     "w": 2,
+     "per_week": 2,
+     "reach_km": 23.080900192260742,
+     "per_order": 14.793426906704738,
+     "stops_per_van": 35.09090909090909,
+     "vans_per_day": 3.6666666666666665,
+     "km_per_order": 3.394463176134791
     },
     {
      "city": "S\u00e3o Paulo",
      "w": 0,
      "per_week": 2,
      "reach_km": 49.42060089111328,
-     "per_order": 12.319503999375616,
-     "stops_per_van": 42.76470588235294,
-     "vans_per_day": 19.833333333333332,
-     "km_per_order": 2.9659964340386153
+     "per_order": 12.58060306345839,
+     "stops_per_van": 41.71311475409836,
+     "vans_per_day": 20.333333333333332,
+     "km_per_order": 2.9912927863902046
     }
    ]
   },
@@ -2967,17 +2792,17 @@
     1,
     43
    ],
-   "total": 14815652.568617519,
+   "total": 14878486.687168788,
    "cost": {
     "sites": 1099800.0,
     "goods in": 1288848.2934482258,
     "handling": 1124700.0,
     "extra stock": 828737.2270687813,
-    "own vans": 1568869.86482729,
-    "parcel from warehouse": 8904697.183273222,
+    "own vans": 1624828.651067168,
+    "parcel from warehouse": 8911572.515584614,
     "direct from sellers": 0.0
    },
-   "van_share": 0.3314083755668178,
+   "van_share": 0.33042144571885834,
    "direct_share": 0.0,
    "vans": [
     {
@@ -2985,25 +2810,25 @@
      "w": 1,
      "per_week": 2,
      "reach_km": 43.548500061035156,
-     "per_order": 13.45841047613661,
-     "stops_per_van": 39.266666666666666,
-     "vans_per_day": 7.5,
-     "km_per_order": 3.271653260516913
+     "per_order": 14.580797237592723,
+     "stops_per_van": 37.255319148936174,
+     "vans_per_day": 7.833333333333333,
+     "km_per_order": 3.8440753643774186
     },
     {
      "city": "S\u00e3o Paulo",
      "w": 0,
      "per_week": 2,
      "reach_km": 49.42060089111328,
-     "per_order": 12.319503999375616,
-     "stops_per_van": 42.76470588235294,
-     "vans_per_day": 19.833333333333332,
-     "km_per_order": 2.9659964340386153
+     "per_order": 12.58060306345839,
+     "stops_per_van": 41.71311475409836,
+     "vans_per_day": 20.333333333333332,
+     "km_per_order": 2.9912927863902046
     }
    ]
   },
   "average days: sellers direct": 7.1855787294847575,
-  "average days: ours": 5.135387248954719
+  "average days: ours": 5.135643862611848
  },
  {
   "volume": 7,
@@ -3013,55 +2838,45 @@
    "cities": [
     "S\u00e3o Paulo",
     "Rio de Janeiro",
-    "Salvador"
+    "Feira de Santana"
    ],
    "sites": [
     0,
     1,
-    7
+    43
    ],
-   "total": 19528882.980469555,
+   "total": 19580731.44997593,
    "cost": {
     "sites": 1099800.0,
-    "goods in": 1056457.2378528994,
-    "handling": 825237.0,
-    "extra stock": 1663485.502308842,
-    "own vans": 2135103.441705362,
-    "parcel from warehouse": 2867643.9296951024,
-    "direct from sellers": 9881155.868907351
+    "goods in": 1067558.1221649032,
+    "handling": 836535.0,
+    "extra stock": 1675862.1578368356,
+    "own vans": 2063887.0311053172,
+    "parcel from warehouse": 3230151.684073771,
+    "direct from sellers": 9606937.454795104
    },
-   "van_share": 0.3450920245398773,
-   "direct_share": 0.47590024006401704,
+   "van_share": 0.33042144571885834,
+   "direct_share": 0.4687249933315551,
    "vans": [
     {
      "city": "S\u00e3o Paulo",
      "w": 0,
      "per_week": 2,
      "reach_km": 49.42060089111328,
-     "per_order": 11.446112594773073,
-     "stops_per_van": 45.28313253012048,
-     "vans_per_day": 27.666666666666668,
-     "km_per_order": 2.6128014334055063
+     "per_order": 11.552587849382652,
+     "stops_per_van": 44.74404761904762,
+     "vans_per_day": 28.0,
+     "km_per_order": 2.6128512523359593
     },
     {
      "city": "Rio de Janeiro",
      "w": 1,
      "per_week": 2,
      "reach_km": 43.548500061035156,
-     "per_order": 12.152407806947858,
-     "stops_per_van": 42.682539682539684,
-     "vans_per_day": 10.5,
-     "km_per_order": 2.780894233128596
-    },
-    {
-     "city": "Salvador",
-     "w": 7,
-     "per_week": 2,
-     "reach_km": 24.956499099731445,
-     "per_order": 15.446646651484093,
-     "stops_per_van": 32.0,
-     "vans_per_day": 2.0,
-     "km_per_order": 2.9466466514840928
+     "per_order": 12.851630089617819,
+     "stops_per_van": 41.578125,
+     "vans_per_day": 10.666666666666666,
+     "km_per_order": 3.2311866473029016
     }
    ]
   },
@@ -3090,13 +2905,13 @@
     "sites": [
      0
     ],
-    "total": 19818616.411048654,
+    "total": 19832132.91224507,
     "cost": {
      "sites": 382200.0,
      "goods in": 384444.96648653876,
      "handling": 476091.0,
      "extra stock": 677876.99716305,
-     "own vans": 1453026.7633434678,
+     "own vans": 1466543.264539881,
      "parcel from warehouse": 726744.4005571696,
      "direct from sellers": 15718232.283498429
     },
@@ -3108,10 +2923,10 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 11.446112594773073,
-      "stops_per_van": 45.28313253012048,
-      "vans_per_day": 27.666666666666668,
-      "km_per_order": 2.6128014334055063
+      "per_order": 11.552587849382652,
+      "stops_per_van": 44.74404761904762,
+      "vans_per_day": 28.0,
+      "km_per_order": 2.6128512523359593
      }
     ]
    },
@@ -3124,17 +2939,17 @@
      0,
      1
     ],
-    "total": 19540752.990618557,
+    "total": 19590099.86150542,
     "cost": {
      "sites": 741000.0,
      "goods in": 664145.0813909149,
      "handling": 685944.0,
      "extra stock": 1198081.0346715497,
-     "own vans": 2024165.6254544032,
-     "parcel from warehouse": 1349387.067445308,
+     "own vans": 2063887.0311053172,
+     "parcel from warehouse": 1359012.5326812535,
      "direct from sellers": 12878030.181656383
     },
-    "van_share": 0.3314083755668178,
+    "van_share": 0.33042144571885834,
     "direct_share": 0.5643638303547612,
     "vans": [
      {
@@ -3142,20 +2957,20 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 11.446112594773073,
-      "stops_per_van": 45.28313253012048,
-      "vans_per_day": 27.666666666666668,
-      "km_per_order": 2.6128014334055063
+      "per_order": 11.552587849382652,
+      "stops_per_van": 44.74404761904762,
+      "vans_per_day": 28.0,
+      "km_per_order": 2.6128512523359593
      },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 12.152407806947858,
-      "stops_per_van": 42.682539682539684,
-      "vans_per_day": 10.5,
-      "km_per_order": 2.780894233128596
+      "per_order": 12.851630089617819,
+      "stops_per_van": 41.578125,
+      "vans_per_day": 10.666666666666666,
+      "km_per_order": 3.2311866473029016
      }
     ]
    },
@@ -3163,55 +2978,45 @@
     "cities": [
      "S\u00e3o Paulo",
      "Rio de Janeiro",
-     "Salvador"
+     "Feira de Santana"
     ],
     "sites": [
      0,
      1,
-     7
+     43
     ],
-    "total": 19528882.980469555,
+    "total": 19580731.44997593,
     "cost": {
      "sites": 1099800.0,
-     "goods in": 1056457.2378528994,
-     "handling": 825237.0,
-     "extra stock": 1663485.502308842,
-     "own vans": 2135103.441705362,
-     "parcel from warehouse": 2867643.9296951024,
-     "direct from sellers": 9881155.868907351
+     "goods in": 1067558.1221649032,
+     "handling": 836535.0,
+     "extra stock": 1675862.1578368356,
+     "own vans": 2063887.0311053172,
+     "parcel from warehouse": 3230151.684073771,
+     "direct from sellers": 9606937.454795104
     },
-    "van_share": 0.3450920245398773,
-    "direct_share": 0.47590024006401704,
+    "van_share": 0.33042144571885834,
+    "direct_share": 0.4687249933315551,
     "vans": [
      {
       "city": "S\u00e3o Paulo",
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 11.446112594773073,
-      "stops_per_van": 45.28313253012048,
-      "vans_per_day": 27.666666666666668,
-      "km_per_order": 2.6128014334055063
+      "per_order": 11.552587849382652,
+      "stops_per_van": 44.74404761904762,
+      "vans_per_day": 28.0,
+      "km_per_order": 2.6128512523359593
      },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 12.152407806947858,
-      "stops_per_van": 42.682539682539684,
-      "vans_per_day": 10.5,
-      "km_per_order": 2.780894233128596
-     },
-     {
-      "city": "Salvador",
-      "w": 7,
-      "per_week": 2,
-      "reach_km": 24.956499099731445,
-      "per_order": 15.446646651484093,
-      "stops_per_van": 32.0,
-      "vans_per_day": 2.0,
-      "km_per_order": 2.9466466514840928
+      "per_order": 12.851630089617819,
+      "stops_per_van": 41.578125,
+      "vans_per_day": 10.666666666666666,
+      "km_per_order": 3.2311866473029016
      }
     ]
    },
@@ -3228,17 +3033,17 @@
      2,
      43
     ],
-    "total": 19734006.36581365,
+    "total": 19793654.853867076,
     "cost": {
      "sites": 1464000.0,
      "goods in": 1291911.259795295,
      "handling": 1011192.0,
      "extra stock": 2127902.1663255626,
-     "own vans": 2267290.1086640917,
-     "parcel from warehouse": 4280707.363675049,
+     "own vans": 2317313.1314815693,
+     "parcel from warehouse": 4290332.828910994,
      "direct from sellers": 7291003.467353655
     },
-    "van_share": 0.36845825553480926,
+    "van_share": 0.3674713256868498,
     "direct_share": 0.3578020805548146,
     "vans": [
      {
@@ -3246,30 +3051,30 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 11.446112594773073,
-      "stops_per_van": 45.28313253012048,
-      "vans_per_day": 27.666666666666668,
-      "km_per_order": 2.6128014334055063
-     },
-     {
-      "city": "Belo Horizonte",
-      "w": 2,
-      "per_week": 2,
-      "reach_km": 23.080900192260742,
-      "per_order": 12.50254464721221,
-      "stops_per_van": 40.785714285714285,
-      "vans_per_day": 4.666666666666667,
-      "km_per_order": 2.69518913057473
+      "per_order": 11.552587849382652,
+      "stops_per_van": 44.74404761904762,
+      "vans_per_day": 28.0,
+      "km_per_order": 2.6128512523359593
      },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 12.152407806947858,
-      "stops_per_van": 42.682539682539684,
-      "vans_per_day": 10.5,
-      "km_per_order": 2.780894233128596
+      "per_order": 12.851630089617819,
+      "stops_per_van": 41.578125,
+      "vans_per_day": 10.666666666666666,
+      "km_per_order": 3.2311866473029016
+     },
+     {
+      "city": "Belo Horizonte",
+      "w": 2,
+      "per_week": 2,
+      "reach_km": 23.080900192260742,
+      "per_order": 13.032299721086703,
+      "stops_per_van": 39.37931034482759,
+      "vans_per_day": 4.833333333333333,
+      "km_per_order": 2.8746815074264602
      }
     ]
    },
@@ -3288,17 +3093,17 @@
      6,
      43
     ],
-    "total": 20051730.81896577,
+    "total": 20117301.692068152,
     "cost": {
      "sites": 1822800.0,
      "goods in": 1453383.5134193196,
      "handling": 1094499.0,
      "extra stock": 2464935.1134492625,
-     "own vans": 2406697.4371080445,
-     "parcel from warehouse": 4755345.598728005,
+     "own vans": 2462642.844974482,
+     "parcel from warehouse": 4764971.06396395,
      "direct from sellers": 6054070.1562611405
     },
-    "van_share": 0.3860496132301947,
+    "van_share": 0.38506268338223526,
     "direct_share": 0.3048946385702854,
     "vans": [
      {
@@ -3306,40 +3111,40 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 11.446112594773073,
-      "stops_per_van": 45.28313253012048,
-      "vans_per_day": 27.666666666666668,
-      "km_per_order": 2.6128014334055063
-     },
-     {
-      "city": "Belo Horizonte",
-      "w": 2,
-      "per_week": 2,
-      "reach_km": 23.080900192260742,
-      "per_order": 12.50254464721221,
-      "stops_per_van": 40.785714285714285,
-      "vans_per_day": 4.666666666666667,
-      "km_per_order": 2.69518913057473
+      "per_order": 11.552587849382652,
+      "stops_per_van": 44.74404761904762,
+      "vans_per_day": 28.0,
+      "km_per_order": 2.6128512523359593
      },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 12.152407806947858,
-      "stops_per_van": 42.682539682539684,
-      "vans_per_day": 10.5,
-      "km_per_order": 2.780894233128596
+      "per_order": 12.851630089617819,
+      "stops_per_van": 41.578125,
+      "vans_per_day": 10.666666666666666,
+      "km_per_order": 3.2311866473029016
+     },
+     {
+      "city": "Belo Horizonte",
+      "w": 2,
+      "per_week": 2,
+      "reach_km": 23.080900192260742,
+      "per_order": 13.032299721086703,
+      "stops_per_van": 39.37931034482759,
+      "vans_per_day": 4.833333333333333,
+      "km_per_order": 2.8746815074264602
      },
      {
       "city": "Porto Alegre",
       "w": 6,
       "per_week": 2,
       "reach_km": 21.932899475097656,
-      "per_order": 15.098811701933545,
-      "stops_per_van": 34.666666666666664,
-      "vans_per_day": 2.25,
-      "km_per_order": 3.560350163472006
+      "per_order": 15.740248401701779,
+      "stops_per_van": 32.25,
+      "vans_per_day": 2.6666666666666665,
+      "km_per_order": 3.3371476265079814
      }
     ]
    }
@@ -3414,17 +3219,17 @@
     1,
     2
    ],
-   "total": 19726230.463958696,
+   "total": 19785878.952012114,
    "cost": {
     "sites": 1105200.0,
     "goods in": 990026.4280420141,
     "handling": 935487.0,
     "extra stock": 1727494.6228145794,
-    "own vans": 2267290.1086640917,
-    "parcel from warehouse": 3673877.1627023956,
+    "own vans": 2317313.1314815693,
+    "parcel from warehouse": 3683502.627938341,
     "direct from sellers": 9026855.141735611
    },
-   "van_share": 0.36845825553480926,
+   "van_share": 0.3674713256868498,
    "direct_share": 0.40588156841824485,
    "vans": [
     {
@@ -3432,35 +3237,35 @@
      "w": 0,
      "per_week": 2,
      "reach_km": 49.42060089111328,
-     "per_order": 11.446112594773073,
-     "stops_per_van": 45.28313253012048,
-     "vans_per_day": 27.666666666666668,
-     "km_per_order": 2.6128014334055063
-    },
-    {
-     "city": "Belo Horizonte",
-     "w": 2,
-     "per_week": 2,
-     "reach_km": 23.080900192260742,
-     "per_order": 12.50254464721221,
-     "stops_per_van": 40.785714285714285,
-     "vans_per_day": 4.666666666666667,
-     "km_per_order": 2.69518913057473
+     "per_order": 11.552587849382652,
+     "stops_per_van": 44.74404761904762,
+     "vans_per_day": 28.0,
+     "km_per_order": 2.6128512523359593
     },
     {
      "city": "Rio de Janeiro",
      "w": 1,
      "per_week": 2,
      "reach_km": 43.548500061035156,
-     "per_order": 12.152407806947858,
-     "stops_per_van": 42.682539682539684,
-     "vans_per_day": 10.5,
-     "km_per_order": 2.780894233128596
+     "per_order": 12.851630089617819,
+     "stops_per_van": 41.578125,
+     "vans_per_day": 10.666666666666666,
+     "km_per_order": 3.2311866473029016
+    },
+    {
+     "city": "Belo Horizonte",
+     "w": 2,
+     "per_week": 2,
+     "reach_km": 23.080900192260742,
+     "per_order": 13.032299721086703,
+     "stops_per_van": 39.37931034482759,
+     "vans_per_day": 4.833333333333333,
+     "km_per_order": 2.8746815074264602
     }
    ]
   },
   "average days: sellers direct": 7.1855787294847575,
-  "average days: ours": 5.254741022083789
+  "average days: ours": 5.235756379270205
  },
  {
   "volume": 7,
@@ -3479,17 +3284,17 @@
     2,
     43
    ],
-   "total": 19990473.33909559,
+   "total": 20050121.82714901,
    "cost": {
     "sites": 1464000.0,
     "goods in": 1846441.1937810688,
     "handling": 1574580.0,
     "extra stock": 1620124.834517085,
-    "own vans": 2267290.1086640917,
-    "parcel from warehouse": 11218037.202133343,
+    "own vans": 2317313.1314815693,
+    "parcel from warehouse": 11227662.667369287,
     "direct from sellers": 0.0
    },
-   "van_share": 0.36845825553480926,
+   "van_share": 0.3674713256868498,
    "direct_share": 0.0,
    "vans": [
     {
@@ -3497,30 +3302,30 @@
      "w": 0,
      "per_week": 2,
      "reach_km": 49.42060089111328,
-     "per_order": 11.446112594773073,
-     "stops_per_van": 45.28313253012048,
-     "vans_per_day": 27.666666666666668,
-     "km_per_order": 2.6128014334055063
-    },
-    {
-     "city": "Belo Horizonte",
-     "w": 2,
-     "per_week": 2,
-     "reach_km": 23.080900192260742,
-     "per_order": 12.50254464721221,
-     "stops_per_van": 40.785714285714285,
-     "vans_per_day": 4.666666666666667,
-     "km_per_order": 2.69518913057473
+     "per_order": 11.552587849382652,
+     "stops_per_van": 44.74404761904762,
+     "vans_per_day": 28.0,
+     "km_per_order": 2.6128512523359593
     },
     {
      "city": "Rio de Janeiro",
      "w": 1,
      "per_week": 2,
      "reach_km": 43.548500061035156,
-     "per_order": 12.152407806947858,
-     "stops_per_van": 42.682539682539684,
-     "vans_per_day": 10.5,
-     "km_per_order": 2.780894233128596
+     "per_order": 12.851630089617819,
+     "stops_per_van": 41.578125,
+     "vans_per_day": 10.666666666666666,
+     "km_per_order": 3.2311866473029016
+    },
+    {
+     "city": "Belo Horizonte",
+     "w": 2,
+     "per_week": 2,
+     "reach_km": 23.080900192260742,
+     "per_order": 13.032299721086703,
+     "stops_per_van": 39.37931034482759,
+     "vans_per_day": 4.833333333333333,
+     "km_per_order": 2.8746815074264602
     }
    ]
   },
@@ -3532,13 +3337,13 @@
     "sites": [
      0
     ],
-    "total": 21074965.190520015,
+    "total": 21088481.691716425,
     "cost": {
      "sites": 382200.0,
      "goods in": 1396059.1326815113,
      "handling": 1574580.0,
      "extra stock": 0.0,
-     "own vans": 1453026.7633434678,
+     "own vans": 1466543.264539881,
      "parcel from warehouse": 16269099.294495035,
      "direct from sellers": 0.0
     },
@@ -3550,10 +3355,10 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 11.446112594773073,
-      "stops_per_van": 45.28313253012048,
-      "vans_per_day": 27.666666666666668,
-      "km_per_order": 2.6128014334055063
+      "per_order": 11.552587849382652,
+      "stops_per_van": 44.74404761904762,
+      "vans_per_day": 28.0,
+      "km_per_order": 2.6128512523359593
      }
     ]
    },
@@ -3566,17 +3371,17 @@
      0,
      1
     ],
-    "total": 20439073.022985227,
+    "total": 20488419.89387209,
     "cost": {
      "sites": 741000.0,
      "goods in": 1571675.1644967622,
      "handling": 1574580.0,
      "extra stock": 716007.727922772,
-     "own vans": 2024165.6254544032,
-     "parcel from warehouse": 13811644.505111292,
+     "own vans": 2063887.0311053172,
+     "parcel from warehouse": 13821269.970347237,
      "direct from sellers": 0.0
     },
-    "van_share": 0.3314083755668178,
+    "van_share": 0.33042144571885834,
     "direct_share": 0.0,
     "vans": [
      {
@@ -3584,20 +3389,20 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 11.446112594773073,
-      "stops_per_van": 45.28313253012048,
-      "vans_per_day": 27.666666666666668,
-      "km_per_order": 2.6128014334055063
+      "per_order": 11.552587849382652,
+      "stops_per_van": 44.74404761904762,
+      "vans_per_day": 28.0,
+      "km_per_order": 2.6128512523359593
      },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 12.152407806947858,
-      "stops_per_van": 42.682539682539684,
-      "vans_per_day": 10.5,
-      "km_per_order": 2.780894233128596
+      "per_order": 12.851630089617819,
+      "stops_per_van": 41.578125,
+      "vans_per_day": 10.666666666666666,
+      "km_per_order": 3.2311866473029016
      }
     ]
    },
@@ -3612,17 +3417,17 @@
      1,
      2
     ],
-    "total": 20042470.218669824,
+    "total": 20102118.706723243,
     "cost": {
      "sites": 1105200.0,
      "goods in": 1639147.603635264,
      "handling": 1574580.0,
      "extra stock": 1209648.798049862,
-     "own vans": 2267290.1086640917,
-     "parcel from warehouse": 12246603.708320605,
+     "own vans": 2317313.1314815693,
+     "parcel from warehouse": 12256229.17355655,
      "direct from sellers": 0.0
     },
-    "van_share": 0.36845825553480926,
+    "van_share": 0.3674713256868498,
     "direct_share": 0.0,
     "vans": [
      {
@@ -3630,30 +3435,30 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 11.446112594773073,
-      "stops_per_van": 45.28313253012048,
-      "vans_per_day": 27.666666666666668,
-      "km_per_order": 2.6128014334055063
-     },
-     {
-      "city": "Belo Horizonte",
-      "w": 2,
-      "per_week": 2,
-      "reach_km": 23.080900192260742,
-      "per_order": 12.50254464721221,
-      "stops_per_van": 40.785714285714285,
-      "vans_per_day": 4.666666666666667,
-      "km_per_order": 2.69518913057473
+      "per_order": 11.552587849382652,
+      "stops_per_van": 44.74404761904762,
+      "vans_per_day": 28.0,
+      "km_per_order": 2.6128512523359593
      },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 12.152407806947858,
-      "stops_per_van": 42.682539682539684,
-      "vans_per_day": 10.5,
-      "km_per_order": 2.780894233128596
+      "per_order": 12.851630089617819,
+      "stops_per_van": 41.578125,
+      "vans_per_day": 10.666666666666666,
+      "km_per_order": 3.2311866473029016
+     },
+     {
+      "city": "Belo Horizonte",
+      "w": 2,
+      "per_week": 2,
+      "reach_km": 23.080900192260742,
+      "per_order": 13.032299721086703,
+      "stops_per_van": 39.37931034482759,
+      "vans_per_day": 4.833333333333333,
+      "km_per_order": 2.8746815074264602
      }
     ]
    },
@@ -3670,17 +3475,17 @@
      2,
      43
     ],
-    "total": 19990473.33909559,
+    "total": 20050121.82714901,
     "cost": {
      "sites": 1464000.0,
      "goods in": 1846441.1937810688,
      "handling": 1574580.0,
      "extra stock": 1620124.834517085,
-     "own vans": 2267290.1086640917,
-     "parcel from warehouse": 11218037.202133343,
+     "own vans": 2317313.1314815693,
+     "parcel from warehouse": 11227662.667369287,
      "direct from sellers": 0.0
     },
-    "van_share": 0.36845825553480926,
+    "van_share": 0.3674713256868498,
     "direct_share": 0.0,
     "vans": [
      {
@@ -3688,30 +3493,30 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 11.446112594773073,
-      "stops_per_van": 45.28313253012048,
-      "vans_per_day": 27.666666666666668,
-      "km_per_order": 2.6128014334055063
-     },
-     {
-      "city": "Belo Horizonte",
-      "w": 2,
-      "per_week": 2,
-      "reach_km": 23.080900192260742,
-      "per_order": 12.50254464721221,
-      "stops_per_van": 40.785714285714285,
-      "vans_per_day": 4.666666666666667,
-      "km_per_order": 2.69518913057473
+      "per_order": 11.552587849382652,
+      "stops_per_van": 44.74404761904762,
+      "vans_per_day": 28.0,
+      "km_per_order": 2.6128512523359593
      },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 12.152407806947858,
-      "stops_per_van": 42.682539682539684,
-      "vans_per_day": 10.5,
-      "km_per_order": 2.780894233128596
+      "per_order": 12.851630089617819,
+      "stops_per_van": 41.578125,
+      "vans_per_day": 10.666666666666666,
+      "km_per_order": 3.2311866473029016
+     },
+     {
+      "city": "Belo Horizonte",
+      "w": 2,
+      "per_week": 2,
+      "reach_km": 23.080900192260742,
+      "per_order": 13.032299721086703,
+      "stops_per_van": 39.37931034482759,
+      "vans_per_day": 4.833333333333333,
+      "km_per_order": 2.8746815074264602
      }
     ]
    },
@@ -3730,17 +3535,17 @@
      6,
      43
     ],
-    "total": 20187032.193831597,
+    "total": 20252603.066933982,
     "cost": {
      "sites": 1822800.0,
      "goods in": 1935248.7093413621,
      "handling": 1574580.0,
      "extra stock": 1988548.7606924633,
-     "own vans": 2406697.4371080445,
-     "parcel from warehouse": 10459157.286689727,
+     "own vans": 2462642.844974482,
+     "parcel from warehouse": 10468782.751925673,
      "direct from sellers": 0.0
     },
-    "van_share": 0.3860496132301947,
+    "van_share": 0.38506268338223526,
     "direct_share": 0.0,
     "vans": [
      {
@@ -3748,40 +3553,40 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 11.446112594773073,
-      "stops_per_van": 45.28313253012048,
-      "vans_per_day": 27.666666666666668,
-      "km_per_order": 2.6128014334055063
-     },
-     {
-      "city": "Belo Horizonte",
-      "w": 2,
-      "per_week": 2,
-      "reach_km": 23.080900192260742,
-      "per_order": 12.50254464721221,
-      "stops_per_van": 40.785714285714285,
-      "vans_per_day": 4.666666666666667,
-      "km_per_order": 2.69518913057473
+      "per_order": 11.552587849382652,
+      "stops_per_van": 44.74404761904762,
+      "vans_per_day": 28.0,
+      "km_per_order": 2.6128512523359593
      },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 12.152407806947858,
-      "stops_per_van": 42.682539682539684,
-      "vans_per_day": 10.5,
-      "km_per_order": 2.780894233128596
+      "per_order": 12.851630089617819,
+      "stops_per_van": 41.578125,
+      "vans_per_day": 10.666666666666666,
+      "km_per_order": 3.2311866473029016
+     },
+     {
+      "city": "Belo Horizonte",
+      "w": 2,
+      "per_week": 2,
+      "reach_km": 23.080900192260742,
+      "per_order": 13.032299721086703,
+      "stops_per_van": 39.37931034482759,
+      "vans_per_day": 4.833333333333333,
+      "km_per_order": 2.8746815074264602
      },
      {
       "city": "Porto Alegre",
       "w": 6,
       "per_week": 2,
       "reach_km": 21.932899475097656,
-      "per_order": 15.098811701933545,
-      "stops_per_van": 34.666666666666664,
-      "vans_per_day": 2.25,
-      "km_per_order": 3.560350163472006
+      "per_order": 15.740248401701779,
+      "stops_per_van": 32.25,
+      "vans_per_day": 2.6666666666666665,
+      "km_per_order": 3.3371476265079814
      }
     ]
    },
@@ -3802,17 +3607,17 @@
      6,
      43
     ],
-    "total": 20516700.075325314,
+    "total": 20552146.807972025,
     "cost": {
      "sites": 2181600.0,
      "goods in": 1963404.1302538542,
      "handling": 1574580.0,
      "extra stock": 2407053.843786308,
-     "own vans": 2580326.065446326,
-     "parcel from warehouse": 9809736.035838826,
+     "own vans": 2606147.3328570905,
+     "parcel from warehouse": 9819361.501074772,
      "direct from sellers": 0.0
     },
-    "van_share": 0.4052680714857295,
+    "van_share": 0.40428114163777007,
     "direct_share": 0.0,
     "vans": [
      {
@@ -3820,50 +3625,50 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 49.42060089111328,
-      "per_order": 11.446112594773073,
-      "stops_per_van": 45.28313253012048,
-      "vans_per_day": 27.666666666666668,
-      "km_per_order": 2.6128014334055063
-     },
-     {
-      "city": "Belo Horizonte",
-      "w": 2,
-      "per_week": 2,
-      "reach_km": 23.080900192260742,
-      "per_order": 12.50254464721221,
-      "stops_per_van": 40.785714285714285,
-      "vans_per_day": 4.666666666666667,
-      "km_per_order": 2.69518913057473
-     },
-     {
-      "city": "Curitiba",
-      "w": 4,
-      "per_week": 2,
-      "reach_km": 18.926799774169922,
-      "per_order": 17.213108787377976,
-      "stops_per_van": 30.083333333333332,
-      "vans_per_day": 3.0,
-      "km_per_order": 3.9167098954112167
+      "per_order": 11.552587849382652,
+      "stops_per_van": 44.74404761904762,
+      "vans_per_day": 28.0,
+      "km_per_order": 2.6128512523359593
      },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 12.152407806947858,
-      "stops_per_van": 42.682539682539684,
-      "vans_per_day": 10.5,
-      "km_per_order": 2.780894233128596
+      "per_order": 12.851630089617819,
+      "stops_per_van": 41.578125,
+      "vans_per_day": 10.666666666666666,
+      "km_per_order": 3.2311866473029016
+     },
+     {
+      "city": "Belo Horizonte",
+      "w": 2,
+      "per_week": 2,
+      "reach_km": 23.080900192260742,
+      "per_order": 13.032299721086703,
+      "stops_per_van": 39.37931034482759,
+      "vans_per_day": 4.833333333333333,
+      "km_per_order": 2.8746815074264602
+     },
+     {
+      "city": "Curitiba",
+      "w": 4,
+      "per_week": 2,
+      "reach_km": 18.926799774169922,
+      "per_order": 14.226676700962503,
+      "stops_per_van": 37.875,
+      "vans_per_day": 2.6666666666666665,
+      "km_per_order": 3.6656205953519447
      },
      {
       "city": "Porto Alegre",
       "w": 6,
       "per_week": 2,
       "reach_km": 21.932899475097656,
-      "per_order": 15.098811701933545,
-      "stops_per_van": 34.666666666666664,
-      "vans_per_day": 2.25,
-      "km_per_order": 3.560350163472006
+      "per_order": 15.740248401701779,
+      "stops_per_van": 32.25,
+      "vans_per_day": 2.6666666666666665,
+      "km_per_order": 3.3371476265079814
      }
     ]
    }
@@ -3948,17 +3753,17 @@
     2,
     3
    ],
-   "total": 20338691.048385397,
+   "total": 20399687.756422203,
    "cost": {
     "sites": 1495200.0,
     "goods in": 1719160.165286548,
     "handling": 1574580.0,
     "extra stock": 1640342.0079931158,
-    "own vans": 2407144.516226298,
-    "parcel from warehouse": 11502264.358879432,
+    "own vans": 2458515.7590271626,
+    "parcel from warehouse": 11511889.824115377,
     "direct from sellers": 0.0
    },
-   "van_share": 0.38715657508668977,
+   "van_share": 0.3861696452387303,
    "direct_share": 0.0,
    "vans": [
     {
@@ -3966,40 +3771,40 @@
      "w": 0,
      "per_week": 2,
      "reach_km": 49.42060089111328,
-     "per_order": 11.446112594773073,
-     "stops_per_van": 45.28313253012048,
-     "vans_per_day": 27.666666666666668,
-     "km_per_order": 2.6128014334055063
-    },
-    {
-     "city": "Belo Horizonte",
-     "w": 2,
-     "per_week": 2,
-     "reach_km": 23.080900192260742,
-     "per_order": 12.50254464721221,
-     "stops_per_van": 40.785714285714285,
-     "vans_per_day": 4.666666666666667,
-     "km_per_order": 2.69518913057473
-    },
-    {
-     "city": "Bras\u00edlia",
-     "w": 3,
-     "per_week": 2,
-     "reach_km": 24.95509910583496,
-     "per_order": 14.250500057286137,
-     "stops_per_van": 36.666666666666664,
-     "vans_per_day": 2.25,
-     "km_per_order": 3.341409148195227
+     "per_order": 11.552587849382652,
+     "stops_per_van": 44.74404761904762,
+     "vans_per_day": 28.0,
+     "km_per_order": 2.6128512523359593
     },
     {
      "city": "Rio de Janeiro",
      "w": 1,
      "per_week": 2,
      "reach_km": 43.548500061035156,
-     "per_order": 12.152407806947858,
-     "stops_per_van": 42.682539682539684,
-     "vans_per_day": 10.5,
-     "km_per_order": 2.780894233128596
+     "per_order": 12.851630089617819,
+     "stops_per_van": 41.578125,
+     "vans_per_day": 10.666666666666666,
+     "km_per_order": 3.2311866473029016
+    },
+    {
+     "city": "Belo Horizonte",
+     "w": 2,
+     "per_week": 2,
+     "reach_km": 23.080900192260742,
+     "per_order": 13.032299721086703,
+     "stops_per_van": 39.37931034482759,
+     "vans_per_day": 4.833333333333333,
+     "km_per_order": 2.8746815074264602
+    },
+    {
+     "city": "Bras\u00edlia",
+     "w": 3,
+     "per_week": 2,
+     "reach_km": 24.95509910583496,
+     "per_order": 14.387877271815116,
+     "stops_per_van": 36.666666666666664,
+     "vans_per_day": 2.25,
+     "km_per_order": 3.4787863627242035
     }
    ]
   },
@@ -4014,17 +3819,17 @@
     1,
     43
    ],
-   "total": 20129741.41076073,
+   "total": 20179088.281647585,
    "cost": {
     "sites": 1099800.0,
     "goods in": 1804387.6108275163,
     "handling": 1574580.0,
     "extra stock": 1160232.117896294,
-    "own vans": 2024165.6254544032,
-    "parcel from warehouse": 12466576.056582514,
+    "own vans": 2063887.0311053172,
+    "parcel from warehouse": 12476201.521818459,
     "direct from sellers": 0.0
    },
-   "van_share": 0.3314083755668178,
+   "van_share": 0.33042144571885834,
    "direct_share": 0.0,
    "vans": [
     {
@@ -4032,25 +3837,25 @@
      "w": 0,
      "per_week": 2,
      "reach_km": 49.42060089111328,
-     "per_order": 11.446112594773073,
-     "stops_per_van": 45.28313253012048,
-     "vans_per_day": 27.666666666666668,
-     "km_per_order": 2.6128014334055063
+     "per_order": 11.552587849382652,
+     "stops_per_van": 44.74404761904762,
+     "vans_per_day": 28.0,
+     "km_per_order": 2.6128512523359593
     },
     {
      "city": "Rio de Janeiro",
      "w": 1,
      "per_week": 2,
      "reach_km": 43.548500061035156,
-     "per_order": 12.152407806947858,
-     "stops_per_van": 42.682539682539684,
-     "vans_per_day": 10.5,
-     "km_per_order": 2.780894233128596
+     "per_order": 12.851630089617819,
+     "stops_per_van": 41.578125,
+     "vans_per_day": 10.666666666666666,
+     "km_per_order": 3.2311866473029016
     }
    ]
   },
   "average days: sellers direct": 7.1855787294847575,
-  "average days: ours": 4.685441554448766
+  "average days: ours": 4.685698168105895
  },
  {
   "volume": 10,
@@ -4067,17 +3872,17 @@
     1,
     7
    ],
-   "total": 27159191.381645977,
+   "total": 27262860.833544746,
    "cost": {
     "sites": 1099800.0,
     "goods in": 1518656.4380219937,
     "handling": 1187640.0,
     "extra stock": 2378785.4013788076,
-    "own vans": 3403742.0654316163,
-    "parcel from warehouse": 3542618.100292826,
+    "own vans": 3493660.852707607,
+    "parcel from warehouse": 3556368.764915605,
     "direct from sellers": 14027949.37652073
    },
-   "van_share": 0.38218191517738065,
+   "van_share": 0.3811949853294212,
    "direct_share": 0.4720192051213657,
    "vans": [
     {
@@ -4085,30 +3890,30 @@
      "w": 0,
      "per_week": 2,
      "reach_km": 77.36409759521484,
-     "per_order": 12.103177663039112,
-     "stops_per_van": 44.23131672597865,
-     "vans_per_day": 46.833333333333336,
-     "km_per_order": 3.0598113423375275
-    },
-    {
-     "city": "Salvador",
-     "w": 7,
-     "per_week": 2,
-     "reach_km": 24.956499099731445,
-     "per_order": 12.875159738049328,
-     "stops_per_van": 37.8,
-     "vans_per_day": 2.5,
-     "km_per_order": 2.2931491560387456
+     "per_order": 12.292860178801009,
+     "stops_per_van": 43.45804195804196,
+     "vans_per_day": 47.666666666666664,
+     "km_per_order": 3.0885798666278643
     },
     {
      "city": "Rio de Janeiro",
      "w": 1,
      "per_week": 2,
      "reach_km": 43.548500061035156,
-     "per_order": 11.023864857282835,
-     "stops_per_van": 46.6144578313253,
-     "vans_per_day": 13.833333333333334,
-     "km_per_order": 2.4428361676989634
+     "per_order": 11.837726263824514,
+     "stops_per_van": 44.52325581395349,
+     "vans_per_day": 14.333333333333334,
+     "km_per_order": 2.85365731631864
+    },
+    {
+     "city": "Salvador",
+     "w": 7,
+     "per_week": 2,
+     "reach_km": 24.956499099731445,
+     "per_order": 13.300311285734944,
+     "stops_per_van": 37.8,
+     "vans_per_day": 2.5,
+     "km_per_order": 2.7183007037243594
     }
    ]
   },
@@ -4137,13 +3942,13 @@
     "sites": [
      0
     ],
-    "total": 27984084.285010356,
+    "total": 28023758.280007113,
     "cost": {
      "sites": 382200.0,
      "goods in": 558638.9074986217,
      "handling": 688860.0,
      "extra stock": 972064.567192426,
-     "own vans": 2531500.6400012607,
+     "own vans": 2571174.634998019,
      "parcel from warehouse": 484190.20152435015,
      "direct from sellers": 22366629.968793698
     },
@@ -4155,10 +3960,10 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 77.36409759521484,
-      "per_order": 12.103177663039112,
-      "stops_per_van": 44.23131672597865,
-      "vans_per_day": 46.833333333333336,
-      "km_per_order": 3.0598113423375275
+      "per_order": 12.292860178801009,
+      "stops_per_van": 43.45804195804196,
+      "vans_per_day": 47.666666666666664,
+      "km_per_order": 3.0885798666278643
      }
     ]
    },
@@ -4171,17 +3976,17 @@
      0,
      1
     ],
-    "total": 27356973.976638515,
+    "total": 27456281.37365803,
     "cost": {
      "sites": 741000.0,
      "goods in": 958210.5002191588,
      "handling": 988650.0,
      "extra stock": 1714592.42951623,
-     "own vans": 3271642.92651923,
-     "parcel from warehouse": 1373679.7256502626,
+     "own vans": 3357199.6589159667,
+     "parcel from warehouse": 1387430.3902730418,
      "direct from sellers": 18309198.394733634
     },
-    "van_share": 0.36849826620432113,
+    "van_share": 0.3675113363563617,
     "direct_share": 0.5604827954121099,
     "vans": [
      {
@@ -4189,20 +3994,20 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 77.36409759521484,
-      "per_order": 12.103177663039112,
-      "stops_per_van": 44.23131672597865,
-      "vans_per_day": 46.833333333333336,
-      "km_per_order": 3.0598113423375275
+      "per_order": 12.292860178801009,
+      "stops_per_van": 43.45804195804196,
+      "vans_per_day": 47.666666666666664,
+      "km_per_order": 3.0885798666278643
      },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 11.023864857282835,
-      "stops_per_van": 46.6144578313253,
-      "vans_per_day": 13.833333333333334,
-      "km_per_order": 2.4428361676989634
+      "per_order": 11.837726263824514,
+      "stops_per_van": 44.52325581395349,
+      "vans_per_day": 14.333333333333334,
+      "km_per_order": 2.85365731631864
      }
     ]
    },
@@ -4217,17 +4022,17 @@
      1,
      7
     ],
-    "total": 27159191.381645977,
+    "total": 27262860.833544746,
     "cost": {
      "sites": 1099800.0,
      "goods in": 1518656.4380219937,
      "handling": 1187640.0,
      "extra stock": 2378785.4013788076,
-     "own vans": 3403742.0654316163,
-     "parcel from warehouse": 3542618.100292826,
+     "own vans": 3493660.852707607,
+     "parcel from warehouse": 3556368.764915605,
      "direct from sellers": 14027949.37652073
     },
-    "van_share": 0.38218191517738065,
+    "van_share": 0.3811949853294212,
     "direct_share": 0.4720192051213657,
     "vans": [
      {
@@ -4235,30 +4040,30 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 77.36409759521484,
-      "per_order": 12.103177663039112,
-      "stops_per_van": 44.23131672597865,
-      "vans_per_day": 46.833333333333336,
-      "km_per_order": 3.0598113423375275
-     },
-     {
-      "city": "Salvador",
-      "w": 7,
-      "per_week": 2,
-      "reach_km": 24.956499099731445,
-      "per_order": 12.875159738049328,
-      "stops_per_van": 37.8,
-      "vans_per_day": 2.5,
-      "km_per_order": 2.2931491560387456
+      "per_order": 12.292860178801009,
+      "stops_per_van": 43.45804195804196,
+      "vans_per_day": 47.666666666666664,
+      "km_per_order": 3.0885798666278643
      },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 11.023864857282835,
-      "stops_per_van": 46.6144578313253,
-      "vans_per_day": 13.833333333333334,
-      "km_per_order": 2.4428361676989634
+      "per_order": 11.837726263824514,
+      "stops_per_van": 44.52325581395349,
+      "vans_per_day": 14.333333333333334,
+      "km_per_order": 2.85365731631864
+     },
+     {
+      "city": "Salvador",
+      "w": 7,
+      "per_week": 2,
+      "reach_km": 24.956499099731445,
+      "per_order": 13.300311285734944,
+      "stops_per_van": 37.8,
+      "vans_per_day": 2.5,
+      "km_per_order": 2.7183007037243594
      }
     ]
    },
@@ -4275,17 +4080,17 @@
      2,
      7
     ],
-    "total": 27262615.76914243,
+    "total": 27378990.2933077,
     "cost": {
      "sites": 1464000.0,
      "goods in": 1840348.193634758,
      "handling": 1437600.0,
      "extra stock": 3026516.9980022893,
-     "own vans": 3719411.3443702348,
-     "parcel from warehouse": 5064135.007502273,
+     "own vans": 3822035.203912725,
+     "parcel from warehouse": 5077885.672125053,
      "direct from sellers": 10710604.225632876
     },
-    "van_share": 0.4192317951453721,
+    "van_share": 0.4182448652974126,
     "direct_share": 0.3608962389970659,
     "vans": [
      {
@@ -4293,40 +4098,40 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 77.36409759521484,
-      "per_order": 12.103177663039112,
-      "stops_per_van": 44.23131672597865,
-      "vans_per_day": 46.833333333333336,
-      "km_per_order": 3.0598113423375275
-     },
-     {
-      "city": "Belo Horizonte",
-      "w": 2,
-      "per_week": 2,
-      "reach_km": 23.080900192260742,
-      "per_order": 11.363184986991298,
-      "stops_per_van": 44.2972972972973,
-      "vans_per_day": 6.166666666666667,
-      "km_per_order": 2.3332887087728733
-     },
-     {
-      "city": "Salvador",
-      "w": 7,
-      "per_week": 2,
-      "reach_km": 24.956499099731445,
-      "per_order": 12.875159738049328,
-      "stops_per_van": 37.8,
-      "vans_per_day": 2.5,
-      "km_per_order": 2.2931491560387456
+      "per_order": 12.292860178801009,
+      "stops_per_van": 43.45804195804196,
+      "vans_per_day": 47.666666666666664,
+      "km_per_order": 3.0885798666278643
      },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 11.023864857282835,
-      "stops_per_van": 46.6144578313253,
-      "vans_per_day": 13.833333333333334,
-      "km_per_order": 2.4428361676989634
+      "per_order": 11.837726263824514,
+      "stops_per_van": 44.52325581395349,
+      "vans_per_day": 14.333333333333334,
+      "km_per_order": 2.85365731631864
+     },
+     {
+      "city": "Belo Horizonte",
+      "w": 2,
+      "per_week": 2,
+      "reach_km": 23.080900192260742,
+      "per_order": 11.820531000904175,
+      "stops_per_van": 43.13157894736842,
+      "vans_per_day": 6.333333333333333,
+      "km_per_order": 2.54658347192309
+     },
+     {
+      "city": "Salvador",
+      "w": 7,
+      "per_week": 2,
+      "reach_km": 24.956499099731445,
+      "per_order": 13.300311285734944,
+      "stops_per_van": 37.8,
+      "vans_per_day": 2.5,
+      "km_per_order": 2.7183007037243594
      }
     ]
    },
@@ -4345,17 +4150,17 @@
      6,
      7
     ],
-    "total": 27538968.821418162,
+    "total": 27651738.552177772,
     "cost": {
      "sites": 1822800.0,
      "goods in": 2071022.841669079,
      "handling": 1556610.0,
      "extra stock": 3508937.825710533,
-     "own vans": 3976909.817387362,
-     "parcel from warehouse": 5659131.698293333,
+     "own vans": 4075928.8835241906,
+     "parcel from warehouse": 5672882.362916113,
      "direct from sellers": 8943556.638357855
     },
-    "van_share": 0.4417978127500667,
+    "van_share": 0.44081088290210724,
     "direct_share": 0.3079887970125367,
     "vans": [
      {
@@ -4363,50 +4168,50 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 77.36409759521484,
-      "per_order": 12.103177663039112,
-      "stops_per_van": 44.23131672597865,
-      "vans_per_day": 46.833333333333336,
-      "km_per_order": 3.0598113423375275
-     },
-     {
-      "city": "Belo Horizonte",
-      "w": 2,
-      "per_week": 2,
-      "reach_km": 23.080900192260742,
-      "per_order": 11.363184986991298,
-      "stops_per_van": 44.2972972972973,
-      "vans_per_day": 6.166666666666667,
-      "km_per_order": 2.3332887087728733
-     },
-     {
-      "city": "Porto Alegre",
-      "w": 6,
-      "per_week": 2,
-      "reach_km": 49.407798767089844,
-      "per_order": 15.218585875716741,
-      "stops_per_van": 34.529411764705884,
-      "vans_per_day": 4.25,
-      "km_per_order": 3.6342587888342877
-     },
-     {
-      "city": "Salvador",
-      "w": 7,
-      "per_week": 2,
-      "reach_km": 24.956499099731445,
-      "per_order": 12.875159738049328,
-      "stops_per_van": 37.8,
-      "vans_per_day": 2.5,
-      "km_per_order": 2.2931491560387456
+      "per_order": 12.292860178801009,
+      "stops_per_van": 43.45804195804196,
+      "vans_per_day": 47.666666666666664,
+      "km_per_order": 3.0885798666278643
      },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 11.023864857282835,
-      "stops_per_van": 46.6144578313253,
-      "vans_per_day": 13.833333333333334,
-      "km_per_order": 2.4428361676989634
+      "per_order": 11.837726263824514,
+      "stops_per_van": 44.52325581395349,
+      "vans_per_day": 14.333333333333334,
+      "km_per_order": 2.85365731631864
+     },
+     {
+      "city": "Belo Horizonte",
+      "w": 2,
+      "per_week": 2,
+      "reach_km": 23.080900192260742,
+      "per_order": 11.820531000904175,
+      "stops_per_van": 43.13157894736842,
+      "vans_per_day": 6.333333333333333,
+      "km_per_order": 2.54658347192309
+     },
+     {
+      "city": "Porto Alegre",
+      "w": 6,
+      "per_week": 2,
+      "reach_km": 49.407798767089844,
+      "per_order": 15.005536620062975,
+      "stops_per_van": 35.25,
+      "vans_per_day": 4.666666666666667,
+      "km_per_order": 3.658018889566522
+     },
+     {
+      "city": "Salvador",
+      "w": 7,
+      "per_week": 2,
+      "reach_km": 24.956499099731445,
+      "per_order": 13.300311285734944,
+      "stops_per_van": 37.8,
+      "vans_per_day": 2.5,
+      "km_per_order": 2.7183007037243594
      }
     ]
    }
@@ -4485,17 +4290,17 @@
     1,
     2
    ],
-   "total": 27433049.016007148,
+   "total": 27545061.485293165,
    "cost": {
     "sites": 1105200.0,
     "goods in": 1423755.2811493007,
     "handling": 1345140.0,
     "extra stock": 2469741.9013927937,
-    "own vans": 3587312.2054578485,
-    "parcel from warehouse": 4694379.861731815,
+    "own vans": 3685574.0101210847,
+    "parcel from warehouse": 4708130.526354595,
     "direct from sellers": 12807519.76627539
    },
-   "van_share": 0.4055481461723126,
+   "van_share": 0.40456121632435316,
    "direct_share": 0.4020005334755935,
    "vans": [
     {
@@ -4503,30 +4308,30 @@
      "w": 0,
      "per_week": 2,
      "reach_km": 77.36409759521484,
-     "per_order": 12.103177663039112,
-     "stops_per_van": 44.23131672597865,
-     "vans_per_day": 46.833333333333336,
-     "km_per_order": 3.0598113423375275
-    },
-    {
-     "city": "Belo Horizonte",
-     "w": 2,
-     "per_week": 2,
-     "reach_km": 23.080900192260742,
-     "per_order": 11.363184986991298,
-     "stops_per_van": 44.2972972972973,
-     "vans_per_day": 6.166666666666667,
-     "km_per_order": 2.3332887087728733
+     "per_order": 12.292860178801009,
+     "stops_per_van": 43.45804195804196,
+     "vans_per_day": 47.666666666666664,
+     "km_per_order": 3.0885798666278643
     },
     {
      "city": "Rio de Janeiro",
      "w": 1,
      "per_week": 2,
      "reach_km": 43.548500061035156,
-     "per_order": 11.023864857282835,
-     "stops_per_van": 46.6144578313253,
-     "vans_per_day": 13.833333333333334,
-     "km_per_order": 2.4428361676989634
+     "per_order": 11.837726263824514,
+     "stops_per_van": 44.52325581395349,
+     "vans_per_day": 14.333333333333334,
+     "km_per_order": 2.85365731631864
+    },
+    {
+     "city": "Belo Horizonte",
+     "w": 2,
+     "per_week": 2,
+     "reach_km": 23.080900192260742,
+     "per_order": 11.820531000904175,
+     "stops_per_van": 43.13157894736842,
+     "vans_per_day": 6.333333333333333,
+     "km_per_order": 2.54658347192309
     }
    ]
   },
@@ -4552,7 +4357,7 @@
    "vans": []
   },
   "average days: sellers direct": 7.1855787294847575,
-  "average days: ours": 5.229075127196868
+  "average days: ours": 5.229331740853997
  },
  {
   "volume": 10,
@@ -4571,17 +4376,17 @@
     2,
     7
    ],
-   "total": 27648435.59121722,
+   "total": 27764810.11538249,
    "cost": {
     "sites": 1464000.0,
     "goods in": 2664700.6792180045,
     "handling": 2249400.0,
     "extra stock": 2314296.8979101856,
-    "own vans": 3719411.3443702348,
-    "parcel from warehouse": 15236626.669718795,
+    "own vans": 3822035.203912725,
+    "parcel from warehouse": 15250377.334341573,
     "direct from sellers": 0.0
    },
-   "van_share": 0.4192317951453721,
+   "van_share": 0.4182448652974126,
    "direct_share": 0.0,
    "vans": [
     {
@@ -4589,40 +4394,40 @@
      "w": 0,
      "per_week": 2,
      "reach_km": 77.36409759521484,
-     "per_order": 12.103177663039112,
-     "stops_per_van": 44.23131672597865,
-     "vans_per_day": 46.833333333333336,
-     "km_per_order": 3.0598113423375275
-    },
-    {
-     "city": "Belo Horizonte",
-     "w": 2,
-     "per_week": 2,
-     "reach_km": 23.080900192260742,
-     "per_order": 11.363184986991298,
-     "stops_per_van": 44.2972972972973,
-     "vans_per_day": 6.166666666666667,
-     "km_per_order": 2.3332887087728733
-    },
-    {
-     "city": "Salvador",
-     "w": 7,
-     "per_week": 2,
-     "reach_km": 24.956499099731445,
-     "per_order": 12.875159738049328,
-     "stops_per_van": 37.8,
-     "vans_per_day": 2.5,
-     "km_per_order": 2.2931491560387456
+     "per_order": 12.292860178801009,
+     "stops_per_van": 43.45804195804196,
+     "vans_per_day": 47.666666666666664,
+     "km_per_order": 3.0885798666278643
     },
     {
      "city": "Rio de Janeiro",
      "w": 1,
      "per_week": 2,
      "reach_km": 43.548500061035156,
-     "per_order": 11.023864857282835,
-     "stops_per_van": 46.6144578313253,
-     "vans_per_day": 13.833333333333334,
-     "km_per_order": 2.4428361676989634
+     "per_order": 11.837726263824514,
+     "stops_per_van": 44.52325581395349,
+     "vans_per_day": 14.333333333333334,
+     "km_per_order": 2.85365731631864
+    },
+    {
+     "city": "Belo Horizonte",
+     "w": 2,
+     "per_week": 2,
+     "reach_km": 23.080900192260742,
+     "per_order": 11.820531000904175,
+     "stops_per_van": 43.13157894736842,
+     "vans_per_day": 6.333333333333333,
+     "km_per_order": 2.54658347192309
+    },
+    {
+     "city": "Salvador",
+     "w": 7,
+     "per_week": 2,
+     "reach_km": 24.956499099731445,
+     "per_order": 13.300311285734944,
+     "stops_per_van": 37.8,
+     "vans_per_day": 2.5,
+     "km_per_order": 2.7183007037243594
     }
    ]
   },
@@ -4634,13 +4439,13 @@
     "sites": [
      0
     ],
-    "total": 29774474.38336301,
+    "total": 29814148.378359765,
     "cost": {
      "sites": 382200.0,
      "goods in": 1994370.189545016,
      "handling": 2249400.0,
      "extra stock": 0.0,
-     "own vans": 2531500.6400012607,
+     "own vans": 2571174.634998019,
      "parcel from warehouse": 22617003.553816732,
      "direct from sellers": 0.0
     },
@@ -4652,10 +4457,10 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 77.36409759521484,
-      "per_order": 12.103177663039112,
-      "stops_per_van": 44.23131672597865,
-      "vans_per_day": 46.833333333333336,
-      "km_per_order": 3.0598113423375275
+      "per_order": 12.292860178801009,
+      "stops_per_van": 43.45804195804196,
+      "vans_per_day": 47.666666666666664,
+      "km_per_order": 3.0885798666278643
      }
     ]
    },
@@ -4668,17 +4473,17 @@
      0,
      1
     ],
-    "total": 28636515.198958524,
+    "total": 28735822.595978037,
     "cost": {
      "sites": 741000.0,
      "goods in": 2245250.2349953745,
      "handling": 2249400.0,
      "extra stock": 1022868.1827468169,
-     "own vans": 3271642.92651923,
-     "parcel from warehouse": 19106353.8546971,
+     "own vans": 3357199.6589159667,
+     "parcel from warehouse": 19120104.51931988,
      "direct from sellers": 0.0
     },
-    "van_share": 0.36849826620432113,
+    "van_share": 0.3675113363563617,
     "direct_share": 0.0,
     "vans": [
      {
@@ -4686,20 +4491,20 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 77.36409759521484,
-      "per_order": 12.103177663039112,
-      "stops_per_van": 44.23131672597865,
-      "vans_per_day": 46.833333333333336,
-      "km_per_order": 3.0598113423375275
+      "per_order": 12.292860178801009,
+      "stops_per_van": 43.45804195804196,
+      "vans_per_day": 47.666666666666664,
+      "km_per_order": 3.0885798666278643
      },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 11.023864857282835,
-      "stops_per_van": 46.6144578313253,
-      "vans_per_day": 13.833333333333334,
-      "km_per_order": 2.4428361676989634
+      "per_order": 11.837726263824514,
+      "stops_per_van": 44.52325581395349,
+      "vans_per_day": 14.333333333333334,
+      "km_per_order": 2.85365731631864
      }
     ]
    },
@@ -4714,17 +4519,17 @@
      1,
      2
     ],
-    "total": 27882202.638575576,
+    "total": 27994215.10786159,
     "cost": {
      "sites": 1105200.0,
      "goods in": 2341639.4337646626,
      "handling": 2249400.0,
      "extra stock": 1728069.7114998025,
-     "own vans": 3587312.2054578485,
-     "parcel from warehouse": 16870581.287853263,
+     "own vans": 3685574.0101210847,
+     "parcel from warehouse": 16884331.95247604,
      "direct from sellers": 0.0
     },
-    "van_share": 0.4055481461723126,
+    "van_share": 0.40456121632435316,
     "direct_share": 0.0,
     "vans": [
      {
@@ -4732,30 +4537,30 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 77.36409759521484,
-      "per_order": 12.103177663039112,
-      "stops_per_van": 44.23131672597865,
-      "vans_per_day": 46.833333333333336,
-      "km_per_order": 3.0598113423375275
-     },
-     {
-      "city": "Belo Horizonte",
-      "w": 2,
-      "per_week": 2,
-      "reach_km": 23.080900192260742,
-      "per_order": 11.363184986991298,
-      "stops_per_van": 44.2972972972973,
-      "vans_per_day": 6.166666666666667,
-      "km_per_order": 2.3332887087728733
+      "per_order": 12.292860178801009,
+      "stops_per_van": 43.45804195804196,
+      "vans_per_day": 47.666666666666664,
+      "km_per_order": 3.0885798666278643
      },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 11.023864857282835,
-      "stops_per_van": 46.6144578313253,
-      "vans_per_day": 13.833333333333334,
-      "km_per_order": 2.4428361676989634
+      "per_order": 11.837726263824514,
+      "stops_per_van": 44.52325581395349,
+      "vans_per_day": 14.333333333333334,
+      "km_per_order": 2.85365731631864
+     },
+     {
+      "city": "Belo Horizonte",
+      "w": 2,
+      "per_week": 2,
+      "reach_km": 23.080900192260742,
+      "per_order": 11.820531000904175,
+      "stops_per_van": 43.13157894736842,
+      "vans_per_day": 6.333333333333333,
+      "km_per_order": 2.54658347192309
      }
     ]
    },
@@ -4772,17 +4577,17 @@
      2,
      7
     ],
-    "total": 27648435.59121722,
+    "total": 27764810.11538249,
     "cost": {
      "sites": 1464000.0,
      "goods in": 2664700.6792180045,
      "handling": 2249400.0,
      "extra stock": 2314296.8979101856,
-     "own vans": 3719411.3443702348,
-     "parcel from warehouse": 15236626.669718795,
+     "own vans": 3822035.203912725,
+     "parcel from warehouse": 15250377.334341573,
      "direct from sellers": 0.0
     },
-    "van_share": 0.4192317951453721,
+    "van_share": 0.4182448652974126,
     "direct_share": 0.0,
     "vans": [
      {
@@ -4790,40 +4595,40 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 77.36409759521484,
-      "per_order": 12.103177663039112,
-      "stops_per_van": 44.23131672597865,
-      "vans_per_day": 46.833333333333336,
-      "km_per_order": 3.0598113423375275
-     },
-     {
-      "city": "Belo Horizonte",
-      "w": 2,
-      "per_week": 2,
-      "reach_km": 23.080900192260742,
-      "per_order": 11.363184986991298,
-      "stops_per_van": 44.2972972972973,
-      "vans_per_day": 6.166666666666667,
-      "km_per_order": 2.3332887087728733
-     },
-     {
-      "city": "Salvador",
-      "w": 7,
-      "per_week": 2,
-      "reach_km": 24.956499099731445,
-      "per_order": 12.875159738049328,
-      "stops_per_van": 37.8,
-      "vans_per_day": 2.5,
-      "km_per_order": 2.2931491560387456
+      "per_order": 12.292860178801009,
+      "stops_per_van": 43.45804195804196,
+      "vans_per_day": 47.666666666666664,
+      "km_per_order": 3.0885798666278643
      },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 11.023864857282835,
-      "stops_per_van": 46.6144578313253,
-      "vans_per_day": 13.833333333333334,
-      "km_per_order": 2.4428361676989634
+      "per_order": 11.837726263824514,
+      "stops_per_van": 44.52325581395349,
+      "vans_per_day": 14.333333333333334,
+      "km_per_order": 2.85365731631864
+     },
+     {
+      "city": "Belo Horizonte",
+      "w": 2,
+      "per_week": 2,
+      "reach_km": 23.080900192260742,
+      "per_order": 11.820531000904175,
+      "stops_per_van": 43.13157894736842,
+      "vans_per_day": 6.333333333333333,
+      "km_per_order": 2.54658347192309
+     },
+     {
+      "city": "Salvador",
+      "w": 7,
+      "per_week": 2,
+      "reach_km": 24.956499099731445,
+      "per_order": 13.300311285734944,
+      "stops_per_van": 37.8,
+      "vans_per_day": 2.5,
+      "km_per_order": 2.7183007037243594
      }
     ]
    },
@@ -4842,17 +4647,17 @@
      6,
      7
     ],
-    "total": 27750749.742509834,
+    "total": 27863519.473269444,
     "cost": {
      "sites": 1822800.0,
      "goods in": 2791568.5585898524,
      "handling": 2249400.0,
      "extra stock": 2840616.7924464406,
-     "own vans": 3976909.817387362,
-     "parcel from warehouse": 14069454.574086178,
+     "own vans": 4075928.8835241906,
+     "parcel from warehouse": 14083205.23870896,
      "direct from sellers": 0.0
     },
-    "van_share": 0.4417978127500667,
+    "van_share": 0.44081088290210724,
     "direct_share": 0.0,
     "vans": [
      {
@@ -4860,50 +4665,50 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 77.36409759521484,
-      "per_order": 12.103177663039112,
-      "stops_per_van": 44.23131672597865,
-      "vans_per_day": 46.833333333333336,
-      "km_per_order": 3.0598113423375275
-     },
-     {
-      "city": "Belo Horizonte",
-      "w": 2,
-      "per_week": 2,
-      "reach_km": 23.080900192260742,
-      "per_order": 11.363184986991298,
-      "stops_per_van": 44.2972972972973,
-      "vans_per_day": 6.166666666666667,
-      "km_per_order": 2.3332887087728733
-     },
-     {
-      "city": "Porto Alegre",
-      "w": 6,
-      "per_week": 2,
-      "reach_km": 49.407798767089844,
-      "per_order": 15.218585875716741,
-      "stops_per_van": 34.529411764705884,
-      "vans_per_day": 4.25,
-      "km_per_order": 3.6342587888342877
-     },
-     {
-      "city": "Salvador",
-      "w": 7,
-      "per_week": 2,
-      "reach_km": 24.956499099731445,
-      "per_order": 12.875159738049328,
-      "stops_per_van": 37.8,
-      "vans_per_day": 2.5,
-      "km_per_order": 2.2931491560387456
+      "per_order": 12.292860178801009,
+      "stops_per_van": 43.45804195804196,
+      "vans_per_day": 47.666666666666664,
+      "km_per_order": 3.0885798666278643
      },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 11.023864857282835,
-      "stops_per_van": 46.6144578313253,
-      "vans_per_day": 13.833333333333334,
-      "km_per_order": 2.4428361676989634
+      "per_order": 11.837726263824514,
+      "stops_per_van": 44.52325581395349,
+      "vans_per_day": 14.333333333333334,
+      "km_per_order": 2.85365731631864
+     },
+     {
+      "city": "Belo Horizonte",
+      "w": 2,
+      "per_week": 2,
+      "reach_km": 23.080900192260742,
+      "per_order": 11.820531000904175,
+      "stops_per_van": 43.13157894736842,
+      "vans_per_day": 6.333333333333333,
+      "km_per_order": 2.54658347192309
+     },
+     {
+      "city": "Porto Alegre",
+      "w": 6,
+      "per_week": 2,
+      "reach_km": 49.407798767089844,
+      "per_order": 15.005536620062975,
+      "stops_per_van": 35.25,
+      "vans_per_day": 4.666666666666667,
+      "km_per_order": 3.658018889566522
+     },
+     {
+      "city": "Salvador",
+      "w": 7,
+      "per_week": 2,
+      "reach_km": 24.956499099731445,
+      "per_order": 13.300311285734944,
+      "stops_per_van": 37.8,
+      "vans_per_day": 2.5,
+      "km_per_order": 2.7183007037243594
      }
     ]
    },
@@ -4912,7 +4717,7 @@
      "S\u00e3o Paulo",
      "Rio de Janeiro",
      "Belo Horizonte",
-     "Curitiba",
+     "Bras\u00edlia",
      "Porto Alegre",
      "Salvador"
     ],
@@ -4920,21 +4725,21 @@
      0,
      1,
      2,
-     4,
+     3,
      6,
      7
     ],
-    "total": 28051396.570394352,
+    "total": 28128244.540768087,
     "cost": {
-     "sites": 2181600.0,
-     "goods in": 2831790.5884648403,
+     "sites": 2212800.0,
+     "goods in": 2839792.9417757737,
      "handling": 2249400.0,
-     "extra stock": 3438481.1968662175,
-     "own vans": 4208414.855049831,
-     "parcel from warehouse": 13141709.930013463,
+     "extra stock": 3341675.466237407,
+     "own vans": 4266434.5228618635,
+     "parcel from warehouse": 13218141.609893043,
      "direct from sellers": 0.0
     },
-    "van_share": 0.4610162710056015,
+    "van_share": 0.45950920245398774,
     "direct_share": 0.0,
     "vans": [
      {
@@ -4942,60 +4747,60 @@
       "w": 0,
       "per_week": 2,
       "reach_km": 77.36409759521484,
-      "per_order": 12.103177663039112,
-      "stops_per_van": 44.23131672597865,
-      "vans_per_day": 46.833333333333336,
-      "km_per_order": 3.0598113423375275
-     },
-     {
-      "city": "Belo Horizonte",
-      "w": 2,
-      "per_week": 2,
-      "reach_km": 23.080900192260742,
-      "per_order": 11.363184986991298,
-      "stops_per_van": 44.2972972972973,
-      "vans_per_day": 6.166666666666667,
-      "km_per_order": 2.3332887087728733
-     },
-     {
-      "city": "Porto Alegre",
-      "w": 6,
-      "per_week": 2,
-      "reach_km": 49.407798767089844,
-      "per_order": 15.218585875716741,
-      "stops_per_van": 34.529411764705884,
-      "vans_per_day": 4.25,
-      "km_per_order": 3.6342587888342877
-     },
-     {
-      "city": "Curitiba",
-      "w": 4,
-      "per_week": 2,
-      "reach_km": 18.926799774169922,
-      "per_order": 16.065582072343453,
-      "stops_per_van": 33.5625,
-      "vans_per_day": 4.0,
-      "km_per_order": 4.147518757632095
-     },
-     {
-      "city": "Salvador",
-      "w": 7,
-      "per_week": 2,
-      "reach_km": 24.956499099731445,
-      "per_order": 12.875159738049328,
-      "stops_per_van": 37.8,
-      "vans_per_day": 2.5,
-      "km_per_order": 2.2931491560387456
+      "per_order": 12.292860178801009,
+      "stops_per_van": 43.45804195804196,
+      "vans_per_day": 47.666666666666664,
+      "km_per_order": 3.0885798666278643
      },
      {
       "city": "Rio de Janeiro",
       "w": 1,
       "per_week": 2,
       "reach_km": 43.548500061035156,
-      "per_order": 11.023864857282835,
-      "stops_per_van": 46.6144578313253,
-      "vans_per_day": 13.833333333333334,
-      "km_per_order": 2.4428361676989634
+      "per_order": 11.837726263824514,
+      "stops_per_van": 44.52325581395349,
+      "vans_per_day": 14.333333333333334,
+      "km_per_order": 2.85365731631864
+     },
+     {
+      "city": "Belo Horizonte",
+      "w": 2,
+      "per_week": 2,
+      "reach_km": 23.080900192260742,
+      "per_order": 11.820531000904175,
+      "stops_per_van": 43.13157894736842,
+      "vans_per_day": 6.333333333333333,
+      "km_per_order": 2.54658347192309
+     },
+     {
+      "city": "Porto Alegre",
+      "w": 6,
+      "per_week": 2,
+      "reach_km": 49.407798767089844,
+      "per_order": 15.005536620062975,
+      "stops_per_van": 35.25,
+      "vans_per_day": 4.666666666666667,
+      "km_per_order": 3.658018889566522
+     },
+     {
+      "city": "Bras\u00edlia",
+      "w": 3,
+      "per_week": 2,
+      "reach_km": 24.95509910583496,
+      "per_order": 13.588134046909644,
+      "stops_per_van": 37.31818181818182,
+      "vans_per_day": 3.6666666666666665,
+      "km_per_order": 2.8694982369218223
+     },
+     {
+      "city": "Salvador",
+      "w": 7,
+      "per_week": 2,
+      "reach_km": 24.956499099731445,
+      "per_order": 13.300311285734944,
+      "stops_per_van": 37.8,
+      "vans_per_day": 2.5,
+      "km_per_order": 2.7183007037243594
      }
     ]
    }
@@ -5082,17 +4887,17 @@
     2,
     3
    ],
-   "total": 28143639.002907686,
+   "total": 28240958.49313264,
    "cost": {
     "sites": 1495200.0,
     "goods in": 2455943.093266497,
     "handling": 2249400.0,
     "extra stock": 2343345.7257044506,
-    "own vans": 3792510.823856581,
-    "parcel from warehouse": 15807239.360080156,
+    "own vans": 3876079.6494587576,
+    "parcel from warehouse": 15820990.024702936,
     "direct from sellers": 0.0
    },
-   "van_share": 0.4242464657241931,
+   "van_share": 0.42325953587623366,
    "direct_share": 0.0,
    "vans": [
     {
@@ -5100,40 +4905,40 @@
      "w": 0,
      "per_week": 2,
      "reach_km": 77.36409759521484,
-     "per_order": 12.103177663039112,
-     "stops_per_van": 44.23131672597865,
-     "vans_per_day": 46.833333333333336,
-     "km_per_order": 3.0598113423375275
-    },
-    {
-     "city": "Belo Horizonte",
-     "w": 2,
-     "per_week": 2,
-     "reach_km": 23.080900192260742,
-     "per_order": 11.363184986991298,
-     "stops_per_van": 44.2972972972973,
-     "vans_per_day": 6.166666666666667,
-     "km_per_order": 2.3332887087728733
-    },
-    {
-     "city": "Bras\u00edlia",
-     "w": 3,
-     "per_week": 2,
-     "reach_km": 24.95509910583496,
-     "per_order": 14.636135406471649,
-     "stops_per_van": 34.357142857142854,
-     "vans_per_day": 3.5,
-     "km_per_order": 2.993723764060008
+     "per_order": 12.292860178801009,
+     "stops_per_van": 43.45804195804196,
+     "vans_per_day": 47.666666666666664,
+     "km_per_order": 3.0885798666278643
     },
     {
      "city": "Rio de Janeiro",
      "w": 1,
      "per_week": 2,
      "reach_km": 43.548500061035156,
-     "per_order": 11.023864857282835,
-     "stops_per_van": 46.6144578313253,
-     "vans_per_day": 13.833333333333334,
-     "km_per_order": 2.4428361676989634
+     "per_order": 11.837726263824514,
+     "stops_per_van": 44.52325581395349,
+     "vans_per_day": 14.333333333333334,
+     "km_per_order": 2.85365731631864
+    },
+    {
+     "city": "Belo Horizonte",
+     "w": 2,
+     "per_week": 2,
+     "reach_km": 23.080900192260742,
+     "per_order": 11.820531000904175,
+     "stops_per_van": 43.13157894736842,
+     "vans_per_day": 6.333333333333333,
+     "km_per_order": 2.54658347192309
+    },
+    {
+     "city": "Bras\u00edlia",
+     "w": 3,
+     "per_week": 2,
+     "reach_km": 24.95509910583496,
+     "per_order": 13.588134046909644,
+     "stops_per_van": 37.31818181818182,
+     "vans_per_day": 3.6666666666666665,
+     "km_per_order": 2.8694982369218223
     }
    ]
   },
@@ -5150,17 +4955,17 @@
     2,
     43
    ],
-   "total": 27654149.95346953,
+   "total": 27766162.422755543,
    "cost": {
     "sites": 1464000.0,
     "goods in": 2637773.1339729554,
     "handling": 2249400.0,
     "extra stock": 2314464.049310121,
-    "own vans": 3587312.2054578485,
-    "parcel from warehouse": 15401200.5647286,
+    "own vans": 3685574.0101210847,
+    "parcel from warehouse": 15414951.22935138,
     "direct from sellers": 0.0
    },
-   "van_share": 0.4055481461723126,
+   "van_share": 0.40456121632435316,
    "direct_share": 0.0,
    "vans": [
     {
@@ -5168,34 +4973,34 @@
      "w": 0,
      "per_week": 2,
      "reach_km": 77.36409759521484,
-     "per_order": 12.103177663039112,
-     "stops_per_van": 44.23131672597865,
-     "vans_per_day": 46.833333333333336,
-     "km_per_order": 3.0598113423375275
-    },
-    {
-     "city": "Belo Horizonte",
-     "w": 2,
-     "per_week": 2,
-     "reach_km": 23.080900192260742,
-     "per_order": 11.363184986991298,
-     "stops_per_van": 44.2972972972973,
-     "vans_per_day": 6.166666666666667,
-     "km_per_order": 2.3332887087728733
+     "per_order": 12.292860178801009,
+     "stops_per_van": 43.45804195804196,
+     "vans_per_day": 47.666666666666664,
+     "km_per_order": 3.0885798666278643
     },
     {
      "city": "Rio de Janeiro",
      "w": 1,
      "per_week": 2,
      "reach_km": 43.548500061035156,
-     "per_order": 11.023864857282835,
-     "stops_per_van": 46.6144578313253,
-     "vans_per_day": 13.833333333333334,
-     "km_per_order": 2.4428361676989634
+     "per_order": 11.837726263824514,
+     "stops_per_van": 44.52325581395349,
+     "vans_per_day": 14.333333333333334,
+     "km_per_order": 2.85365731631864
+    },
+    {
+     "city": "Belo Horizonte",
+     "w": 2,
+     "per_week": 2,
+     "reach_km": 23.080900192260742,
+     "per_order": 11.820531000904175,
+     "stops_per_van": 43.13157894736842,
+     "vans_per_day": 6.333333333333333,
+     "km_per_order": 2.54658347192309
     }
    ]
   },
   "average days: sellers direct": 7.1855787294847575,
-  "average days: ours": 4.677052502140517
+  "average days: ours": 4.677309115797646
  }
 ]

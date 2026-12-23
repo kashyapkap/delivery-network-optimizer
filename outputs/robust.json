@@ -1,0 +1,418 @@
+{
+ "seen": {
+  "drift": {
+   "S\u00e3o Paulo": 1.0824313044743308,
+   "South": 0.9459230060323359,
+   "Rio de Janeiro": 0.903887495799142,
+   "Minas Gerais": 0.9421665291092938,
+   "Other": 0.9486585679380227,
+   "Northeast": 0.9594445052299437
+  },
+  "quietest": 0.6702587356628434,
+  "busiest": 1.1780741531074954,
+  "first month share": {
+   "Minas Gerais": 0.11819484240687679,
+   "Northeast": 0.11294173829990449,
+   "Other": 0.10291308500477554,
+   "Rio de Janeiro": 0.14255014326647564,
+   "South": 0.1444603629417383,
+   "S\u00e3o Paulo": 0.37893982808022925
+  },
+  "last month share": {
+   "Minas Gerais": 0.10972178805876837,
+   "Northeast": 0.06861519224757737,
+   "Other": 0.08002500781494216,
+   "Rio de Janeiro": 0.11472335104720226,
+   "South": 0.128633948108784,
+   "S\u00e3o Paulo": 0.49828071272272584
+  }
+ },
+ "power": {
+  "stops": 0.3235760913964545,
+  "km": -0.40954362668389416
+ },
+ "density check": {
+  "options": 20,
+  "average miss": 0.04744739447019897,
+  "bias": 0.042916176342345735
+ },
+ "design": 300,
+ "fresh": 300,
+ "volumes": {
+  "5": {
+   "cities compared": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador",
+    "Feira de Santana"
+   ],
+   "sets compared": 32,
+   "robust plan is cheaper by": 0.0,
+   "give or take": 0.0,
+   "quick against solver": 3.3306690738754696e-16,
+   "outside city would help": false,
+   "plans": {
+    "planned for one future": {
+     "cities": [],
+     "average_cost": 12630553.787063729,
+     "average_regret": 0.7557124925951301,
+     "bad_regret": 4.436966069496726,
+     "worst_regret": 9.80500658371335,
+     "loses_to_none": 0.0,
+     "average_saving": 0.0
+    },
+    "best on average": {
+     "cities": [],
+     "average_cost": 12630553.787063729,
+     "average_regret": 0.7557124925951301,
+     "bad_regret": 4.436966069496726,
+     "worst_regret": 9.80500658371335,
+     "loses_to_none": 0.0,
+     "average_saving": 0.0
+    },
+    "smallest worst case": {
+     "cities": [
+      "Rio de Janeiro"
+     ],
+     "average_cost": 12863787.936092138,
+     "average_regret": 2.8160931868592978,
+     "bad_regret": 5.650461066461288,
+     "worst_regret": 8.075525602399992,
+     "loses_to_none": 0.8866666666666667,
+     "average_saving": -1.8465868794073748
+    },
+    "open nothing": {
+     "cities": [],
+     "average_cost": 12630553.787063729,
+     "average_regret": 0.7557124925951301,
+     "bad_regret": 4.436966069496726,
+     "worst_regret": 9.80500658371335,
+     "loses_to_none": 0.0,
+     "average_saving": 0.0
+    }
+   },
+   "by size": {
+    "1": {
+     "cities": [
+      "S\u00e3o Paulo"
+     ],
+     "average_cost": 12769180.020822324,
+     "average_regret": 2.1955519126426273,
+     "bad_regret": 6.079293424882013,
+     "worst_regret": 8.938401706637954,
+     "loses_to_none": 0.6766666666666666,
+     "average_saving": -1.0975467591973542
+    },
+    "2": {
+     "cities": [
+      "S\u00e3o Paulo",
+      "Feira de Santana"
+     ],
+     "average_cost": 12983935.805195004,
+     "average_regret": 4.0751698115721755,
+     "bad_regret": 10.937149197133328,
+     "worst_regret": 14.810230696504556,
+     "loses_to_none": 0.7666666666666667,
+     "average_saving": -2.7978347116752067
+    },
+    "3": {
+     "cities": [
+      "S\u00e3o Paulo",
+      "Rio de Janeiro",
+      "Feira de Santana"
+     ],
+     "average_cost": 13189152.12574061,
+     "average_regret": 5.919572865935844,
+     "bad_regret": 16.361704343317548,
+     "worst_regret": 21.631112286511822,
+     "loses_to_none": 0.8,
+     "average_saving": -4.422595779204874
+    },
+    "4": {
+     "cities": [
+      "S\u00e3o Paulo",
+      "Rio de Janeiro",
+      "Belo Horizonte",
+      "Feira de Santana"
+     ],
+     "average_cost": 13590351.351372441,
+     "average_regret": 9.30270343419078,
+     "bad_regret": 22.722637846835987,
+     "worst_regret": 29.450342754971913,
+     "loses_to_none": 0.8733333333333333,
+     "average_saving": -7.599014108880486
+    }
+   },
+   "nothing is cheapest": 0.6666666666666666,
+   "chosen": {
+    "S\u00e3o Paulo": 0.3233333333333333,
+    "Rio de Janeiro": 0.12666666666666668,
+    "Belo Horizonte": 0.006666666666666667,
+    "Salvador": 0.01,
+    "Feira de Santana": 0.11
+   }
+  },
+  "7": {
+   "cities compared": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador",
+    "Feira de Santana"
+   ],
+   "sets compared": 32,
+   "robust plan is cheaper by": 220163.07189691672,
+   "give or take": 56297.07926923036,
+   "quick against solver": 3.3306690738754696e-16,
+   "outside city would help": false,
+   "plans": {
+    "planned for one future": {
+     "cities": [
+      "S\u00e3o Paulo",
+      "Rio de Janeiro",
+      "Feira de Santana"
+     ],
+     "average_cost": 17804603.501712747,
+     "average_regret": 3.166099245352434,
+     "bad_regret": 11.638462630980055,
+     "worst_regret": 17.236869113619456,
+     "loses_to_none": 0.5766666666666667,
+     "average_saving": -0.6889653787010896
+    },
+    "best on average": {
+     "cities": [
+      "S\u00e3o Paulo"
+     ],
+     "average_cost": 17584440.429815833,
+     "average_regret": 1.6255401034389485,
+     "bad_regret": 4.9273476143409765,
+     "worst_regret": 7.139584769062712,
+     "loses_to_none": 0.44666666666666666,
+     "average_saving": 0.5561054212054772
+    },
+    "smallest worst case": {
+     "cities": [
+      "S\u00e3o Paulo"
+     ],
+     "average_cost": 17584440.429815833,
+     "average_regret": 1.6255401034389485,
+     "bad_regret": 4.9273476143409765,
+     "worst_regret": 7.139584769062712,
+     "loses_to_none": 0.44666666666666666,
+     "average_saving": 0.5561054212054772
+    },
+    "open nothing": {
+     "cities": [],
+     "average_cost": 17682775.301889222,
+     "average_regret": 1.9164441846326645,
+     "bad_regret": 8.154274439719297,
+     "worst_regret": 13.60493754122729,
+     "loses_to_none": 0.0,
+     "average_saving": 0.0
+    }
+   },
+   "by size": {
+    "1": {
+     "cities": [
+      "S\u00e3o Paulo"
+     ],
+     "average_cost": 17584440.429815833,
+     "average_regret": 1.6255401034389485,
+     "bad_regret": 4.9273476143409765,
+     "worst_regret": 7.139584769062712,
+     "loses_to_none": 0.44666666666666666,
+     "average_saving": 0.5561054212054772
+    },
+    "2": {
+     "cities": [
+      "S\u00e3o Paulo",
+      "Rio de Janeiro"
+     ],
+     "average_cost": 17681855.43676964,
+     "average_regret": 2.341051661041681,
+     "bad_regret": 8.153916321472526,
+     "worst_regret": 12.634677294131592,
+     "loses_to_none": 0.52,
+     "average_saving": 0.005202040425666965
+    },
+    "3": {
+     "cities": [
+      "S\u00e3o Paulo",
+      "Rio de Janeiro",
+      "Feira de Santana"
+     ],
+     "average_cost": 17804603.501712747,
+     "average_regret": 3.166099245352434,
+     "bad_regret": 11.638462630980055,
+     "worst_regret": 17.236869113619456,
+     "loses_to_none": 0.5766666666666667,
+     "average_saving": -0.6889653787010896
+    },
+    "4": {
+     "cities": [
+      "S\u00e3o Paulo",
+      "Rio de Janeiro",
+      "Belo Horizonte",
+      "Feira de Santana"
+     ],
+     "average_cost": 18176346.216787294,
+     "average_regret": 5.442565129819335,
+     "bad_regret": 16.21996894783776,
+     "worst_regret": 23.276457608364765,
+     "loses_to_none": 0.6833333333333333,
+     "average_saving": -2.7912525408007482
+    }
+   },
+   "nothing is cheapest": 0.43333333333333335,
+   "chosen": {
+    "S\u00e3o Paulo": 0.5566666666666666,
+    "Rio de Janeiro": 0.3433333333333333,
+    "Belo Horizonte": 0.03666666666666667,
+    "Salvador": 0.06666666666666667,
+    "Feira de Santana": 0.22666666666666666
+   }
+  },
+  "10": {
+   "cities compared": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Porto Alegre",
+    "Salvador",
+    "Feira de Santana"
+   ],
+   "sets compared": 63,
+   "robust plan is cheaper by": 3253.55336095045,
+   "give or take": 37579.26149015802,
+   "quick against solver": 4.440892098500626e-16,
+   "outside city would help": false,
+   "plans": {
+    "planned for one future": {
+     "cities": [
+      "S\u00e3o Paulo",
+      "Rio de Janeiro",
+      "Salvador"
+     ],
+     "average_cost": 24709841.4329929,
+     "average_regret": 1.7425234866760588,
+     "bad_regret": 8.118920466359338,
+     "worst_regret": 14.107411465990904,
+     "loses_to_none": 0.37,
+     "average_saving": 2.1822722519861615
+    },
+    "best on average": {
+     "cities": [
+      "S\u00e3o Paulo",
+      "Rio de Janeiro"
+     ],
+     "average_cost": 24706587.879631948,
+     "average_regret": 1.643149321666596,
+     "bad_regret": 5.593062488246258,
+     "worst_regret": 10.246856132926641,
+     "loses_to_none": 0.33,
+     "average_saving": 2.1951519460035485
+    },
+    "smallest worst case": {
+     "cities": [
+      "S\u00e3o Paulo",
+      "Feira de Santana"
+     ],
+     "average_cost": 24813379.831506275,
+     "average_regret": 2.037901296417088,
+     "bad_regret": 5.7328223452328055,
+     "worst_regret": 9.503494506564403,
+     "loses_to_none": 0.3466666666666667,
+     "average_saving": 1.7723994932025366
+    },
+    "open nothing": {
+     "cities": [],
+     "average_cost": 25261107.574127458,
+     "average_regret": 3.5797072326942376,
+     "bad_regret": 11.241744611436129,
+     "worst_regret": 17.319020966319563,
+     "loses_to_none": 0.0,
+     "average_saving": 0.0
+    }
+   },
+   "by size": {
+    "1": {
+     "cities": [
+      "S\u00e3o Paulo"
+     ],
+     "average_cost": 24784978.09058948,
+     "average_regret": 1.848985607401991,
+     "bad_regret": 5.625436979558267,
+     "worst_regret": 8.90844269516602,
+     "loses_to_none": 0.29333333333333333,
+     "average_saving": 1.884832175868778
+    },
+    "2": {
+     "cities": [
+      "S\u00e3o Paulo",
+      "Rio de Janeiro"
+     ],
+     "average_cost": 24706587.879631948,
+     "average_regret": 1.643149321666596,
+     "bad_regret": 5.593062488246258,
+     "worst_regret": 10.246856132926641,
+     "loses_to_none": 0.33,
+     "average_saving": 2.1951519460035485
+    },
+    "3": {
+     "cities": [
+      "S\u00e3o Paulo",
+      "Rio de Janeiro",
+      "Feira de Santana"
+     ],
+     "average_cost": 24709776.42696933,
+     "average_regret": 1.7321536374247748,
+     "bad_regret": 8.190702830592551,
+     "worst_regret": 13.956981102551103,
+     "loses_to_none": 0.36333333333333334,
+     "average_saving": 2.1825295883811657
+    },
+    "4": {
+     "cities": [
+      "S\u00e3o Paulo",
+      "Rio de Janeiro",
+      "Belo Horizonte",
+      "Feira de Santana"
+     ],
+     "average_cost": 25035285.626977146,
+     "average_regret": 3.1585924294812138,
+     "bad_regret": 12.1011186654754,
+     "worst_regret": 19.03148943541506,
+     "loses_to_none": 0.45,
+     "average_saving": 0.8939510925546346
+    }
+   },
+   "nothing is cheapest": 0.26666666666666666,
+   "chosen": {
+    "S\u00e3o Paulo": 0.71,
+    "Rio de Janeiro": 0.5866666666666667,
+    "Belo Horizonte": 0.1,
+    "Porto Alegre": 0.02666666666666667,
+    "Salvador": 0.25,
+    "Feira de Santana": 0.24333333333333335
+   }
+  }
+ },
+ "closures": [
+  {
+   "city": "S\u00e3o Paulo",
+   "extra": 167042.43184947595,
+   "month": 2073672.9526804946
+  },
+  {
+   "city": "Rio de Janeiro",
+   "extra": 138896.41207140032,
+   "month": 2073672.9526804946
+  },
+  {
+   "city": "Salvador",
+   "extra": 101367.79266465548,
+   "month": 2073672.9526804946
+  }
+ ]
+}

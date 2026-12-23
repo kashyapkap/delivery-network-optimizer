@@ -1,0 +1,512 @@
+{
+ "days": 7,
+ "slow": 21,
+ "van share": 0.95,
+ "direct fast": 0.48587182400893647,
+ "direct slow": 0.08186566443424452,
+ "check": {
+  "fast": {
+   "parcels": 24980,
+   "real": 0.4876701361088871,
+   "guess": 0.48960093214446804,
+   "average gap in points": 2.7267773808942373,
+   "groups": 21
+  },
+  "slow": {
+   "parcels": 24980,
+   "real": 0.07918334667734188,
+   "guess": 0.08129603675146417,
+   "average gap in points": 1.7392336065957315,
+   "groups": 21
+  },
+  "fast by quarter": {
+   "2017Q3": 0.4707567438529482,
+   "2017Q4": 0.4028723465125594,
+   "2018Q1": 0.3609601231420463,
+   "2018Q2": 0.5536366821845122,
+   "2018Q3": 0.7127584309409638
+  }
+ },
+ "plans": [
+  {
+   "volume": 1,
+   "price": 0.0,
+   "cities": [],
+   "total": 2867447.3368033823,
+   "fast": 0.48587182400893647,
+   "slow": 0.08186566443424452,
+   "van_share": 0.0,
+   "direct_share": 1.0,
+   "orders": 74980.0,
+   "extra": 0.0,
+   "per extra fast order": 0.0
+  },
+  {
+   "volume": 1,
+   "price": 2.0,
+   "cities": [],
+   "total": 2867447.336803382,
+   "fast": 0.48587182400893647,
+   "slow": 0.08186566443424452,
+   "van_share": 0.0,
+   "direct_share": 1.0,
+   "orders": 74980.0,
+   "extra": -4.656612873077393e-10,
+   "per extra fast order": 0.0
+  },
+  {
+   "volume": 1,
+   "price": 4.0,
+   "cities": [],
+   "total": 2867447.3368033823,
+   "fast": 0.48587182400893647,
+   "slow": 0.08186566443424452,
+   "van_share": 0.0,
+   "direct_share": 1.0,
+   "orders": 74980.0,
+   "extra": 0.0,
+   "per extra fast order": 0.0
+  },
+  {
+   "volume": 1,
+   "price": 6.0,
+   "cities": [],
+   "total": 2867447.3368033823,
+   "fast": 0.48587182400893647,
+   "slow": 0.08186566443424452,
+   "van_share": 0.0,
+   "direct_share": 1.0,
+   "orders": 74980.0,
+   "extra": 0.0,
+   "per extra fast order": 0.0
+  },
+  {
+   "volume": 1,
+   "price": 8.0,
+   "cities": [],
+   "total": 2867447.3368033823,
+   "fast": 0.48587182400893647,
+   "slow": 0.08186566443424452,
+   "van_share": 0.0,
+   "direct_share": 1.0,
+   "orders": 74980.0,
+   "extra": 0.0,
+   "per extra fast order": 0.0
+  },
+  {
+   "volume": 1,
+   "price": 10.0,
+   "cities": [],
+   "total": 2867447.3368033823,
+   "fast": 0.48587182400893647,
+   "slow": 0.08186566443424452,
+   "van_share": 0.0,
+   "direct_share": 1.0,
+   "orders": 74980.0,
+   "extra": 0.0,
+   "per extra fast order": 0.0
+  },
+  {
+   "volume": 1,
+   "price": 15.0,
+   "cities": [],
+   "total": 2867447.3368033823,
+   "fast": 0.48587182400893647,
+   "slow": 0.08186566443424452,
+   "van_share": 0.0,
+   "direct_share": 1.0,
+   "orders": 74980.0,
+   "extra": 0.0,
+   "per extra fast order": 0.0
+  },
+  {
+   "volume": 1,
+   "price": 20.0,
+   "cities": [],
+   "total": 2867447.3368033823,
+   "fast": 0.48587182400893647,
+   "slow": 0.08186566443424452,
+   "van_share": 0.0,
+   "direct_share": 1.0,
+   "orders": 74980.0,
+   "extra": 0.0,
+   "per extra fast order": 0.0
+  },
+  {
+   "volume": 1,
+   "price": 30.0,
+   "cities": [],
+   "total": 2867447.336803382,
+   "fast": 0.48587182400893647,
+   "slow": 0.08186566443424452,
+   "van_share": 0.0,
+   "direct_share": 1.0,
+   "orders": 74980.0,
+   "extra": -4.656612873077393e-10,
+   "per extra fast order": 0.0
+  },
+  {
+   "volume": 1,
+   "price": 50.0,
+   "cities": [],
+   "total": 2867447.336803382,
+   "fast": 0.48587182400893647,
+   "slow": 0.08186566443424452,
+   "van_share": 0.0,
+   "direct_share": 1.0,
+   "orders": 74980.0,
+   "extra": -4.656612873077393e-10,
+   "per extra fast order": 0.0
+  },
+  {
+   "volume": 5,
+   "price": 0.0,
+   "cities": [],
+   "total": 14337236.684016911,
+   "fast": 0.48587182400893647,
+   "slow": 0.08186566443424452,
+   "van_share": 0.0,
+   "direct_share": 1.0,
+   "orders": 374900.0,
+   "extra": 0.0,
+   "per extra fast order": 0.0
+  },
+  {
+   "volume": 5,
+   "price": 2.0,
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "total": 14364496.182492495,
+   "fast": 0.6048451208898846,
+   "slow": 0.0601658119642509,
+   "van_share": 0.33042144571885834,
+   "direct_share": 0.5433982395305414,
+   "orders": 374900.0,
+   "extra": 27259.49847558327,
+   "per extra fast order": 0.6111571885789199
+  },
+  {
+   "volume": 5,
+   "price": 4.0,
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "total": 14364496.182492493,
+   "fast": 0.6048451208898846,
+   "slow": 0.0601658119642509,
+   "van_share": 0.33042144571885834,
+   "direct_share": 0.5433982395305414,
+   "orders": 374900.0,
+   "extra": 27259.498475581408,
+   "per extra fast order": 0.6111571885788781
+  },
+  {
+   "volume": 5,
+   "price": 6.0,
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "total": 14376274.286350595,
+   "fast": 0.6070762944879882,
+   "slow": 0.05998179003601134,
+   "van_share": 0.33042144571885834,
+   "direct_share": 0.5283942384635902,
+   "orders": 374900.0,
+   "extra": 39037.60233368352,
+   "per extra fast order": 0.8591105588407393
+  },
+  {
+   "volume": 5,
+   "price": 8.0,
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "total": 14378591.33033406,
+   "fast": 0.6074433259662275,
+   "slow": 0.059952662253082295,
+   "van_share": 0.33042144571885834,
+   "direct_share": 0.5244598559615897,
+   "orders": 374900.0,
+   "extra": 41354.64631714858,
+   "per extra fast order": 0.907354689729275
+  },
+  {
+   "volume": 5,
+   "price": 10.0,
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "total": 14379639.169269992,
+   "fast": 0.6075883514327767,
+   "slow": 0.059943056093467284,
+   "van_share": 0.33042144571885834,
+   "direct_share": 0.5224593224859962,
+   "orders": 374900.0,
+   "extra": 42402.485253080726,
+   "per extra fast order": 0.9292366231882542
+  },
+  {
+   "volume": 5,
+   "price": 15.0,
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 14498135.95314439,
+   "fast": 0.6327319329155646,
+   "slow": 0.047021959528543496,
+   "van_share": 0.34410509469191786,
+   "direct_share": 0.41186983195518806,
+   "orders": 374900.0,
+   "extra": 160899.26912747882,
+   "per extra fast order": 2.9223672013180733
+  },
+  {
+   "volume": 5,
+   "price": 20.0,
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 14507930.243407773,
+   "fast": 0.6333584775905243,
+   "slow": 0.046639293271194454,
+   "van_share": 0.34410509469191786,
+   "direct_share": 0.4017604694585223,
+   "orders": 374900.0,
+   "extra": 170693.55939086154,
+   "per extra fast order": 3.0870877360729927
+  },
+  {
+   "volume": 5,
+   "price": 30.0,
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 14794237.4226663,
+   "fast": 0.6647234441156685,
+   "slow": 0.04329090510383181,
+   "van_share": 0.38115497465990933,
+   "direct_share": 0.2804747932782075,
+   "orders": 374900.0,
+   "extra": 457000.7386493888,
+   "per extra fast order": 6.8156704460264645
+  },
+  {
+   "volume": 5,
+   "price": 50.0,
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Porto Alegre",
+    "Salvador"
+   ],
+   "total": 15176034.120426575,
+   "fast": 0.6904530624654853,
+   "slow": 0.038736700117056516,
+   "van_share": 0.4037209922646039,
+   "direct_share": 0.20801547079221125,
+   "orders": 374900.0,
+   "extra": 838797.4364096634,
+   "per extra fast order": 10.936436879154881
+  },
+  {
+   "volume": 10,
+   "price": 0.0,
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 27262860.833544746,
+   "fast": 0.6274975402681963,
+   "slow": 0.04740908670011137,
+   "van_share": 0.3811949853294212,
+   "direct_share": 0.4720192051213657,
+   "orders": 749800.0,
+   "extra": 0.0,
+   "per extra fast order": 0.0
+  },
+  {
+   "volume": 10,
+   "price": 2.0,
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 27274907.68787026,
+   "fast": 0.6294196132893679,
+   "slow": 0.04727464752361129,
+   "van_share": 0.3811949853294212,
+   "direct_share": 0.45470792211256333,
+   "orders": 749800.0,
+   "extra": 12046.854325514287,
+   "per extra fast order": 8.359077269984533
+  },
+  {
+   "volume": 10,
+   "price": 4.0,
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 27276899.121989775,
+   "fast": 0.6294328007394832,
+   "slow": 0.047233937945803064,
+   "van_share": 0.3811949853294212,
+   "direct_share": 0.4541077620698853,
+   "orders": 749800.0,
+   "extra": 14038.288445029408,
+   "per extra fast order": 9.674517165689688
+  },
+  {
+   "volume": 10,
+   "price": 6.0,
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 27391984.63671598,
+   "fast": 0.6618629043200474,
+   "slow": 0.04411172501584991,
+   "van_share": 0.4182448652974126,
+   "direct_share": 0.3345958922379301,
+   "orders": 749800.0,
+   "extra": 129123.80317123234,
+   "per extra fast order": 5.011179092030816
+  },
+  {
+   "volume": 10,
+   "price": 8.0,
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 27394347.09321544,
+   "fast": 0.6621925884354906,
+   "slow": 0.04409074505784696,
+   "van_share": 0.4182448652974126,
+   "direct_share": 0.33119498532942115,
+   "orders": 749800.0,
+   "extra": 131486.25967069343,
+   "per extra fast order": 5.054374768092718
+  },
+  {
+   "volume": 10,
+   "price": 10.0,
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 27395520.82791287,
+   "fast": 0.6623376139020397,
+   "slow": 0.04408113889823195,
+   "van_share": 0.4182448652974126,
+   "direct_share": 0.3291944518538277,
+   "orders": 749800.0,
+   "extra": 132659.99436812475,
+   "per extra fast order": 5.078266335764927
+  },
+  {
+   "volume": 10,
+   "price": 15.0,
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Porto Alegre",
+    "Salvador"
+   ],
+   "total": 27684425.536775265,
+   "fast": 0.6880474541047032,
+   "slow": 0.03973058776782736,
+   "van_share": 0.44081088290210724,
+   "direct_share": 0.25442784742598024,
+   "orders": 749800.0,
+   "extra": 421564.70323051885,
+   "per extra fast order": 9.285499598655749
+  },
+  {
+   "volume": 10,
+   "price": 20.0,
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Porto Alegre",
+    "Salvador"
+   ],
+   "total": 27709010.046804763,
+   "fast": 0.6890252510807694,
+   "slow": 0.03927152109595302,
+   "van_share": 0.44081088290210724,
+   "direct_share": 0.2424379834622566,
+   "orders": 749800.0,
+   "extra": 446149.21326001734,
+   "per extra fast order": 9.670834213819804
+  },
+  {
+   "volume": 10,
+   "price": 30.0,
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Bras\u00edlia",
+    "Porto Alegre",
+    "Salvador"
+   ],
+   "total": 28203312.40503716,
+   "fast": 0.7130781028545008,
+   "slow": 0.033996848323321414,
+   "van_share": 0.45950920245398774,
+   "direct_share": 0.16929847959455854,
+   "orders": 749800.0,
+   "extra": 940451.5714924149,
+   "per extra fast order": 14.6560137340202
+  },
+  {
+   "volume": 10,
+   "price": 50.0,
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Bras\u00edlia",
+    "Curitiba",
+    "Porto Alegre",
+    "Salvador",
+    "Recife",
+    "Vit\u00f3ria"
+   ],
+   "total": 29579286.097379524,
+   "fast": 0.7585476380352281,
+   "slow": 0.026000214451363426,
+   "van_share": 0.5151907175246733,
+   "direct_share": 0.0757401973859696,
+   "orders": 749800.0,
+   "extra": 2316425.263834778,
+   "per extra fast order": 23.57412095563632
+  }
+ ]
+}

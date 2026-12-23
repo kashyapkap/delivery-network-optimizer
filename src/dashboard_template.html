@@ -2,51 +2,79 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Delivery Network Optimizer</title>
 <style>
-:root{color-scheme:light;--page:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--grid:#e7e7e7;--axis:#c2c2c2;--none:#b9b9b9;--ring:rgba(11,11,11,.1);--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;--s6:#6a4ce2}
-@media (prefers-color-scheme:dark){:root:where(:not([data-theme=light])){color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--none:#5c5c5c;--ring:rgba(255,255,255,.1);--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--s6:#9887ef}}
-:root[data-theme=dark]{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--none:#5c5c5c;--ring:rgba(255,255,255,.1);--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--s6:#9887ef}
-*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
-main{max-width:1120px;margin:0 auto;padding:32px 20px 56px}h1{font-size:28px;line-height:1.2;margin:0 0 8px;text-wrap:balance}h2{font-size:20px;margin:40px 0 4px}h3{font-size:15px;margin:0}
-p{margin:0 0 12px;max-width:72ch}.sub{color:var(--ink2)}.small{font-size:13px;color:var(--ink2)}
-.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));margin-top:16px;align-items:start}.tiles{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin-top:16px}
-.card{background:var(--surface);border:1px solid var(--ring);border-radius:10px;padding:16px;min-width:0}.tile .v{font-size:28px;font-weight:600;line-height:1.25}
-.answer{font-size:22px;font-weight:600;line-height:1.35;margin:20px 0 4px;text-wrap:balance}
-.legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0;font-size:13px;color:var(--ink2)}.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
-svg{display:block;width:100%;height:auto}svg text{fill:var(--ink);font-size:13px;font-weight:600;paint-order:stroke;stroke:var(--surface);stroke-width:3px}
-.plot{position:relative}.tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--axis);border-radius:8px;padding:8px 10px;font-size:13px;box-shadow:0 4px 14px rgba(0,0,0,.14);z-index:5;max-width:240px}
+:root{color-scheme:light;--page:#f6f7f9;--surface:#fff;--ink:#191919;--ink2:#5f6368;--grid:#e7e7e7;--axis:#c2c2c2;--none:#b0b0b0;--land:#e6e8eb;--sea:#f3f7fb;--state:#fff;--ring:rgba(11,11,11,.1);--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;--s6:#6a4ce2;--s7:#4d5866}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme=light])){color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#a5a5a5;--grid:#303030;--axis:#474747;--none:#6a6a6a;--land:#2b2d30;--sea:#141619;--state:#191919;--ring:rgba(255,255,255,.12);--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--s6:#9887ef;--s7:#c9d1da}}
+:root[data-theme=dark]{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#a5a5a5;--grid:#303030;--axis:#474747;--none:#6a6a6a;--land:#2b2d30;--sea:#141619;--state:#191919;--ring:rgba(255,255,255,.12);--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--s6:#9887ef;--s7:#c9d1da}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--page);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1240px;margin:0 auto;padding:28px 20px 56px}h1{font-size:28px;line-height:1.2;margin:0 0 6px;text-wrap:balance}h2{font-size:22px;line-height:1.3;margin:0 0 6px;text-wrap:balance}h3{font-size:15px;margin:0 0 2px}
+p{margin:0 0 12px;max-width:105ch}.sub{color:var(--ink2)}.small{font-size:13px;color:var(--ink2)}
+nav{display:flex;gap:4px;margin:20px 0 24px;border-bottom:1px solid var(--axis);overflow-x:auto;scrollbar-width:none}nav button{border:0;background:none;border-radius:8px 8px 0 0;padding:10px 14px;color:var(--ink2);white-space:nowrap;box-shadow:none;border-bottom:3px solid transparent}nav button[aria-selected=true]{color:var(--ink);font-weight:600;border-bottom-color:var(--s1)}
+.card{background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:16px;min-width:0}.gap{margin-top:16px}
+.plan{display:grid;gap:16px;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);align-items:start}.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));margin-top:16px;align-items:start}
+.head{display:grid;gap:16px 32px;grid-template-columns:minmax(0,1fr) auto;align-items:end;margin-bottom:16px}.pickers{display:flex;flex-wrap:wrap;gap:12px}
+.answer{font-size:26px;font-weight:600;line-height:1.25;margin:0 0 4px;text-wrap:balance}.tiles{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:16px}.tile{padding:12px 16px}.tile .v{font-size:26px;font-weight:600;line-height:1.25}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0;font-size:13px;color:var(--ink2)}.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}.chip{white-space:nowrap;margin-right:12px}
+.plot{position:relative}.plot svg{display:block;width:100%;height:auto}svg text{fill:var(--ink);font-size:13px;font-weight:600;paint-order:stroke;stroke:var(--surface);stroke-width:3px}
+.mapbox{border-radius:10px;overflow:hidden;background:var(--sea);touch-action:pan-y}.mapbox.zoomed{touch-action:none;cursor:grab}.mapbox text{stroke:var(--surface);stroke-width:3.5px}.mapbox .state{font-size:10px;font-weight:600;fill:var(--ink2);stroke:var(--surface);stroke-width:2px;stroke-opacity:.6;pointer-events:none}
+.bar{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;margin:10px 0}.seg{display:inline-flex;flex-wrap:wrap;gap:4px}.seg button{padding:6px 12px;font-size:13px}.seg button[aria-pressed=true]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.scale{position:absolute;left:12px;bottom:10px;font-size:12px;color:var(--ink2);pointer-events:none}.scale i{display:block;height:5px;border:1.5px solid var(--ink2);border-top:0;margin-top:2px}
+.tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--axis);border-radius:8px;padding:8px 10px;font-size:13px;box-shadow:0 4px 14px rgba(0,0,0,.16);z-index:5;max-width:250px}
 .bars{display:grid;gap:12px;margin-top:12px;font-size:13px}.track{display:flex;gap:2px;height:20px;margin-top:4px}.track i{height:100%;min-width:1px}.track i:last-child{border-radius:0 4px 4px 0}
-.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:7px 10px;text-align:right;border-bottom:1px solid var(--grid);font-variant-numeric:tabular-nums}th{color:var(--ink2);font-weight:500}th:first-child,td:first-child,.left td:nth-child(2),.left th:nth-child(2),.left td:nth-child(4),.left th:nth-child(4){text-align:left}
-.knobs{display:grid;gap:12px 24px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));margin-top:16px}label{font-size:13px;color:var(--ink2);display:grid;gap:4px}label b{color:var(--ink);font-weight:600}select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--axis);border-radius:8px;padding:8px 10px;max-width:100%}
-input[type=range]{width:100%;height:32px;accent-color:var(--s1);margin:0}button{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--axis);border-radius:8px;padding:8px 14px;cursor:pointer}:focus-visible{outline:2px solid var(--s1);outline-offset:2px}li{margin:4px 0;max-width:72ch}@media(max-width:600px){svg text{font-size:18px}}a{color:inherit}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:9px 10px;text-align:right;border-bottom:1px solid var(--grid);font-variant-numeric:tabular-nums}tr:last-child td{border-bottom:0}th{color:var(--ink2);font-weight:500}th:first-child,td:first-child,.left td:nth-child(2),.left th:nth-child(2),.left td:nth-child(4),.left th:nth-child(4),.last td:last-child,.last th:last-child{text-align:left}tr.pick td{background:color-mix(in srgb,var(--s1) 10%,transparent);font-weight:600}
+.knobs{display:grid;gap:8px 20px;margin-top:10px}label{font-size:13px;color:var(--ink2);display:grid;gap:4px}label>span{display:flex;justify-content:space-between;gap:12px}label b{color:var(--ink);font-weight:600;white-space:nowrap}
+select,button{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--axis);border-radius:8px;padding:8px 12px;max-width:100%}button{cursor:pointer}input[type=range]{width:100%;height:26px;accent-color:var(--s1);margin:0}:focus-visible{outline:2px solid var(--s1);outline-offset:2px}
+.swing{display:grid;gap:14px;margin-top:14px;font-size:13px}.swing .line{position:relative;height:18px;margin:4px 8px 0;background:linear-gradient(var(--axis),var(--axis)) center/100% 1px no-repeat}.swing .line i{position:absolute;top:50%;width:12px;height:12px;border-radius:50%;transform:translate(-50%,-50%);border:2px solid var(--surface);box-sizing:content-box}.swing .line u{position:absolute;top:50%;height:4px;transform:translateY(-50%);background:var(--axis);border-radius:2px}.swing .line s{position:absolute;top:-2px;bottom:-2px;border-left:1.5px dashed var(--ink2)}
+.route{cursor:pointer;transition:opacity .2s}.route.off{opacity:.13}li{margin:6px 0;max-width:76ch}a{color:inherit}
+@media(max-width:900px){.plan,.head{grid-template-columns:minmax(0,1fr)}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){main{padding:20px 14px 40px}h1{font-size:24px}.answer{font-size:22px}.tile .v{font-size:22px}.plot:not(.mapbox) svg text{font-size:18px}.pickers label,.pickers select{width:100%}}
+@media(prefers-reduced-motion:no-preference){.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s ease-out forwards}@keyframes draw{to{stroke-dashoffset:0}}}
 </style></head><body><main>
 <h1>Where should warehouses go, and how should deliveries be routed?</h1>
 <p class="sub" id="intro"></p>
-<div class="knobs"><label>Orders per day<select id="volume"></select></label><label>Business type<select id="lens"><option value="1">Sellers can also ship direct</option><option value="0">All goods go through own warehouses</option></select></label></div>
-<div id="live" aria-live="polite"><div class="answer" id="answer"></div><p class="sub" id="why"></p><div class="tiles" id="tiles"></div></div>
-<div class="two"><section class="card"><h3>Who serves each area</h3><div class="small">Each dot is a postcode area, sized by orders. Hover or tap for details.</div><div class="legend" id="mapKey"></div><div class="plot" id="map"></div></section>
-<div><section class="card"><h3>Yearly cost</h3><div class="small">2026 Brazilian reais, on the settings below.</div><div class="legend" id="costKey"></div><div class="bars" id="costs"></div></section>
-<section class="card" style="margin-top:16px"><h3>Warehouses to open</h3><div class="scroll" id="sites"></div></section></div></div>
-<h2>Change the assumptions</h2><p class="sub">Warehouse, van and handling costs are not in the data. Move a slider and the plan is worked out again.</p>
-<div class="knobs" id="knobs"></div><p style="margin-top:12px"><button id="reset">Reset</button></p>
-<h2>When does each warehouse pay for itself?</h2><p class="sub" id="roadNote"></p><section class="card"><div class="scroll left" id="road"></div></section>
-<h2>Van routes for one delivery day</h2><p class="sub" id="dayNote"></p><div class="knobs"><label>City<select id="city"></select></label></div>
-<div class="two"><section class="card"><div class="small" id="dayInfo"></div><div class="plot" id="day"></div></section><section class="card"><h3>Planned routes against a simple rule</h3><div class="small">The simple rule always drives to the nearest remaining stop.</div><div class="scroll" id="rule"></div></section></div>
-<h2>How sure is the answer?</h2><p class="sub" id="stressNote"></p>
-<div class="two"><section class="card"><h3>Saving when one assumption changes</h3><div class="small" id="swingNote"></div><div class="scroll" id="swing"></div></section><section class="card"><h3>How often each city is chosen</h3><div class="small" id="oftenNote"></div><div class="bars" id="often"></div></section></div>
-<h2>What to keep in mind</h2><ul id="limits"></ul>
-<p class="small">Data: <a href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce">Brazilian E-Commerce Public Dataset by Olist</a>, CC BY-NC-SA 4.0, summarised by postcode area for this project. Road distances and routes: <a href="https://project-osrm.org">OSRM</a>, © OpenStreetMap contributors.</p>
+<nav role="tablist" id="tabs"></nav>
+
+<section data-tab="Network">
+<div class="head"><div aria-live="polite"><div class="answer" id="answer"></div><p class="sub" id="why" style="margin:0"></p></div>
+<div class="pickers"><label>Orders per day<select id="volume"></select></label><label>Business type<select id="lens"><option value="1">Sellers can also ship direct</option><option value="0">All goods go through own warehouses</option></select></label></div></div>
+<div class="tiles" id="tiles"></div>
+<div class="plan"><div class="card"><h3>Who serves each area</h3><div class="small">Colour shows the warehouse. Stronger colour means own vans, lighter means a parcel carrier. Bigger dots mean more orders.</div>
+<div class="bar"><div class="seg" id="views" role="group" aria-label="Map area"></div><div class="seg" role="group" aria-label="Zoom"><button id="in" aria-label="Zoom in">+</button><button id="out" aria-label="Zoom out">−</button></div></div>
+<div class="plot mapbox" id="map"></div><div class="legend" id="mapKey"></div><div class="small">Outline and state lines are approximate, drawn from postcode locations.</div></div>
+<div><div class="card"><div class="bar" style="margin:0"><h3>Change the assumptions</h3><button id="reset" style="padding:4px 12px;font-size:13px">Reset</button></div><div class="small">These costs are not in the data. Move a slider and the map updates.</div><div class="knobs" id="knobs"></div></div>
+<div class="card gap"><h3>Yearly cost</h3><div class="small">2026 Brazilian reais.</div><div class="bars" id="costs"></div><div class="legend" id="costKey" style="margin-bottom:0"></div></div></div></div>
+<div class="card gap"><h3>Warehouses to open</h3><div class="scroll last" id="sites"></div></div>
+</section>
+
+<section data-tab="When to open" hidden><h2>When does each warehouse pay for itself?</h2><p class="sub" id="roadNote"></p><div class="card"><div class="scroll left" id="road"></div></div></section>
+
+<section data-tab="Safest plan" hidden><h2>Which plan holds up if the future is different?</h2><p class="sub" id="safeNote"></p><div class="card"><div class="scroll" id="safe"></div></div><p class="small gap" id="safeTail"></p>
+<h2 class="gap" style="margin-top:32px">What if one cost is wrong?</h2><p class="sub" id="stressNote"></p>
+<div class="two" style="margin-top:0"><div class="card"><h3>Saving when one assumption changes</h3><div class="small" id="swingNote"></div><div class="legend" id="swingKey"></div><div class="swing" id="swing"></div></div><div class="card"><h3>How often each city is chosen</h3><div class="small" id="oftenNote"></div><div class="bars" id="often"></div></div></div></section>
+
+<section data-tab="Delivery speed" hidden><h2>What does faster delivery cost?</h2><p class="sub" id="speedNote"></p>
+<div class="two"><div class="card"><h3>Extra yearly cost against share delivered within a week</h3><div class="small">Each point is the best network at that speed. Labels show the number of warehouses.</div><div class="plot" id="speed"></div></div><div class="card"><h3>The networks behind the points</h3><div class="scroll last" id="speedTable"></div></div></div></section>
+
+<section data-tab="Van routes" hidden><h2>Van routes for one delivery day</h2><p class="sub" id="dayNote"></p>
+<div class="plan"><div class="card"><div class="bar" style="margin-top:0"><div class="seg" id="city" role="group" aria-label="City"></div><label style="min-width:210px"><select id="van" aria-label="Van"></select></label></div>
+<div class="plot mapbox" id="day"></div><p class="small" id="dayInfo" style="margin:10px 0 0"></p></div>
+<div><div class="card"><h3 id="vanTitle"></h3><div class="scroll" id="vanTable"></div></div><div class="card gap"><h3>Planned routes against a simple rule</h3><div class="small">The simple rule always drives to the nearest remaining stop.</div><div class="scroll" id="rule"></div></div></div></div></section>
+
+<section data-tab="Notes" hidden><h2>What to keep in mind</h2><ul id="limits"></ul>
+<p class="small">Data: <a href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce">Brazilian E-Commerce Public Dataset by Olist</a>, CC BY-NC-SA 4.0, summarised by postcode area for this project. Road distances and routes: <a href="https://project-osrm.org">OSRM</a>, © OpenStreetMap contributors.</p></section>
 </main><script id="data" type="application/json">__DATA__</script><script>
 const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg';
 const el=(t,p={},...k)=>{const e=document.createElement(t);for(const[a,b]of Object.entries(p))a==='style'?e.style.cssText=b:a==='class'?e.className=b:e[a]=b;e.append(...k);return e};
 const sv=(t,a={},x)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;return e};
 const mil=v=>'R$'+(Math.abs(v)>=1e6?(v/1e6).toFixed(2)+'M':Math.round(v/1e3)+'K'),num=v=>Math.round(v).toLocaleString('en-GB'),pct=v=>v.toFixed(v<10?1:0)+'%';
 const list=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a.at(-1);
-const table=(h,rows)=>el('table',{},el('thead',{},el('tr',{},...h.map(x=>el('th',{textContent:x})))),el('tbody',{},...rows.map(r=>el('tr',{},...r.map(c=>el('td',{textContent:c}))))));
+const table=(h,rows,mark)=>el('table',{},el('thead',{},el('tr',{},...h.map(x=>el('th',{textContent:x})))),el('tbody',{},...rows.map((r,i)=>el('tr',{class:i===mark?'pick':''},...r.map(c=>el('td',{},c))))));
 const Z=D.zones,S=D.sites,W=S.length,colour=w=>w<0?'var(--none)':'var(--s'+S[w].colour+')';
+const key=(c,t)=>el('span',{},el('i',{class:'dot',style:'background:'+c}),t);
+// a city always wears the same colour, in tables and on the map
+const chips=t=>{const box=el('span',{});for(const n of t.split(', ')){const s=S.find(s=>s.name===n);box.append(s?el('span',{class:'chip'},el('i',{class:'dot',style:`background:var(--s${s.colour})`}),n):n,' ')}return box};
 const PARTS=[['sites','Warehouses','--s1'],['in','Goods in and handling','--s3'],['stock','Extra stock','--s4'],['van','Own vans','--s6'],['parcel','Parcel from warehouse','--s2'],['direct','Direct from sellers','--none']];
 let P={...D.base},V=D.volumes[0];
 function plan(volume,direct,p){
- const n=Z.length,infl=p.freight,out={},perKg=S.map(s=>Z.map((_,z)=>volume*(s.inKm[z]*p.truck_km+Z[z].kg*p.truck_load)/(p.truck_kg*p.fill)+volume*Z[z].kg*p.collect));
+ const n=Z.length,infl=p.freight,perKg=S.map(s=>Z.map((_,z)=>volume*(s.inKm[z]*p.truck_km+Z[z].kg*p.truck_load)/(p.truck_kg*p.fill)+volume*Z[z].kg*p.collect));
  const hand=Z.map(z=>z.n*p.handling*volume),parcel=S.map(s=>s.parcel.map(x=>x*infl*volume)),dir=Z.map(z=>z.direct*infl*volume);
  const base=S.map((s,w)=>Z.map((_,z)=>perKg[w][z]+hand[z])),full=S.map((s,w)=>base[w].map((b,z)=>b+parcel[w][z]));
  const opts=S.map((_,w)=>D.vans[volume].filter(o=>o.w===w).map(o=>({...o,cost:o.orders*volume*(p.van_day/o.stops+p.van_km*o.km)})));
@@ -65,37 +93,103 @@ function plan(volume,direct,p){
  const c={sites:best.set.reduce((a,w)=>a+fixed[w],0),in:0,stock:best.stock,van:best.used.reduce((a,o)=>a+o.cost,0),parcel:0,direct:0};let vanN=0,all=0;
  Z.forEach((z,i)=>{const w=best.to[i];all+=z.n;if(w<0){c.direct+=dir[i];return}c.in+=base[w][i];if(best.taken[i])vanN+=z.n;else c.parcel+=parcel[w][i]});
  return{...best,cost:c,van:vanN/all,allDirect:dir.reduce((a,b)=>a+b,0),orders:S.map((_,w)=>Z.reduce((a,z,i)=>a+(best.to[i]===w?z.n:0),0)/all)}}
-const proj=(pts,W0,H0,pad)=>{const la=pts.map(p=>p[0]),lo=pts.map(p=>p[1]),a=Math.min(...la),b=Math.max(...la),c=Math.min(...lo),d=Math.max(...lo),k=Math.cos((a+b)/2*Math.PI/180),s=Math.min((W0-2*pad)/((d-c)*k),(H0-2*pad)/(b-a)),ox=(W0-(d-c)*k*s)/2,oy=(H0-(b-a)*s)/2;return p=>[ox+(p[1]-c)*k*s,H0-oy-(p[0]-a)*s]};
-function drawMap(r){
- const w=520,h=520,f=proj(Z.map(z=>[z.lat,z.lng]),w,h,14),svg=sv('svg',{viewBox:`0 0 ${w} ${h}`,role:'img','aria-label':'Map of Brazil showing which warehouse serves each postcode area'}),tip=el('div',{class:'tip',hidden:true}),max=Math.max(...Z.map(z=>z.n));
- const marks=Z.map((z,i)=>({i,p:f([z.lat,z.lng]),r:1.8+9*Math.sqrt(z.n/max)})).sort((a,b)=>b.r-a.r);
- for(const m of marks)svg.append(sv('circle',{cx:m.p[0].toFixed(1),cy:m.p[1].toFixed(1),r:m.r.toFixed(1),fill:colour(r.to[m.i]),'fill-opacity':.75,stroke:'var(--surface)','stroke-width':.6}));
- for(const s of r.set){const[x,y]=f([S[s].lat,S[s].lng]);svg.append(sv('rect',{x:x-6,y:y-6,width:12,height:12,rx:2,fill:colour(s),stroke:'var(--ink)','stroke-width':1.5}));const left=x>w*.72||r.set.some(o=>{const q=f([S[o].lat,S[o].lng]);return o!==s&&q[0]>x&&q[0]-x<110&&Math.abs(q[1]-y)<30});svg.append(sv('text',{x:left?x-12:x+12,y:y+(s%2?16:-6),'text-anchor':left?'end':'start'},S[s].name))}
- const near=e=>{const b=svg.getBoundingClientRect(),x=(e.clientX-b.left)/b.width*w,y=(e.clientY-b.top)/b.height*h;let q=null,d=14;for(const m of marks){const t=Math.hypot(m.p[0]-x,m.p[1]-y);if(t<d){d=t;q=m}}if(!q){tip.hidden=true;return}const z=Z[q.i],k=r.to[q.i];
-  tip.replaceChildren(el('b',{textContent:`Postcodes ${z.zone}, ${z.state}`}),el('div',{textContent:`${num(z.n*V)} orders a year`}),el('div',{class:'small',textContent:k<0?'Shipped direct from sellers':`From ${S[k].name} by ${r.taken[q.i]?'own van':'parcel carrier'}`}));tip.hidden=false;tip.style.left=Math.min(b.width-tip.offsetWidth,Math.max(0,q.p[0]/w*b.width+10))+'px';tip.style.top=Math.max(0,q.p[1]/h*b.height-tip.offsetHeight-8)+'px'};
- svg.addEventListener('pointermove',near);svg.addEventListener('pointerdown',near);svg.addEventListener('pointerleave',()=>tip.hidden=true);$('map').replaceChildren(svg,tip);
+
+/* ---------- map of Brazil ---------- */
+const MW=640,MH=656,KX=Math.cos(15*Math.PI/180)*16,mx=g=>(g+74.6)*KX+4,my=a=>(5.9-a)*16+6;
+const line=(p,end='Z')=>'M'+p.map(q=>mx(q[1]).toFixed(1)+' '+my(q[0]).toFixed(1)).join('L')+end;
+const VIEWS={Brazil:[-34,5.4,-74.4,-34.4],Southeast:[-25.4,-14.5,-53,-39.6],Northeast:[-18.4,-1.5,-48.5,-34.4],South:[-33.9,-22.4,-58,-47.8]};
+const MAP={view:{x:0,y:0,w:MW},now:null};
+function buildMap(){
+ const svg=sv('svg',{viewBox:`0 0 ${MW} ${MH}`,role:'img','aria-label':'Map of Brazil showing which warehouse serves each postcode area. The table below lists the warehouses.'}),clip=sv('clipPath',{id:'land'}),tip=el('div',{class:'tip',hidden:true}),max=Math.max(...Z.map(z=>z.n));
+ clip.append(sv('path',{d:line(D.shape.outline)}));const areas=sv('g',{'clip-path':'url(#land)'}),dots=sv('g',{'pointer-events':'none'}),names=sv('g'),pins=sv('g',{'pointer-events':'none'});
+ areas.append(sv('rect',{width:MW,height:MH,fill:'var(--land)'}));
+ MAP.cell=D.shape.cells.map((c,i)=>{const e=sv('path',{d:line(c),'data-z':i,'vector-effect':'non-scaling-stroke','stroke-width':.5});areas.append(e);return e});
+ MAP.dot=[];Z.map((z,i)=>[i,1.1+6.5*Math.sqrt(z.n/max)]).sort((a,b)=>b[1]-a[1]).forEach(([i,r])=>{const e=sv('circle',{cx:mx(Z[i].lng).toFixed(1),cy:my(Z[i].lat).toFixed(1),stroke:'var(--surface)','vector-effect':'non-scaling-stroke','stroke-width':.7});MAP.dot[i]=[e,r];dots.append(e)});
+ areas.append(sv('path',{d:D.shape.states.map(l=>line(l,'')).join(''),fill:'none',stroke:'var(--state)','stroke-width':2,'vector-effect':'non-scaling-stroke','pointer-events':'none'}));
+ MAP.names=D.shape.names.map(([t,a,g,size])=>{const e=sv('text',{class:'state','text-anchor':'middle'},t);names.append(e);return{e,x:mx(g),y:my(a),size}});
+ MAP.over=sv('path',{fill:'none',stroke:'var(--ink)','stroke-width':1.6,'vector-effect':'non-scaling-stroke','pointer-events':'none','clip-path':'url(#land)'});
+ svg.append(clip,areas,sv('path',{d:line(D.shape.outline),fill:'none',stroke:'var(--axis)','stroke-width':1.2,'vector-effect':'non-scaling-stroke','pointer-events':'none'}),dots,names,MAP.over,pins);
+ const bar=el('div',{class:'scale'},el('span',{}),el('i',{}));$('map').replaceChildren(svg,bar,tip);Object.assign(MAP,{svg,pins,bar,tip});
+ let drag=null;const hide=()=>{tip.hidden=true;MAP.over.setAttribute('d','')};
+ const show=e=>{const i=e.target.dataset?.z;if(i==null||!MAP.now){hide();return}const z=Z[i],k=MAP.now.to[i],b=svg.getBoundingClientRect();MAP.over.setAttribute('d',line(D.shape.cells[i]));
+  tip.replaceChildren(el('b',{textContent:`Postcodes ${z.zone}, ${z.state}`}),el('div',{textContent:`${num(z.n*V)} orders a year`}),el('div',{class:'small',textContent:k<0?'Shipped direct from sellers':`From ${S[k].name} by ${MAP.now.taken[i]?'own van':'parcel carrier'}`}));tip.hidden=false;
+  const x=e.clientX-b.left,y=e.clientY-b.top;tip.style.left=Math.max(0,x+14+tip.offsetWidth>b.width?x-tip.offsetWidth-14:x+14)+'px';tip.style.top=Math.max(0,Math.min(b.height-tip.offsetHeight,y-tip.offsetHeight/2))+'px'};
+ svg.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,v:{...MAP.view}};show(e)});
+ svg.addEventListener('pointermove',e=>{if(drag&&MAP.view.w<MW-1&&e.buttons){const k=MAP.view.w/svg.getBoundingClientRect().width;hide();setView({x:drag.v.x-(e.clientX-drag.x)*k,y:drag.v.y-(e.clientY-drag.y)*k,w:drag.v.w});mark('')}else show(e)});
+ for(const t of['pointerup','pointercancel'])svg.addEventListener(t,()=>drag=null);svg.addEventListener('pointerleave',()=>{drag=null;hide()});
+ $('views').append(...Object.keys(VIEWS).map(n=>el('button',{textContent:n,onclick:()=>{glide(frame(VIEWS[n]));mark(n)}})));
+ const zoom=f=>{const v=MAP.view,w=Math.min(MW,Math.max(40,v.w*f)),h=v.w*MH/MW;glide({x:v.x+(v.w-w)/2,y:v.y+(h-w*MH/MW)/2,w});mark(w>=MW-1?'Brazil':'')};$('in').onclick=()=>zoom(.6);$('out').onclick=()=>zoom(1/.6);mark('Brazil');setView(MAP.view)}
+const grow=i=>Math.max(1,Math.min(1.8,560/($(i).clientWidth||560)));  // keeps labels readable on a phone
+const mark=n=>{for(const b of $('views').children)b.setAttribute('aria-pressed',b.textContent===n)};
+const frame=([a,b,c,d])=>{const x0=mx(c),x1=mx(d),y0=my(b),y1=my(a),w=Math.min(MW,Math.max(x1-x0,(y1-y0)*MW/MH));return{x:(x0+x1-w)/2,y:(y0+y1-w*MH/MW)/2,w}};
+function setView(v){const w=v.w,h=w*MH/MW,x=Math.max(0,Math.min(MW-w,v.x)),y=Math.max(0,Math.min(MH-h,v.y)),f=w/MW,big=grow('map');MAP.view={x,y,w};MAP.svg.setAttribute('viewBox',`${x.toFixed(2)} ${y.toFixed(2)} ${w.toFixed(2)} ${h.toFixed(2)}`);$('map').classList.toggle('zoomed',f<.99);
+ for(const[e,r]of MAP.dot)e.setAttribute('r',(r*f**.65).toFixed(2));for(const n of MAP.names){n.e.setAttribute('transform',`translate(${n.x.toFixed(1)} ${n.y.toFixed(1)}) scale(${(f*big).toFixed(3)})`);const hid=MAP.now?.set.some(s=>Math.hypot(mx(S[s].lng)-n.x,my(S[s].lat)-14*f-n.y)<30*f);n.e.style.display=n.size/f/f>9*big*big&&!hid?'':'none'}
+ for(const g of MAP.pins.children)g.setAttribute('transform',g.dataset.at+` scale(${(f*big).toFixed(3)})`);
+ const km=w/16*111,step=[500,200,100,50,20,10].find(s=>s<km*.3)||10;MAP.bar.firstChild.textContent=step+' km';MAP.bar.lastChild.style.width=(100*step/km*$('map').clientWidth/100||60)+'px'}
+function glide(to){const a={...MAP.view},t0=performance.now(),still=matchMedia('(prefers-reduced-motion:reduce)').matches||document.hidden;cancelAnimationFrame(MAP.run);if(still)return setView(to);const go=t=>{const u=Math.min(1,(t-t0)/450),k=1-(1-u)**3;setView({x:a.x+(to.x-a.x)*k,y:a.y+(to.y-a.y)*k,w:a.w+(to.w-a.w)*k});if(u<1)MAP.run=requestAnimationFrame(go)};MAP.run=requestAnimationFrame(go);setTimeout(()=>{if(performance.now()-t0>440)setView(to)},600)}
+function drawMap(r){MAP.now=r;
+ MAP.cell.forEach((e,i)=>{const w=r.to[i];e.setAttribute('fill',w<0?'var(--land)':colour(w));const o=w<0?1:r.taken[i]?.75:.3;e.setAttribute('fill-opacity',o);e.setAttribute('stroke',w<0?'var(--land)':'var(--surface)');e.setAttribute('stroke-opacity',.6);MAP.dot[i][0].setAttribute('fill',colour(w))});
+ MAP.pins.replaceChildren(...r.set.map(s=>{const x=mx(S[s].lng),y=my(S[s].lat),big=grow('map'),long=(20+S[s].name.length*7.4)*big,near=d=>r.set.some(o=>{const X=(mx(S[o].lng)-x)*d;return o!==s&&X>0&&X<long&&Math.abs(my(S[o].lat)-y)<34*big}),side=!near(1)&&x+long<=MW?1:near(-1)||x<long?0:-1,g=sv('g');g.dataset.at=`translate(${x.toFixed(1)} ${y.toFixed(1)})`;
+  g.append(sv('path',{d:'M0 0C-3-8-11-12-11-20A11 11 0 1 1 11-20C11-12 3-8 0 0Z',fill:colour(s),stroke:'var(--surface)','stroke-width':1.8}),sv('path',{d:'M-5.5-16v-5.500l5.500-3.800 5.500 3.800v5.500z',fill:'#fff'}),sv('text',{x:15*side,y:side?-17:-37,'text-anchor':['end','middle','start'][side+1]},S[s].name));return g}));setView(MAP.view);
  $('mapKey').replaceChildren(...r.set.map(s=>key(colour(s),S[s].name)),...([...r.to].includes(-1)?[key('var(--none)','Direct from sellers')]:[]))}
-const key=(c,t)=>el('span',{},el('i',{class:'dot',style:'background:'+c}),t);
+
 function bars(box,rows){const m=Math.max(...rows.map(r=>r.total));box.replaceChildren(...rows.map(r=>el('div',{},el('div',{},r.name+' ',el('b',{textContent:mil(r.total)})),el('div',{class:'track'},...PARTS.filter(p=>r.cost[p[0]]>0).map(p=>el('i',{style:`width:${100*r.cost[p[0]]/m}%;background:var(${p[2]})`,title:`${p[1]}: ${mil(r.cost[p[0]])}`}))))))}
 function run(){
  V=+$('volume').value;const direct=$('lens').value==='1',r=plan(V,direct,P),day=num(D.perDay*V),names=r.set.map(s=>S[s].name),gain=100*(1-r.total/r.allDirect);window.lastPlan=r;
  $('answer').textContent=r.set.length?`Open ${r.set.length===1?'one warehouse':r.set.length+' warehouses'}: ${list(names)}.`:'Open no warehouses yet. Let sellers ship direct.';
  $('why').textContent=r.set.length?(direct?`At ${day} orders a day, this costs ${pct(gain)} less than having every seller ship direct.`:`At ${day} orders a day, this is the cheapest network if all goods must pass through your own warehouses. ${gain<0?`Having sellers ship direct would cost ${pct(-gain/(1-gain/100))} less.`:`It also costs ${pct(gain)} less than having every seller ship direct.`}`)+(r.used.length?` Own vans deliver ${pct(100*r.van)} of orders, around ${list(r.used.map(o=>S[o.w].name))}.`:' Parcel carriers make every delivery.'):`At ${day} orders a day, no warehouse saves enough to cover its own cost.`;
  const orders=D.orders*V;$('tiles').replaceChildren(...[['Yearly cost',mil(r.total)],['Cost per order','R$'+(r.total/orders).toFixed(2)],[gain>=0?'Saved against all direct':'Extra against all direct',mil(Math.abs(r.allDirect-r.total))],['Delivered by own vans',pct(100*r.van)]].map(([a,b])=>el('div',{class:'card tile'},el('div',{class:'small',textContent:a}),el('div',{class:'v',textContent:b}))));
- drawMap(r);$('costKey').replaceChildren(...PARTS.map(p=>key(`var(${p[2]})`,p[1])));
+ drawMap(r);$('costKey').replaceChildren(...PARTS.filter(p=>r.cost[p[0]]>0||p[0]==='direct').map(p=>key(`var(${p[2]})`,p[1])));
  bars($('costs'),[{name:'This plan',total:r.total,cost:r.cost},{name:'Every seller ships direct',total:r.allDirect,cost:{direct:r.allDirect}}]);
- $('sites').replaceChildren(r.set.length?table(['City','Orders served','Own vans'],r.set.map(s=>{const o=r.used.find(o=>o.w===s);return[S[s].name,pct(100*r.orders[s]),o?`Within ${o.reach} km, ${o.week===2?'twice a week':'every weekday'}, about ${Math.max(1,Math.round(o.vans))} vans`:'None']})):el('p',{class:'small',textContent:'None at this volume and these costs.'}))}
-const KNOBS=[['team','Yearly team and systems per warehouse',90000,360000,10000,mil],['van_day','Van and driver per day',250,600,10,v=>'R$'+v],['van_km','Fuel and wear per km',.5,2,.1,v=>'R$'+(+v).toFixed(2)],['handling','Extra handling per order',0,8,.5,v=>'R$'+(+v).toFixed(2)],['level','Parcel carrier prices',70,130,5,v=>v+'% of today'],['holding','Yearly cost of holding stock',5,40,5,v=>v+'% of value']];
+ $('sites').replaceChildren(r.set.length?table(['City','Orders served','Own vans'],r.set.map(s=>{const o=r.used.find(o=>o.w===s);return[chips(S[s].name),pct(100*r.orders[s]),o?`Within ${o.reach} km, ${o.week===2?'twice a week':'every weekday'}, about ${Math.max(1,Math.round(o.vans))} vans a day`:'None, parcel carrier only']})):el('p',{class:'small',textContent:'None at this volume and these costs.'}))}
+const KNOBS=[['level','Parcel carrier prices',70,130,5,v=>v+'% of today'],['holding','Yearly cost of holding stock',5,40,5,v=>v+'% of value'],['van_day','Van and driver per day',250,600,10,v=>'R$'+v],['van_km','Van fuel and wear per km',.5,2,.1,v=>'R$'+(+v).toFixed(2)],['handling','Extra handling per order',0,8,.5,v=>'R$'+(+v).toFixed(2)],['team','Yearly team per warehouse',90000,360000,10000,mil]];
 const from={level:()=>100*P.freight/D.base.freight,holding:()=>100*P.holding},put={level:v=>P.freight=D.base.freight*v/100,holding:v=>P.holding=v/100};
-function knobs(){$('knobs').replaceChildren(...KNOBS.map(([k,t,a,b,s,f])=>{const v=Math.round((from[k]?from[k]():P[k])/s)*s,o=el('b',{textContent:f(+v.toFixed(2))}),i=el('input',{type:'range',min:a,max:b,step:s,value:v});i.setAttribute('aria-label',t);i.addEventListener('input',()=>{o.textContent=f(+i.value);put[k]?put[k](+i.value):P[k]=+i.value;clearTimeout(window.wait);window.wait=setTimeout(run,60)});return el('label',{},el('span',{},t+': ',o),i)}))}
-function drawDay(){const x=D.days[+$('city').value],w=520,h=460,all=x.routes.flatMap(r=>r.line.length?r.line:r.stops),f=proj(all,w,h,16),svg=sv('svg',{viewBox:`0 0 ${w} ${h}`,role:'img','aria-label':`Van routes in ${x.city}`}),C=['--s1','--s2','--s3','--s4','--s5','--s6'];
- x.routes.forEach((r,i)=>{const c=`var(${C[i%6]})`,q=p=>{const[a,b]=f(p);return a.toFixed(1)+' '+b.toFixed(1)};svg.append(sv('path',{d:'M'+(r.line.length?r.line:[...r.stops,r.stops[0]]).map(q).join('L'),fill:'none',stroke:c,'stroke-width':1.8,'stroke-opacity':.8,'stroke-linejoin':'round'}));for(const p of r.stops.slice(1)){const[a,b]=f(p);const k=sv('circle',{cx:a,cy:b,r:2.6,fill:c,stroke:'var(--surface)','stroke-width':.6});k.append(sv('title',{},`Van ${i+1}, ${r.stops.length-1} stops`));svg.append(k)}});
- const[a,b]=f(x.routes[0].stops[0]);svg.append(sv('rect',{x:a-6,y:b-6,width:12,height:12,rx:2,fill:'var(--ink)'}),sv('text',{x:a+10,y:b-8},'Warehouse'));$('day').replaceChildren(svg);$('dayInfo').textContent=`${x.vans} vans, ${x.stops} stops, ${num(x.km)} km. Each loop is one van; colours repeat after six.`;
- $('rule').replaceChildren(table(['','Planned','Simple rule'],x.rule))}
-const T=D.text;for(const k of['intro','roadNote','dayNote','stressNote','swingNote','oftenNote'])$(k).textContent=T[k];$('limits').replaceChildren(...T.limits.map(t=>el('li',{textContent:t})));
+function knobs(){$('knobs').replaceChildren(...KNOBS.map(([k,t,a,b,s,f])=>{const v=Math.round((from[k]?from[k]():P[k])/s)*s,o=el('b',{textContent:f(+v.toFixed(2))}),i=el('input',{type:'range',min:a,max:b,step:s,value:v});i.setAttribute('aria-label',t);i.addEventListener('input',()=>{o.textContent=f(+i.value);put[k]?put[k](+i.value):P[k]=+i.value;clearTimeout(window.wait);window.wait=setTimeout(run,60)});return el('label',{},el('span',{},t,o),i)}))}
+
+/* ---------- van routes ---------- */
+let CITY=0;const C6=['--s1','--s2','--s3','--s4','--s6','--s5'];
+function drawDay(){const x=D.days[CITY],w=640,pad=24,all=x.routes.flatMap(r=>r.line),la=all.map(p=>p[0]),lo=all.map(p=>p[1]),a0=Math.min(...la),a1=Math.max(...la),g0=Math.min(...lo),g1=Math.max(...lo),k=Math.cos((a0+a1)/2*Math.PI/180),h=Math.round(Math.max(400,Math.min(640,(w-2*pad)*(a1-a0)/((g1-g0)*k)+2*pad+30))),s=Math.min((w-2*pad)/((g1-g0)*k),(h-2*pad)/(a1-a0)),ox=(w-(g1-g0)*k*s)/2,oy=(h-(a1-a0)*s)/2,f=p=>[ox+(p[1]-g0)*k*s,h-oy-(p[0]-a0)*s],q=p=>f(p).map(v=>v.toFixed(1)).join(' ');
+ const svg=sv('svg',{viewBox:`0 0 ${w} ${h}`,role:'img','aria-label':`Van routes in ${x.city}. The list alongside describes each van.`}),tip=el('div',{class:'tip',hidden:true}),home=f(x.routes[0].stops[0]);
+ svg.append(sv('path',{d:x.streets.map(p=>'M'+q(p)+'h0').join(''),stroke:'var(--axis)','stroke-width':4.5,'stroke-linecap':'round','stroke-opacity':.55,fill:'none'}));
+ const vans=x.routes.map((r,i)=>{const c=`var(${C6[i%6]})`,g=sv('g',{class:'route','data-v':i}),d='M'+r.line.map(q).join('L');
+  g.append(sv('path',{d,fill:'none',stroke:'var(--surface)','stroke-width':4.4,'stroke-opacity':.7,'stroke-linejoin':'round'}),sv('path',{d,fill:'none',stroke:c,'stroke-width':2.2,'stroke-linejoin':'round',pathLength:1,class:'main'}),sv('path',{d,fill:'none',stroke:'transparent','stroke-width':12}));
+  for(const p of r.stops.slice(1)){const[a,b]=f(p);g.append(sv('circle',{cx:a.toFixed(1),cy:b.toFixed(1),r:2.9,fill:c,stroke:'var(--surface)','stroke-width':.9}))}svg.append(g);return g});
+ const towns=sv('g',{'pointer-events':'none'});svg.append(towns);for(const[t,a,g]of x.places){const[X,Y]=f([a,g]);towns.append(sv('text',{x:X.toFixed(1),y:Y.toFixed(1),'text-anchor':'middle','pointer-events':'none',style:`font-size:${12*grow('day')}px;font-weight:500;fill:var(--ink2)`},t))}
+ const big=grow('day'),numbers=sv('g',{'pointer-events':'none',style:`font-size:${13*big}px`});svg.append(numbers);
+ const pin=sv('g',{transform:`translate(${home[0].toFixed(1)} ${home[1].toFixed(1)})`,'pointer-events':'none'});pin.append(sv('rect',{x:-9,y:-9,width:18,height:18,rx:4,fill:'var(--ink)',stroke:'var(--surface)','stroke-width':2}),sv('path',{d:'M-5 4.500v-5l5-3.500 5 3.500v5z',fill:'var(--surface)'}));svg.append(pin);
+ const pick=i=>{vans.forEach((g,j)=>{g.classList.toggle('off',i>=0&&i!==j);const m=g.querySelector('.main');m.classList.remove('draw');if(i===j){void m.getBoundingClientRect();m.classList.add('draw');svg.insertBefore(g,numbers)}});numbers.replaceChildren();towns.style.display=i<0?'':'none';
+  if(i>=0){const n=x.routes[i].stops.length-1;const put=[];[[1,'First stop'],[n,'Last stop'],[Math.round(n/2),'Stop '+Math.round(n/2)]].forEach(([j,t])=>{const[a,b]=f(x.routes[i].stops[j]),end=a>w-90*big;if(put.some(p=>Math.abs(p[0]-a)<90*big&&Math.abs(p[1]-b)<18*big))return;put.push([a,b]);numbers.append(sv('text',{x:a+(end?-7:7),y:b-6,'text-anchor':end?'end':'start',style:'font-size:inherit'},t))})}
+  $('van').value=i;const T=x.vansInfo;$('vanTitle').textContent=i<0?'The vans that day':'Van '+(i+1);
+  $('vanTable').replaceChildren(i<0?table(['','Average','Longest'],[['Stops',avg(T,0).toFixed(0),Math.max(...T.map(t=>t[0]))],['Road km',avg(T,1).toFixed(0),Math.max(...T.map(t=>t[1])).toFixed(0)],['Hours on shift',avg(T,2).toFixed(1),Math.max(...T.map(t=>t[2])).toFixed(1)]]):table(['','This van','Average van'],[['Stops',T[i][0],avg(T,0).toFixed(0)],['Road km',T[i][1].toFixed(0),avg(T,1).toFixed(0)],['Hours on shift',T[i][2].toFixed(1),avg(T,2).toFixed(1)]]))};
+ const avg=(t,k)=>t.reduce((a,b)=>a+b[k],0)/t.length;
+ svg.addEventListener('pointermove',e=>{const g=e.target.closest('.route');if(!g||g.classList.contains('off')){tip.hidden=true;return}const i=+g.dataset.v,t=x.vansInfo[i],b=svg.getBoundingClientRect();tip.replaceChildren(el('b',{textContent:'Van '+(i+1)}),el('div',{textContent:`${t[0]} stops, ${t[1].toFixed(0)} km, ${t[2].toFixed(1)} hours`}));tip.hidden=false;const X=e.clientX-b.left;tip.style.left=Math.max(0,X+14+tip.offsetWidth>b.width?X-tip.offsetWidth-14:X+14)+'px';tip.style.top=Math.max(0,e.clientY-b.top-tip.offsetHeight-8)+'px'});
+ svg.addEventListener('pointerleave',()=>tip.hidden=true);svg.addEventListener('click',e=>{const g=e.target.closest('.route');pick(g&&+$('van').value!==+g.dataset.v?+g.dataset.v:-1)});
+ $('van').replaceChildren(el('option',{value:-1,textContent:'All vans'}),...x.vansInfo.map((t,i)=>el('option',{value:i,textContent:`Van ${i+1}: ${t[0]} stops, ${t[1].toFixed(0)} km`})));$('van').onchange=()=>pick(+$('van').value);
+ const km=w/(s*k)*111*k,step=[50,20,10,5].find(v=>v<km*.3)||5,bar=el('div',{class:'scale'},el('span',{textContent:step+' km'}),el('i',{style:`width:${100*step/km}%`}));bar.style.width='100%';$('day').replaceChildren(svg,bar,tip);
+ $('dayInfo').textContent=`${x.vans} vans, ${num(x.stops)} stops, ${num(x.real_km)} km on real roads. Click a route to follow one van. Grey dots are postcodes, so they show the shape of the city.`;
+ $('rule').replaceChildren(table(['','Planned','Simple rule'],x.rule));for(const b of $('city').children)b.setAttribute('aria-pressed',b.textContent===x.city);pick(-1)}
+
+/* ---------- the other tabs ---------- */
+function drawSpeed(){const w=520,h=320,L=70,R=24,T0=24,B=48,q=D.speed,x0=Math.floor(q[0].fast/5)*5,x1=Math.ceil((q.at(-1).fast+1)/5)*5,top=Math.max(...q.map(p=>p.extra)),step=[1e5,2e5,5e5,1e6].find(s=>top/s<=5)||2e6,y1=Math.ceil(top/step)*step,X=v=>L+(v-x0)/(x1-x0)*(w-L-R),Y=v=>h-B-v/y1*(h-T0-B);
+ const svg=sv('svg',{viewBox:`0 0 ${w} ${h}`,role:'img','aria-label':'Line chart: extra yearly cost rises as more orders arrive within a week. The table alongside has the figures.'}),tip=el('div',{class:'tip',hidden:true}),soft={style:'fill:var(--ink2);font-weight:400'};
+ for(let v=0;v<=y1;v+=step)svg.append(sv('line',{x1:L,x2:w-R,y1:Y(v),y2:Y(v),stroke:v?'var(--grid)':'var(--axis)'}),sv('text',{x:L-8,y:Y(v)+4,'text-anchor':'end',...soft},v?mil(v):'0'));
+ for(let v=x0;v<=x1;v+=5)svg.append(sv('text',{x:X(v),y:h-B+20,'text-anchor':'middle',...soft},v+'%'));
+ svg.append(sv('text',{x:(L+w-R)/2,y:h-6,'text-anchor':'middle',...soft},'Delivered within a week'),sv('path',{d:'M'+q.map(p=>X(p.fast).toFixed(1)+' '+Y(p.extra).toFixed(1)).join('L'),fill:'none',stroke:'var(--s1)','stroke-width':2}));
+ for(const p of q)svg.append(sv('circle',{cx:X(p.fast),cy:Y(p.extra),r:5,fill:'var(--s1)',stroke:'var(--surface)','stroke-width':2}),sv('text',{x:X(p.fast)-8,y:Y(p.extra)-10,'text-anchor':'end'},p.n));
+ const near=e=>{const b=svg.getBoundingClientRect(),x=(e.clientX-b.left)/b.width*w,p=q.reduce((a,c)=>Math.abs(X(c.fast)-x)<Math.abs(X(a.fast)-x)?c:a);tip.replaceChildren(el('b',{textContent:p.cities}),el('div',{textContent:`${p.fast}% within a week, ${p.slow}% over three weeks`}),el('div',{class:'small',textContent:p.extra?`${mil(p.extra)} more a year, R$${p.per.toFixed(2)} per extra fast order`:'The cheapest network'}));tip.hidden=false;tip.style.left=Math.min(b.width-tip.offsetWidth,Math.max(0,X(p.fast)/w*b.width-tip.offsetWidth/2))+'px';tip.style.top=Math.max(0,Y(p.extra)/h*b.height-tip.offsetHeight-14)+'px'};
+ svg.addEventListener('pointermove',near);svg.addEventListener('pointerdown',near);svg.addEventListener('pointerleave',()=>tip.hidden=true);$('speed').replaceChildren(svg,tip);
+ $('speedTable').replaceChildren(table(T.speedHead,q.map(p=>[p.fast+'%',p.extra?mil(p.extra):'–',chips(p.cities)])))}
+function drawSwing(){const n=t=>parseFloat(t),top=Math.ceil(Math.max(...D.swing.flatMap(r=>[n(r[2]),n(r[4])]))),X=v=>100*Math.max(0,v)/top;
+ $('swingKey').replaceChildren(key('var(--s1)','Lower value'),key('var(--s2)','Higher value'),el('span',{textContent:`Dashed line: ${D.baseSaving.toFixed(1)}% in the main plan`}));
+ $('swing').replaceChildren(...D.swing.map(([t,a,x,b,y])=>{const l=X(n(x)),h=X(n(y));return el('div',{},el('b',{textContent:t}),el('div',{class:'small',textContent:`${a}: ${x} saved. ${b}: ${y} saved.`}),el('div',{class:'line'},el('u',{style:`left:${Math.min(l,h)}%;width:${Math.abs(l-h)}%`}),el('s',{style:`left:${X(D.baseSaving)}%`}),el('i',{style:`left:${l}%;background:var(--s1)`,title:`${a}: ${x}`}),el('i',{style:`left:${h}%;background:var(--s2)`,title:`${b}: ${y}`})))}))}
+const T=D.text;for(const k of['intro','roadNote','safeNote','safeTail','speedNote','dayNote','stressNote','swingNote','oftenNote'])$(k).textContent=T[k];$('limits').replaceChildren(...T.limits.map(t=>el('li',{textContent:t})));
 $('volume').append(...D.volumes.map(v=>el('option',{value:v,textContent:num(D.perDay*v)+(v===1?' (today, from the data)':` (${v} times today)`)})));$('volume').value=D.start;
-$('road').replaceChildren(table(T.roadHead,D.road));$('swing').replaceChildren(table(T.swingHead,D.swing));
+$('road').replaceChildren(table(T.roadHead,D.road.map(r=>[r[0],chips(r[1]),r[2],chips(r[3]),r[4]])));$('safe').replaceChildren(table(T.safeHead,D.safe.map(r=>[chips(r[0]),...r.slice(1)]),D.safePick));drawSpeed();drawSwing();
 $('often').replaceChildren(...D.often.map(([n,s])=>el('div',{},el('div',{},n+' ',el('b',{textContent:s+'%'})),el('div',{class:'track'},el('i',{style:`width:${s}%;background:var(--s1)`})))));
-$('city').append(...D.days.map((x,i)=>el('option',{value:i,textContent:x.city})));$('city').addEventListener('change',drawDay);drawDay();
+const sections=[...document.querySelectorAll('[data-tab]')];const openTab=t=>{sections.forEach(s=>s.hidden=s.dataset.tab!==t);for(const b of $('tabs').children){b.setAttribute('aria-selected',b.textContent===t);b.tabIndex=b.textContent===t?0:-1}if(t==='Network')setView(MAP.view);if(t==='Van routes')drawDay()};
+$('tabs').append(...sections.map(s=>{const b=el('button',{textContent:s.dataset.tab,onclick:()=>openTab(s.dataset.tab)});b.setAttribute('role','tab');s.setAttribute('role','tabpanel');s.setAttribute('aria-label',s.dataset.tab);return b}));
+$('tabs').addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const b=[...$('tabs').children],i=(b.indexOf(document.activeElement)+d+b.length)%b.length;b[i].focus();b[i].click()}});
+$('city').append(...D.days.map((x,i)=>el('button',{textContent:x.city,onclick:()=>{CITY=i;drawDay()}})));
+buildMap();openTab('Network');addEventListener('resize',()=>setView(MAP.view));
 for(const i of['volume','lens'])$(i).addEventListener('change',run);$('reset').addEventListener('click',()=>{P={...D.base};knobs();run()});knobs();run();
 </script></body></html>

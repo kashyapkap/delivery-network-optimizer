@@ -108,6 +108,7 @@ def solve(d, c, n=None, vans=(), only=None, allow_direct=True, u=None, gap=1e-3)
     if r.x is None:
         raise RuntimeError(r.message)
     sites = np.flatnonzero(r.x[:W] > 0.5)
+    d.solver = {"gap": float(r.mip_gap), "variables": N, "yes or no choices": W + V, "rules": sum(k.A.shape[0] for k in cons)}
     return breakdown(d, c, u, sites, r.x[col].argmax(1), [vans[i] for i in np.flatnonzero(r.x[W + Z * C:] > 0.5)])
 
 
@@ -125,24 +126,20 @@ def breakdown(d, c, u, sites, to, vans):
             "van_share": share(by_van), "direct_share": share(to == W)}
 
 
-def best(d, c, vans=(), most=10, **k):
-    """Solve for each number of sites, add the extra stock, keep the cheapest."""
-    u, runs = unit_costs(d, c), {}
-    for n in range(0 if k.get("allow_direct", True) else 1, most + 1):
+def best(d, c, vans=(), most=10, u=None, **k):
+    """Solve for each number of sites, add the extra stock, keep the cheapest.
+
+    The solver does not see the stock rule, so each answer is then improved by swapping cities with stock included.
+    """
+    from quick import Quick, swap_search
+    u, runs = u or unit_costs(d, c), {}
+    direct = {"allow_direct": k.get("allow_direct", True)}
+    q = Quick(d, c, vans, u)
+    for n in range(0 if direct["allow_direct"] else 1, most + 1):
         runs[n] = solve(d, c, n, vans, u=u, **k)
+        low, sites = swap_search(q, range(len(d.cand)), runs[n]["sites"], resize=False, **direct)
+        if low < runs[n]["total"] - 1:
+            runs[n] = min(runs[n], solve(d, c, only=sites, vans=vans, u=u, **k), key=lambda r: r["total"])
         if n > 2 and runs[n]["total"] > runs[n - 1]["total"] > runs[n - 2]["total"]:
             break
-    n = min(runs, key=lambda i: runs[i]["total"])
-    runs[n] = try_nearby(d, c, runs[n], vans, u, **k)
-    return runs[n], runs
-
-
-def try_nearby(d, c, plan, vans, u, reach_km=300, **k):
-    """Swap each site for cities close to it. This catches near-ties decided by the stock rule."""
-    for w in plan["sites"]:
-        for other in np.flatnonzero(haversine(d.cand.lat[w], d.cand.lng[w], d.cand.lat, d.cand.lng) < reach_km):
-            if other not in plan["sites"] and w in plan["sites"]:
-                r = solve(d, c, only=[*(s for s in plan["sites"] if s != w), other], vans=vans, u=u, **k)
-                if r["total"] < plan["total"]:
-                    plan = r
-    return plan
+    return min(runs.values(), key=lambda r: r["total"]), runs
