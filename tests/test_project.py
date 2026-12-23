@@ -14,9 +14,13 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 import network as N
+import robust as B
 import routes as R
+import service as S
+import vans as V
 from costs import Costs, fit_freight, freight, rent
 from prepare import haversine, locate
+from quick import Quick, greedy, shifted, subsets, swap_search
 
 C = Costs()
 
@@ -95,6 +99,45 @@ class Checks(unittest.TestCase):
         finally:
             N.fixed_cost = N_fixed
 
+    def test_quick_method_matches_solver(self):
+        for seed, direct in itertools.product(range(6), (True, False)):
+            with self.subTest(seed=seed, direct=direct):
+                d = toy(seed, zones=9); u = N.unit_costs(d, C)
+                vans = [{"w": w, "zones": z, "cost": float(u["parcel"][z, w].sum() * f)} for w, z, f in ((0, [0, 1], .5), (0, [0, 1, 2], .6), (1, [3, 4], .4), (3, [5, 6], .5))]
+                q = Quick(d, C, vans)
+                for s in subsets(range(4), 4):
+                    if s or direct:
+                        assert near(q.cost(s, allow_direct=direct), N.solve(d, C, only=list(s), vans=vans, allow_direct=direct, gap=0)["total"], rel=1e-6)
+
+    def test_searches_never_beat_trying_everything(self):
+        for seed in range(6):
+            q = Quick(toy(seed), replace(C, space_m2=20, site_team=20_000))
+            low = min(q.cost(s) for s in subsets(range(4), 4))
+            assert greedy(q, range(4))[0] >= low - 1e-6 and low - 1e-6 <= swap_search(q, range(4), [0])[0] <= q.cost([0])
+
+    def test_no_van_option_is_lost(self):
+        d, c = N.Data(), replace(C, volume=10)
+        saved = {(o["w"], o["per_week"], len(o["zones"])) for o in json.loads((ROOT / "data/van_options_10.json").read_text())}
+        assert {(w, per_week, len(zones)) for w, zones, per_week, *_ in V.jobs(d, c, 4)} == saved
+
+    def test_moving_demand_keeps_the_total(self):
+        d = N.Data(); seen = B.seen_changes(d)
+        m = B.multipliers(d, seen, 1)
+        assert near((m * d.count).sum(), d.count.sum()) and near(B.multipliers(d, seen, 0).max(), 1)
+        sp = (d.zone.state == "SP").to_numpy(); late = d.orders[d.orders.ordered >= "2018-06-01"]
+        assert near((m * d.count)[sp].sum() / d.count.sum(), (late.state == "SP").mean(), rel=.01)  # drift 1 is the real June to August share
+        s = shifted(d, np.full(len(d.count), 2.0))
+        assert near(s.value, 2 * d.value) and near(N.unit_costs(s, C)["direct"].sum(), 2 * N.unit_costs(d, C)["direct"].sum())
+
+    def test_speed_model_and_penalty(self):
+        g = np.random.default_rng(2); km = g.uniform(0, 2500, 40000); region = g.choice(S.REGIONS, 40000)
+        y = g.random(40000) < 1 / (1 + np.exp((km - 600) / 300))
+        b = S.fit(S.inputs(km, region), y.astype(float))
+        assert abs(S.chance(b, [50.0], ["South"])[0] - .86) < .04 and S.chance(b, [2000.0], ["South"])[0] < .05
+        d = toy(); u = N.unit_costs(d, C); share = np.full((7, 5), .5)
+        priced, _ = S.with_penalty(d, C, u, [], share, 10.0)
+        assert np.allclose(priced["direct"] - u["direct"], d.count * 5.0) and np.allclose(priced["inbound"], u["inbound"])
+
     def test_routes_visit_everyone_within_limits(self):
         g = np.random.default_rng(3); n = 60
         km, hours = R.Roads().matrix(-23.55 + g.normal(0, .15, n), -46.63 + g.normal(0, .15, n))
@@ -129,6 +172,22 @@ class Checks(unittest.TestCase):
             if p["direct allowed"]:
                 rivals.append(p["all sellers direct"])
             assert ours["total"] <= min(rivals) * 1.004  # solver tolerance plus the stock rule
+
+
+    def test_new_results_are_consistent(self):
+        read = lambda f: json.loads((ROOT / f"outputs/{f}.json").read_text())
+        for v in read("robust")["volumes"].values():
+            assert v["quick against solver"] < .005 and not v["outside city would help"]
+            assert all(0 <= p["average_regret"] <= p["bad_regret"] <= p["worst_regret"] for p in v["plans"].values())
+        plans, service = read("plans"), read("service")
+        for v in {p["volume"] for p in service["plans"]}:
+            mine = sorted((p for p in service["plans"] if p["volume"] == v), key=lambda p: p["price"])
+            full = next(p for p in plans if p["volume"] == v and p["direct allowed"])["ours"]
+            assert near(mine[0]["total"], full["total"], rel=.003)  # no price on speed gives the main plan
+            assert all(b["fast"] >= a["fast"] - .003 and b["total"] >= a["total"] * .997 for a, b in zip(mine, mine[1:]))
+        days, check = read("day_routes"), read("route_check")
+        assert [(x["city"], x["day"], x["stops"]) for x in days] == [(x["city"], x["day"], x["stops"]) for x in check]
+        assert all(near(x["km"], sum(r["km"] for r in x["routes"]), rel=.002) for x in check)  # the check used these exact routes
 
 
 if __name__ == "__main__":

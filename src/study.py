@@ -38,18 +38,22 @@ def small(d, r):
             "vans": [{"city": name(o["w"]), "w": o["w"], "per_week": o["per_week"], "reach_km": float(d.km[o["w"]][o["zones"]].max()), "per_order": o["cost"] / o["orders"] / o["volume"], "stops_per_van": o["stops_per_van"], "vans_per_day": o["vans_per_day"], "km_per_order": o["km_per_order"]} for o in r["vans"]]}
 
 
-def settle(pool, d):
-    """Price options fast, solve, then plan the chosen cities' routes harder and solve again until sites stop changing."""
+def settle(pool, d, again=False):
+    """Price options fast, solve, then plan the leading cities' routes harder and solve again until nothing new leads.
+
+    Leading means in the best plan for any number of sites, so close rivals get the same care as the winner.
+    again: start from the saved options instead of pricing them all from scratch.
+    """
     log = {}
     for v in VOLUMES:
         c, t = replace(Costs(), volume=v), time.time()
-        opts = V.options(c, pool, d)
+        opts = load(v, c) if again else V.options(c, pool, d)
         for o in opts:
-            o["orders"], o["volume"], o["refined"] = int(d.count[o["zones"]].sum()), v, False
-        steps, done, seconds = [], set(), 2.0 if v < 4 else 3.0
-        for turn in range(4):
-            plans = pool.starmap(best_worker, [(c, opts, True), (c, opts, False)])
-            sites = {w for p in plans for w in p["sites"]}
+            o["orders"], o["volume"], o["refined"] = int(d.count[o["zones"]].sum()), v, again and o["refined"]
+        steps, done, seconds = [], {o["w"] for o in opts if o["refined"] and o["per_week"] == 2}, 2.0 if v < 4 else 3.0
+        for turn in range(6):
+            plans, leaders = zip(*pool.starmap(best_worker, [(c, opts, True), (c, opts, False)]))
+            sites = set().union(*leaders)
             steps.append({"direct allowed": [d.names[w] for w in plans[0]["sites"]], "own warehouses only": [d.names[w] for w in plans[1]["sites"]], "totals": [plans[0]["total"], plans[1]["total"]]})
             redo = [o for o in opts if o["w"] in sites - done and o["per_week"] == 2] + [o for p in plans for o in p["vans"] if o["per_week"] == 5 and o["w"] in sites - done]
             if not redo:
@@ -66,7 +70,8 @@ def settle(pool, d):
 
 
 def best_worker(c, opts, direct):
-    return best(V._d, c, opts, allow_direct=direct)[0]
+    plan, runs = best(V._d, c, opts, allow_direct=direct)
+    return plan, {w for r in runs.values() for w in r["sites"]}
 
 
 def compare_worker(v, direct):
@@ -123,17 +128,17 @@ def day_worker(v, option, group, seconds):
     o = d.orders[d.orders.zone.isin(option["zones"])]
     day = o[dispatch_day(o.ordered, option["per_week"]).isin(group)]
     here = d.cand.loc[option["w"]]
-    k, h = V._r.matrix(np.r_[here.lat, day.lat], np.r_[here.lng, day.lng])
+    k, h = V._r.matrix(np.r_[here.lat, day.lat], np.r_[here.lng, day.lng], option["w"])
     a = (k, h, day.kg.to_numpy(), day.litres.to_numpy(), c)
     good, simple = plan(*a, seconds), nearest_first(*a)
     pts = np.c_[np.r_[here.lat, day.lat], np.r_[here.lng, day.lng]]
-    return {"city": d.names[option["w"]], "stops": len(day), "day": str(pd.Timestamp(group[0]).date()), "cost": good[0], "km": good[1], "vans": len(good[2]), "simple_cost": simple[0], "simple_km": simple[1], "simple_vans": len(simple[2]), "routes": [[pts[i].round(5).tolist() for i in r] for r in good[2]]}
+    return {"city": d.names[option["w"]], "w": option["w"], "stops": len(day), "day": str(pd.Timestamp(group[0]).date()), "cost": good[0], "km": good[1], "vans": len(good[2]), "simple_cost": simple[0], "simple_km": simple[1], "simple_vans": len(simple[2]), "routes": [[pts[i].round(5).tolist() for i in r] for r in good[2]]}
 
 
 def day_plans(pool, d, v=5):
     """Compare planned routes with a simple rule on fresh days, and keep one day to draw."""
     c = replace(Costs(), volume=v)
-    r = best(d, c, load(v, c))[0]
+    r = solve(d, c, 2, load(v, c))  # the best two cities, close to break-even at this volume
     jobs = []
     for o in r["vans"]:
         days = np.array(sorted(dispatch_day(d.orders.ordered, o["per_week"]).unique()))
@@ -147,8 +152,8 @@ if __name__ == "__main__":
     with Pool(12, V.start) as pool:
         for p in parts:
             t = time.time()
-            if p == "settle":
-                settle(pool, d)
+            if p in ("settle", "refine"):
+                settle(pool, d, again=p == "refine")
             elif p == "compare":
                 r = pool.starmap(compare_worker, [(v, x) for v in reversed(VOLUMES) for x in (True, False)], 1)
                 json.dump(sorted(r, key=lambda x: x["volume"]), open(ROOT / "outputs/plans.json", "w"), indent=1)
