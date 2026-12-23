@@ -1,0 +1,195 @@
+{
+ "1": [
+  {
+   "direct allowed": [],
+   "own warehouses only": [
+    "S\u00e3o Paulo"
+   ],
+   "totals": [
+    2867447.3368033823,
+    3452542.56252569
+   ]
+  },
+  {
+   "direct allowed": [],
+   "own warehouses only": [
+    "S\u00e3o Paulo"
+   ],
+   "totals": [
+    2867447.3368033823,
+    3451897.0111351945
+   ]
+  }
+ ],
+ "2": [
+  {
+   "direct allowed": [],
+   "own warehouses only": [
+    "S\u00e3o Paulo"
+   ],
+   "totals": [
+    5734894.6736067645,
+    6450629.621458148
+   ]
+  },
+  {
+   "direct allowed": [],
+   "own warehouses only": [
+    "S\u00e3o Paulo"
+   ],
+   "totals": [
+    5734894.6736067645,
+    6450225.6065580435
+   ]
+  }
+ ],
+ "3": [
+  {
+   "direct allowed": [],
+   "own warehouses only": [
+    "S\u00e3o Paulo"
+   ],
+   "totals": [
+    8602342.010410147,
+    9400741.277296266
+   ]
+  },
+  {
+   "direct allowed": [],
+   "own warehouses only": [
+    "S\u00e3o Paulo"
+   ],
+   "totals": [
+    8602342.010410147,
+    9400303.314300498
+   ]
+  }
+ ],
+ "4": [
+  {
+   "direct allowed": [],
+   "own warehouses only": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte"
+   ],
+   "totals": [
+    11469789.347213529,
+    12178821.40884988
+   ]
+  },
+  {
+   "direct allowed": [],
+   "own warehouses only": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte"
+   ],
+   "totals": [
+    11469789.347213529,
+    12134649.907132734
+   ]
+  }
+ ],
+ "5": [
+  {
+   "direct allowed": [],
+   "own warehouses only": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte"
+   ],
+   "totals": [
+    14337236.684016911,
+    14883769.932778358
+   ]
+  },
+  {
+   "direct allowed": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "own warehouses only": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte"
+   ],
+   "totals": [
+    14292432.268515972,
+    14783138.56809165
+   ]
+  }
+ ],
+ "7": [
+  {
+   "direct allowed": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Feira de Santana"
+   ],
+   "own warehouses only": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Feira de Santana"
+   ],
+   "totals": [
+    19576562.325298868,
+    20064434.399051167
+   ]
+  },
+  {
+   "direct allowed": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Feira de Santana"
+   ],
+   "own warehouses only": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Feira de Santana"
+   ],
+   "totals": [
+    19531384.57908907,
+    19990473.33909559
+   ]
+  }
+ ],
+ "10": [
+  {
+   "direct allowed": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "own warehouses only": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "totals": [
+    27215396.024528556,
+    27730142.956446394
+   ]
+  },
+  {
+   "direct allowed": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "own warehouses only": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "totals": [
+    27159191.381645977,
+    27648435.59121722
+   ]
+  }
+ ]
+}

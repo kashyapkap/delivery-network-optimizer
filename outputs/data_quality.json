@@ -1,0 +1,17 @@
+{
+ "orders_raw": 99441,
+ "items_raw": 112650,
+ "map_points_outside_brazil": 42,
+ "orders_not_shipped_or_outside_year": 24461,
+ "products_without_size": 6,
+ "postcodes_placed_by_wider_area": 131,
+ "shipments": 76095,
+ "orders": 74980,
+ "sellers_postcodes": 1963,
+ "freight_charged": 1731215.8699999999,
+ "goods_value": 10296421.34,
+ "tonnes": 174.44692999999998,
+ "billable_tonnes": 242.838467,
+ "same_state_share": 0.3680925159340298,
+ "median_km": 428.5486632079285
+}

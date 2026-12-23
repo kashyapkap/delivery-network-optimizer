@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Delivery Network Optimizer</title>
+<style>
+:root{color-scheme:light;--page:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--grid:#e7e7e7;--axis:#c2c2c2;--none:#b9b9b9;--ring:rgba(11,11,11,.1);--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;--s6:#6a4ce2}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme=light])){color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--none:#5c5c5c;--ring:rgba(255,255,255,.1);--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--s6:#9887ef}}
+:root[data-theme=dark]{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--none:#5c5c5c;--ring:rgba(255,255,255,.1);--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--s6:#9887ef}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1120px;margin:0 auto;padding:32px 20px 56px}h1{font-size:28px;line-height:1.2;margin:0 0 8px;text-wrap:balance}h2{font-size:20px;margin:40px 0 4px}h3{font-size:15px;margin:0}
+p{margin:0 0 12px;max-width:72ch}.sub{color:var(--ink2)}.small{font-size:13px;color:var(--ink2)}
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));margin-top:16px;align-items:start}.tiles{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin-top:16px}
+.card{background:var(--surface);border:1px solid var(--ring);border-radius:10px;padding:16px;min-width:0}.tile .v{font-size:28px;font-weight:600;line-height:1.25}
+.answer{font-size:22px;font-weight:600;line-height:1.35;margin:20px 0 4px;text-wrap:balance}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0;font-size:13px;color:var(--ink2)}.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+svg{display:block;width:100%;height:auto}svg text{fill:var(--ink);font-size:13px;font-weight:600;paint-order:stroke;stroke:var(--surface);stroke-width:3px}
+.plot{position:relative}.tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--axis);border-radius:8px;padding:8px 10px;font-size:13px;box-shadow:0 4px 14px rgba(0,0,0,.14);z-index:5;max-width:240px}
+.bars{display:grid;gap:12px;margin-top:12px;font-size:13px}.track{display:flex;gap:2px;height:20px;margin-top:4px}.track i{height:100%;min-width:1px}.track i:last-child{border-radius:0 4px 4px 0}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:7px 10px;text-align:right;border-bottom:1px solid var(--grid);font-variant-numeric:tabular-nums}th{color:var(--ink2);font-weight:500}th:first-child,td:first-child,.left td:nth-child(2),.left th:nth-child(2),.left td:nth-child(4),.left th:nth-child(4){text-align:left}
+.knobs{display:grid;gap:12px 24px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));margin-top:16px}label{font-size:13px;color:var(--ink2);display:grid;gap:4px}label b{color:var(--ink);font-weight:600}select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--axis);border-radius:8px;padding:8px 10px;max-width:100%}
+input[type=range]{width:100%;height:32px;accent-color:var(--s1);margin:0}button{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--axis);border-radius:8px;padding:8px 14px;cursor:pointer}:focus-visible{outline:2px solid var(--s1);outline-offset:2px}li{margin:4px 0;max-width:72ch}@media(max-width:600px){svg text{font-size:18px}}a{color:inherit}
+</style></head><body><main>
+<h1>Where should warehouses go, and how should deliveries be routed?</h1>
+<p class="sub" id="intro"></p>
+<div class="knobs"><label>Orders per day<select id="volume"></select></label><label>Business type<select id="lens"><option value="1">Sellers can also ship direct</option><option value="0">All goods go through own warehouses</option></select></label></div>
+<div id="live" aria-live="polite"><div class="answer" id="answer"></div><p class="sub" id="why"></p><div class="tiles" id="tiles"></div></div>
+<div class="two"><section class="card"><h3>Who serves each area</h3><div class="small">Each dot is a postcode area, sized by orders. Hover or tap for details.</div><div class="legend" id="mapKey"></div><div class="plot" id="map"></div></section>
+<div><section class="card"><h3>Yearly cost</h3><div class="small">2026 Brazilian reais, on the settings below.</div><div class="legend" id="costKey"></div><div class="bars" id="costs"></div></section>
+<section class="card" style="margin-top:16px"><h3>Warehouses to open</h3><div class="scroll" id="sites"></div></section></div></div>
+<h2>Change the assumptions</h2><p class="sub">Warehouse, van and handling costs are not in the data. Move a slider and the plan is worked out again.</p>
+<div class="knobs" id="knobs"></div><p style="margin-top:12px"><button id="reset">Reset</button></p>
+<h2>When does each warehouse pay for itself?</h2><p class="sub" id="roadNote"></p><section class="card"><div class="scroll left" id="road"></div></section>
+<h2>Van routes for one delivery day</h2><p class="sub" id="dayNote"></p><div class="knobs"><label>City<select id="city"></select></label></div>
+<div class="two"><section class="card"><div class="small" id="dayInfo"></div><div class="plot" id="day"></div></section><section class="card"><h3>Planned routes against a simple rule</h3><div class="small">The simple rule always drives to the nearest remaining stop.</div><div class="scroll" id="rule"></div></section></div>
+<h2>How sure is the answer?</h2><p class="sub" id="stressNote"></p>
+<div class="two"><section class="card"><h3>Saving when one assumption changes</h3><div class="small" id="swingNote"></div><div class="scroll" id="swing"></div></section><section class="card"><h3>How often each city is chosen</h3><div class="small" id="oftenNote"></div><div class="bars" id="often"></div></section></div>
+<h2>What to keep in mind</h2><ul id="limits"></ul>
+<p class="small">Data: <a href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce">Brazilian E-Commerce Public Dataset by Olist</a>, CC BY-NC-SA 4.0, summarised by postcode area for this project. Road distances and routes: <a href="https://project-osrm.org">OSRM</a>, © OpenStreetMap contributors.</p>
+</main><script id="data" type="application/json">__DATA__</script><script>
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg';
+const el=(t,p={},...k)=>{const e=document.createElement(t);for(const[a,b]of Object.entries(p))a==='style'?e.style.cssText=b:a==='class'?e.className=b:e[a]=b;e.append(...k);return e};
+const sv=(t,a={},x)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;return e};
+const mil=v=>'R$'+(Math.abs(v)>=1e6?(v/1e6).toFixed(2)+'M':Math.round(v/1e3)+'K'),num=v=>Math.round(v).toLocaleString('en-GB'),pct=v=>v.toFixed(v<10?1:0)+'%';
+const list=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a.at(-1);
+const table=(h,rows)=>el('table',{},el('thead',{},el('tr',{},...h.map(x=>el('th',{textContent:x})))),el('tbody',{},...rows.map(r=>el('tr',{},...r.map(c=>el('td',{textContent:c}))))));
+const Z=D.zones,S=D.sites,W=S.length,colour=w=>w<0?'var(--none)':'var(--s'+S[w].colour+')';
+const PARTS=[['sites','Warehouses','--s1'],['in','Goods in and handling','--s3'],['stock','Extra stock','--s4'],['van','Own vans','--s6'],['parcel','Parcel from warehouse','--s2'],['direct','Direct from sellers','--none']];
+let P={...D.base},V=D.volumes[0];
+function plan(volume,direct,p){
+ const n=Z.length,infl=p.freight,out={},perKg=S.map(s=>Z.map((_,z)=>volume*(s.inKm[z]*p.truck_km+Z[z].kg*p.truck_load)/(p.truck_kg*p.fill)+volume*Z[z].kg*p.collect));
+ const hand=Z.map(z=>z.n*p.handling*volume),parcel=S.map(s=>s.parcel.map(x=>x*infl*volume)),dir=Z.map(z=>z.direct*infl*volume);
+ const base=S.map((s,w)=>Z.map((_,z)=>perKg[w][z]+hand[z])),full=S.map((s,w)=>base[w].map((b,z)=>b+parcel[w][z]));
+ const opts=S.map((_,w)=>D.vans[volume].filter(o=>o.w===w).map(o=>({...o,cost:o.orders*volume*(p.van_day/o.stops+p.van_km*o.km)})));
+ const fixed=S.map(s=>s.rent*12*p.space+p.team),stockBase=p.holding*D.value*infl*volume*p.stock_days/365,goods=Z.reduce((a,z)=>a+z.goods,0);let best=null;
+ const tryIt=set=>{
+  const to=new Int8Array(n).fill(-1),cost=new Float64Array(n);let total=0;
+  for(let z=0;z<n;z++){let b=direct?dir[z]:Infinity,k=-1;for(const w of set)if(full[w][z]<b){b=full[w][z];k=w}to[z]=k;cost[z]=b;total+=b}
+  const taken=new Uint8Array(n),used=[];
+  for(const w of set){total+=fixed[w];let gain=0,pick=null;
+   for(const o of opts[w]){let g=-o.cost,ok=true;for(const z of o.z){if(taken[z]){ok=false;break}g+=cost[z]-base[w][z]}if(ok&&g>gain){gain=g;pick=o}}
+   if(pick){total-=gain;used.push(pick);for(const z of pick.z){taken[z]=1;to[z]=w}}}
+  const share=new Float64Array(W+1);for(let z=0;z<n;z++)share[to[z]<0?W:to[z]]+=Z[z].goods/goods;
+  let root=0;for(const s of share)root+=Math.sqrt(s);const stock=stockBase*(root-1);total+=stock;
+  if(!best||total<best.total)best={total,set:[...set],to,used,taken,stock}};
+ const go=(i,set)=>{if(set.length||direct)tryIt(set);if(set.length<5)for(let j=i;j<W;j++)go(j+1,[...set,j])};go(0,[]);
+ const c={sites:best.set.reduce((a,w)=>a+fixed[w],0),in:0,stock:best.stock,van:best.used.reduce((a,o)=>a+o.cost,0),parcel:0,direct:0};let vanN=0,all=0;
+ Z.forEach((z,i)=>{const w=best.to[i];all+=z.n;if(w<0){c.direct+=dir[i];return}c.in+=base[w][i];if(best.taken[i])vanN+=z.n;else c.parcel+=parcel[w][i]});
+ return{...best,cost:c,van:vanN/all,allDirect:dir.reduce((a,b)=>a+b,0),orders:S.map((_,w)=>Z.reduce((a,z,i)=>a+(best.to[i]===w?z.n:0),0)/all)}}
+const proj=(pts,W0,H0,pad)=>{const la=pts.map(p=>p[0]),lo=pts.map(p=>p[1]),a=Math.min(...la),b=Math.max(...la),c=Math.min(...lo),d=Math.max(...lo),k=Math.cos((a+b)/2*Math.PI/180),s=Math.min((W0-2*pad)/((d-c)*k),(H0-2*pad)/(b-a)),ox=(W0-(d-c)*k*s)/2,oy=(H0-(b-a)*s)/2;return p=>[ox+(p[1]-c)*k*s,H0-oy-(p[0]-a)*s]};
+function drawMap(r){
+ const w=520,h=520,f=proj(Z.map(z=>[z.lat,z.lng]),w,h,14),svg=sv('svg',{viewBox:`0 0 ${w} ${h}`,role:'img','aria-label':'Map of Brazil showing which warehouse serves each postcode area'}),tip=el('div',{class:'tip',hidden:true}),max=Math.max(...Z.map(z=>z.n));
+ const marks=Z.map((z,i)=>({i,p:f([z.lat,z.lng]),r:1.8+9*Math.sqrt(z.n/max)})).sort((a,b)=>b.r-a.r);
+ for(const m of marks)svg.append(sv('circle',{cx:m.p[0].toFixed(1),cy:m.p[1].toFixed(1),r:m.r.toFixed(1),fill:colour(r.to[m.i]),'fill-opacity':.75,stroke:'var(--surface)','stroke-width':.6}));
+ for(const s of r.set){const[x,y]=f([S[s].lat,S[s].lng]);svg.append(sv('rect',{x:x-6,y:y-6,width:12,height:12,rx:2,fill:colour(s),stroke:'var(--ink)','stroke-width':1.5}));const left=x>w*.72||r.set.some(o=>{const q=f([S[o].lat,S[o].lng]);return o!==s&&q[0]>x&&q[0]-x<110&&Math.abs(q[1]-y)<30});svg.append(sv('text',{x:left?x-12:x+12,y:y+(s%2?16:-6),'text-anchor':left?'end':'start'},S[s].name))}
+ const near=e=>{const b=svg.getBoundingClientRect(),x=(e.clientX-b.left)/b.width*w,y=(e.clientY-b.top)/b.height*h;let q=null,d=14;for(const m of marks){const t=Math.hypot(m.p[0]-x,m.p[1]-y);if(t<d){d=t;q=m}}if(!q){tip.hidden=true;return}const z=Z[q.i],k=r.to[q.i];
+  tip.replaceChildren(el('b',{textContent:`Postcodes ${z.zone}, ${z.state}`}),el('div',{textContent:`${num(z.n*V)} orders a year`}),el('div',{class:'small',textContent:k<0?'Shipped direct from sellers':`From ${S[k].name} by ${r.taken[q.i]?'own van':'parcel carrier'}`}));tip.hidden=false;tip.style.left=Math.min(b.width-tip.offsetWidth,Math.max(0,q.p[0]/w*b.width+10))+'px';tip.style.top=Math.max(0,q.p[1]/h*b.height-tip.offsetHeight-8)+'px'};
+ svg.addEventListener('pointermove',near);svg.addEventListener('pointerdown',near);svg.addEventListener('pointerleave',()=>tip.hidden=true);$('map').replaceChildren(svg,tip);
+ $('mapKey').replaceChildren(...r.set.map(s=>key(colour(s),S[s].name)),...([...r.to].includes(-1)?[key('var(--none)','Direct from sellers')]:[]))}
+const key=(c,t)=>el('span',{},el('i',{class:'dot',style:'background:'+c}),t);
+function bars(box,rows){const m=Math.max(...rows.map(r=>r.total));box.replaceChildren(...rows.map(r=>el('div',{},el('div',{},r.name+' ',el('b',{textContent:mil(r.total)})),el('div',{class:'track'},...PARTS.filter(p=>r.cost[p[0]]>0).map(p=>el('i',{style:`width:${100*r.cost[p[0]]/m}%;background:var(${p[2]})`,title:`${p[1]}: ${mil(r.cost[p[0]])}`}))))))}
+function run(){
+ V=+$('volume').value;const direct=$('lens').value==='1',r=plan(V,direct,P),day=num(D.perDay*V),names=r.set.map(s=>S[s].name),gain=100*(1-r.total/r.allDirect);window.lastPlan=r;
+ $('answer').textContent=r.set.length?`Open ${r.set.length===1?'one warehouse':r.set.length+' warehouses'}: ${list(names)}.`:'Open no warehouses yet. Let sellers ship direct.';
+ $('why').textContent=r.set.length?(direct?`At ${day} orders a day, this costs ${pct(gain)} less than having every seller ship direct.`:`At ${day} orders a day, this is the cheapest network if all goods must pass through your own warehouses. ${gain<0?`Having sellers ship direct would cost ${pct(-gain/(1-gain/100))} less.`:`It also costs ${pct(gain)} less than having every seller ship direct.`}`)+(r.used.length?` Own vans deliver ${pct(100*r.van)} of orders, around ${list(r.used.map(o=>S[o.w].name))}.`:' Parcel carriers make every delivery.'):`At ${day} orders a day, no warehouse saves enough to cover its own cost.`;
+ const orders=D.orders*V;$('tiles').replaceChildren(...[['Yearly cost',mil(r.total)],['Cost per order','R$'+(r.total/orders).toFixed(2)],[gain>=0?'Saved against all direct':'Extra against all direct',mil(Math.abs(r.allDirect-r.total))],['Delivered by own vans',pct(100*r.van)]].map(([a,b])=>el('div',{class:'card tile'},el('div',{class:'small',textContent:a}),el('div',{class:'v',textContent:b}))));
+ drawMap(r);$('costKey').replaceChildren(...PARTS.map(p=>key(`var(${p[2]})`,p[1])));
+ bars($('costs'),[{name:'This plan',total:r.total,cost:r.cost},{name:'Every seller ships direct',total:r.allDirect,cost:{direct:r.allDirect}}]);
+ $('sites').replaceChildren(r.set.length?table(['City','Orders served','Own vans'],r.set.map(s=>{const o=r.used.find(o=>o.w===s);return[S[s].name,pct(100*r.orders[s]),o?`Within ${o.reach} km, ${o.week===2?'twice a week':'every weekday'}, about ${Math.max(1,Math.round(o.vans))} vans`:'None']})):el('p',{class:'small',textContent:'None at this volume and these costs.'}))}
+const KNOBS=[['team','Yearly team and systems per warehouse',90000,360000,10000,mil],['van_day','Van and driver per day',250,600,10,v=>'R$'+v],['van_km','Fuel and wear per km',.5,2,.1,v=>'R$'+(+v).toFixed(2)],['handling','Extra handling per order',0,8,.5,v=>'R$'+(+v).toFixed(2)],['level','Parcel carrier prices',70,130,5,v=>v+'% of today'],['holding','Yearly cost of holding stock',5,40,5,v=>v+'% of value']];
+const from={level:()=>100*P.freight/D.base.freight,holding:()=>100*P.holding},put={level:v=>P.freight=D.base.freight*v/100,holding:v=>P.holding=v/100};
+function knobs(){$('knobs').replaceChildren(...KNOBS.map(([k,t,a,b,s,f])=>{const v=Math.round((from[k]?from[k]():P[k])/s)*s,o=el('b',{textContent:f(+v.toFixed(2))}),i=el('input',{type:'range',min:a,max:b,step:s,value:v});i.setAttribute('aria-label',t);i.addEventListener('input',()=>{o.textContent=f(+i.value);put[k]?put[k](+i.value):P[k]=+i.value;clearTimeout(window.wait);window.wait=setTimeout(run,60)});return el('label',{},el('span',{},t+': ',o),i)}))}
+function drawDay(){const x=D.days[+$('city').value],w=520,h=460,all=x.routes.flatMap(r=>r.line.length?r.line:r.stops),f=proj(all,w,h,16),svg=sv('svg',{viewBox:`0 0 ${w} ${h}`,role:'img','aria-label':`Van routes in ${x.city}`}),C=['--s1','--s2','--s3','--s4','--s5','--s6'];
+ x.routes.forEach((r,i)=>{const c=`var(${C[i%6]})`,q=p=>{const[a,b]=f(p);return a.toFixed(1)+' '+b.toFixed(1)};svg.append(sv('path',{d:'M'+(r.line.length?r.line:[...r.stops,r.stops[0]]).map(q).join('L'),fill:'none',stroke:c,'stroke-width':1.8,'stroke-opacity':.8,'stroke-linejoin':'round'}));for(const p of r.stops.slice(1)){const[a,b]=f(p);const k=sv('circle',{cx:a,cy:b,r:2.6,fill:c,stroke:'var(--surface)','stroke-width':.6});k.append(sv('title',{},`Van ${i+1}, ${r.stops.length-1} stops`));svg.append(k)}});
+ const[a,b]=f(x.routes[0].stops[0]);svg.append(sv('rect',{x:a-6,y:b-6,width:12,height:12,rx:2,fill:'var(--ink)'}),sv('text',{x:a+10,y:b-8},'Warehouse'));$('day').replaceChildren(svg);$('dayInfo').textContent=`${x.vans} vans, ${x.stops} stops, ${num(x.km)} km. Each loop is one van; colours repeat after six.`;
+ $('rule').replaceChildren(table(['','Planned','Simple rule'],x.rule))}
+const T=D.text;for(const k of['intro','roadNote','dayNote','stressNote','swingNote','oftenNote'])$(k).textContent=T[k];$('limits').replaceChildren(...T.limits.map(t=>el('li',{textContent:t})));
+$('volume').append(...D.volumes.map(v=>el('option',{value:v,textContent:num(D.perDay*v)+(v===1?' (today, from the data)':` (${v} times today)`)})));$('volume').value=D.start;
+$('road').replaceChildren(table(T.roadHead,D.road));$('swing').replaceChildren(table(T.swingHead,D.swing));
+$('often').replaceChildren(...D.often.map(([n,s])=>el('div',{},el('div',{},n+' ',el('b',{textContent:s+'%'})),el('div',{class:'track'},el('i',{style:`width:${s}%;background:var(--s1)`})))));
+$('city').append(...D.days.map((x,i)=>el('option',{value:i,textContent:x.city})));$('city').addEventListener('change',drawDay);drawDay();
+for(const i of['volume','lens'])$(i).addEventListener('change',run);$('reset').addEventListener('click',()=>{P={...D.base};knobs();run()});knobs();run();
+</script></body></html>

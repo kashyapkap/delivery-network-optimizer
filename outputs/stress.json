@@ -1,0 +1,1776 @@
+{
+ "single": [
+  {
+   "volume": 5,
+   "change": {
+    "van_day": 300
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "total": 13994907.58396215,
+   "saving_pct": 2.3876923259304794,
+   "van_share": 0.3314083755668178
+  },
+  {
+   "volume": 5,
+   "change": {
+    "van_day": 550
+   },
+   "cities": [],
+   "total": 14337236.684016911,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 5,
+   "change": {
+    "van_km": 0.7
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "total": 14178800.93053237,
+   "saving_pct": 1.1050647832379412,
+   "van_share": 0.3314083755668178
+  },
+  {
+   "volume": 5,
+   "change": {
+    "van_km": 1.5
+   },
+   "cities": [],
+   "total": 14337236.684016911,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 5,
+   "change": {
+    "site_team": 90000
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "total": 14112432.268515972,
+   "saving_pct": 1.5679758969979862,
+   "van_share": 0.3314083755668178
+  },
+  {
+   "volume": 5,
+   "change": {
+    "site_team": 360000
+   },
+   "cities": [],
+   "total": 14337236.684016911,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 5,
+   "change": {
+    "handling": 1.5
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "total": 14056266.710613087,
+   "saving_pct": 1.9597219436089053,
+   "van_share": 0.3314083755668178
+  },
+  {
+   "volume": 5,
+   "change": {
+    "handling": 5.0
+   },
+   "cities": [],
+   "total": 14337236.684016911,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 5,
+   "change": {
+    "collect_kg": 0.2
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "total": 14197105.257078547,
+   "saving_pct": 0.9773949473442234,
+   "van_share": 0.3314083755668178
+  },
+  {
+   "volume": 5,
+   "change": {
+    "collect_kg": 0.9
+   },
+   "cities": [],
+   "total": 14337236.684016911,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 5,
+   "change": {
+    "truck_fill": 0.25
+   },
+   "cities": [],
+   "total": 14337236.684016911,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 5,
+   "change": {
+    "truck_fill": 0.7
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Feira de Santana"
+   ],
+   "total": 14173900.75767538,
+   "saving_pct": 1.1392427281584738,
+   "van_share": 0.3314083755668178
+  },
+  {
+   "volume": 5,
+   "change": {
+    "holding": 0.1
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Feira de Santana"
+   ],
+   "total": 13789732.632481754,
+   "saving_pct": 3.8187557588800436,
+   "van_share": 0.3314083755668178
+  },
+  {
+   "volume": 5,
+   "change": {
+    "holding": 0.3
+   },
+   "cities": [],
+   "total": 14337236.684016911,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 5,
+   "change": {
+    "stock_days": 15
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Feira de Santana"
+   ],
+   "total": 13789732.632481754,
+   "saving_pct": 3.8187557588800436,
+   "van_share": 0.3314083755668178
+  },
+  {
+   "volume": 5,
+   "change": {
+    "stock_days": 45
+   },
+   "cities": [],
+   "total": 14337236.684016911,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 5,
+   "change": {
+    "inflation": 1.2264
+   },
+   "cities": [],
+   "total": 11469789.347213529,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 5,
+   "change": {
+    "inflation": 1.7629499999999998
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Feira de Santana"
+   ],
+   "total": 15945721.23891839,
+   "saving_pct": 3.2878869117171527,
+   "van_share": 0.3314083755668178
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 300
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 26515138.333038967,
+   "saving_pct": 7.530513315031174,
+   "van_share": 0.38218191517738065
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 550
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Feira de Santana"
+   ],
+   "total": 27987555.4354264,
+   "saving_pct": 2.395572967603987,
+   "van_share": 0.3314083755668178
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_km": 0.7
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 26910932.420344897,
+   "saving_pct": 6.150212159275137,
+   "van_share": 0.38218191517738065
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_km": 1.5
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 27479686.812528566,
+   "saving_pct": 4.166725366392255,
+   "van_share": 0.3450920245398773
+  },
+  {
+   "volume": 10,
+   "change": {
+    "site_team": 90000
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 26889191.381645977,
+   "saving_pct": 6.226032344078092,
+   "van_share": 0.38218191517738065
+  },
+  {
+   "volume": 10,
+   "change": {
+    "site_team": 360000
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 27699191.381645974,
+   "saving_pct": 3.4012202207524767,
+   "van_share": 0.38218191517738065
+  },
+  {
+   "volume": 10,
+   "change": {
+    "handling": 1.5
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 26531609.11492756,
+   "saving_pct": 7.473072741747777,
+   "van_share": 0.4192317951453721
+  },
+  {
+   "volume": 10,
+   "change": {
+    "handling": 5.0
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 27843537.467331298,
+   "saving_pct": 2.8978244518654273,
+   "van_share": 0.3450920245398773
+  },
+  {
+   "volume": 10,
+   "change": {
+    "collect_kg": 0.2
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 26924661.408732213,
+   "saving_pct": 6.1023333779942845,
+   "van_share": 0.38218191517738065
+  },
+  {
+   "volume": 10,
+   "change": {
+    "collect_kg": 0.9
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 27698967.731379393,
+   "saving_pct": 3.4020001836961966,
+   "van_share": 0.3450920245398773
+  },
+  {
+   "volume": 10,
+   "change": {
+    "truck_fill": 0.25
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "total": 27631781.2620358,
+   "saving_pct": 3.6363077801471078,
+   "van_share": 0.36849826620432113
+  },
+  {
+   "volume": 10,
+   "change": {
+    "truck_fill": 0.7
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 26738278.28022111,
+   "saving_pct": 6.752330070588764,
+   "van_share": 0.38218191517738065
+  },
+  {
+   "volume": 10,
+   "change": {
+    "holding": 0.1
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 25749357.270141285,
+   "saving_pct": 10.201115327730637,
+   "van_share": 0.4192317951453721
+  },
+  {
+   "volume": 10,
+   "change": {
+    "holding": 0.3
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "total": 28214270.19139663,
+   "saving_pct": 1.6049228550095163,
+   "van_share": 0.36849826620432113
+  },
+  {
+   "volume": 10,
+   "change": {
+    "stock_days": 15
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 25749357.270141285,
+   "saving_pct": 10.201115327730637,
+   "van_share": 0.4192317951453721
+  },
+  {
+   "volume": 10,
+   "change": {
+    "stock_days": 45
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "total": 28214270.19139663,
+   "saving_pct": 1.6049228550095163,
+   "van_share": 0.36849826620432113
+  },
+  {
+   "volume": 10,
+   "change": {
+    "inflation": 1.2264
+   },
+   "cities": [
+    "Rio de Janeiro"
+   ],
+   "total": 22811032.491269495,
+   "saving_pct": 0.56036863130704,
+   "van_share": 0.08954387836756468
+  },
+  {
+   "volume": 10,
+   "change": {
+    "inflation": 1.7629499999999998
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 30096396.95881106,
+   "saving_pct": 8.731436395415715,
+   "van_share": 0.4230728194185116
+  }
+ ],
+ "mixed": [
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 332.1425506922999,
+    "van_km": 1.099422289952092,
+    "site_team": 252404.5565583065,
+    "handling": 1.600411529301806,
+    "collect_kg": 0.30354825920421913,
+    "truck_fill": 0.6676949603321662,
+    "holding": 0.11408411523083938,
+    "stock_days": 18.89321848197894,
+    "inflation": 1.7352256316137016
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Bras\u00edlia",
+    "Porto Alegre",
+    "Salvador"
+   ],
+   "total": 25693870.01199755,
+   "saving_pct": 20.83735930707884,
+   "van_share": 0.4643371565750867
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 455.4708981990957,
+    "van_km": 0.9951944989838328,
+    "site_team": 228075.3058868809,
+    "handling": 3.8199503338087974,
+    "collect_kg": 0.39271617103279055,
+    "truck_fill": 0.3120856327901299,
+    "holding": 0.25760791890079837,
+    "stock_days": 35.110817523074516,
+    "inflation": 1.5013187302993896
+   },
+   "cities": [],
+   "total": 28081881.24520561,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 504.1841089924145,
+    "van_km": 1.1392602150960212,
+    "site_team": 354846.6826102725,
+    "handling": 2.215783114655157,
+    "collect_kg": 0.5876112540056595,
+    "truck_fill": 0.46763111361552445,
+    "holding": 0.17065497101208962,
+    "stock_days": 32.747859118471304,
+    "inflation": 1.3526508758512403
+   },
+   "cities": [
+    "Rio de Janeiro"
+   ],
+   "total": 25233680.89423814,
+   "saving_pct": 0.26637765137418334,
+   "van_share": 0.08954387836756468
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 500.55067094462083,
+    "van_km": 1.3938668414739317,
+    "site_team": 124765.11123151978,
+    "handling": 3.134756223583949,
+    "collect_kg": 0.394001424773593,
+    "truck_fill": 0.2874026489808591,
+    "holding": 0.2791888616500735,
+    "stock_days": 27.89846076143506,
+    "inflation": 1.3056437669946614
+   },
+   "cities": [],
+   "total": 24421818.281035736,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 468.34058931897766,
+    "van_km": 0.8617728222304305,
+    "site_team": 333386.39124580775,
+    "handling": 2.2600189009648486,
+    "collect_kg": 0.2231522811642001,
+    "truck_fill": 0.34034602937254865,
+    "holding": 0.1691495747511279,
+    "stock_days": 29.06724490267454,
+    "inflation": 1.7125863795344127
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 29392221.576855134,
+   "saving_pct": 8.245656610258944,
+   "van_share": 0.4192317951453721
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 474.3402721840745,
+    "van_km": 0.9714565285939563,
+    "site_team": 94556.84807632442,
+    "handling": 2.0593829293674335,
+    "collect_kg": 0.8975051128777694,
+    "truck_fill": 0.45687219095193304,
+    "holding": 0.23820798326375184,
+    "stock_days": 16.64004184205514,
+    "inflation": 1.2446696771690329
+   },
+   "cities": [
+    "Rio de Janeiro",
+    "Feira de Santana"
+   ],
+   "total": 22789344.442380484,
+   "saving_pct": 2.1131332294696437,
+   "van_share": 0.08954387836756468
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 511.47252661126436,
+    "van_km": 1.1703055525334884,
+    "site_team": 173351.63066523173,
+    "handling": 2.610818233984681,
+    "collect_kg": 0.26246607809242417,
+    "truck_fill": 0.3277013204988589,
+    "holding": 0.10491722149303727,
+    "stock_days": 40.17374545118345,
+    "inflation": 1.476594980459358
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Feira de Santana"
+   ],
+   "total": 26313750.93875056,
+   "saving_pct": 4.7273870379357374,
+   "van_share": 0.3314083755668178
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 331.8007290146326,
+    "van_km": 1.2913974992269535,
+    "site_team": 142826.26408523665,
+    "handling": 1.716720823019584,
+    "collect_kg": 0.6188744751268267,
+    "truck_fill": 0.6530909882835767,
+    "holding": 0.10538868227694057,
+    "stock_days": 39.154079696750074,
+    "inflation": 1.3284357224755912
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 22757441.53044921,
+   "saving_pct": 8.413893976246545,
+   "van_share": 0.3821419045078688
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 323.2253554091368,
+    "van_km": 0.7143696285220449,
+    "site_team": 169103.2680932632,
+    "handling": 4.044891103936713,
+    "collect_kg": 0.5452252657056819,
+    "truck_fill": 0.6338139975045374,
+    "holding": 0.14344226070429805,
+    "stock_days": 24.45548241430295,
+    "inflation": 1.3649054740625792
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 23466410.631549276,
+   "saving_pct": 8.084068067178507,
+   "van_share": 0.4230728194185116
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 544.5752843285543,
+    "van_km": 1.4528047957211478,
+    "site_team": 181985.26748125744,
+    "handling": 3.0260052625731584,
+    "collect_kg": 0.42002374009269705,
+    "truck_fill": 0.5859290127874348,
+    "holding": 0.10800262051063805,
+    "stock_days": 17.023167992760783,
+    "inflation": 1.4431863675561734
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Feira de Santana"
+   ],
+   "total": 24975923.858574472,
+   "saving_pct": 7.477821859414524,
+   "van_share": 0.36845825553480926
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 361.273512778516,
+    "van_km": 1.3761799853609815,
+    "site_team": 290287.91604832833,
+    "handling": 3.4102789388303485,
+    "collect_kg": 0.6630328600194504,
+    "truck_fill": 0.5615255980082157,
+    "holding": 0.2562109646796684,
+    "stock_days": 42.82507791347048,
+    "inflation": 1.306740407495808
+   },
+   "cities": [],
+   "total": 24442330.73298905,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 456.53253943634536,
+    "van_km": 0.814897154490684,
+    "site_team": 209645.35414686817,
+    "handling": 4.2519967601830615,
+    "collect_kg": 0.8262884555803018,
+    "truck_fill": 0.5916526693560383,
+    "holding": 0.10708164081631875,
+    "stock_days": 25.7823622930133,
+    "inflation": 1.3138881434357712
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Feira de Santana"
+   ],
+   "total": 23979406.780344643,
+   "saving_pct": 2.4276542943826085,
+   "van_share": 0.3314083755668178
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 549.7006219081004,
+    "van_km": 0.8152122861040298,
+    "site_team": 155964.8995685504,
+    "handling": 2.7502689947283443,
+    "collect_kg": 0.24262069203643158,
+    "truck_fill": 0.6416732126695002,
+    "holding": 0.22727228437262484,
+    "stock_days": 19.792447198752598,
+    "inflation": 1.4937459946406686
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Feira de Santana"
+   ],
+   "total": 25882327.027653087,
+   "saving_pct": 7.365391387419173,
+   "van_share": 0.36845825553480926
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 319.6674396587394,
+    "van_km": 1.1887838298879165,
+    "site_team": 152549.07158631357,
+    "handling": 1.6352362650266548,
+    "collect_kg": 0.28066625258573175,
+    "truck_fill": 0.49986818017909945,
+    "holding": 0.22739612219163644,
+    "stock_days": 24.744019414025914,
+    "inflation": 1.571644401081001
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 25903487.73895073,
+   "saving_pct": 11.884835226651692,
+   "van_share": 0.4230728194185116
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 388.01652497715315,
+    "van_km": 0.8045272054321861,
+    "site_team": 175106.77611930913,
+    "handling": 2.883438791888368,
+    "collect_kg": 0.8388471842921663,
+    "truck_fill": 0.3020471681738903,
+    "holding": 0.1172327781134507,
+    "stock_days": 31.845060812151385,
+    "inflation": 1.743308400653485
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 29237018.063317493,
+   "saving_pct": 10.338591382654695,
+   "van_share": 0.43096825820218726
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 526.8137815641982,
+    "van_km": 1.26019524622766,
+    "site_team": 108022.70159432692,
+    "handling": 4.3224049849831125,
+    "collect_kg": 0.6783623161675103,
+    "truck_fill": 0.3147686076629178,
+    "holding": 0.19298874520547427,
+    "stock_days": 16.479679661386022,
+    "inflation": 1.6566465491734785
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Feira de Santana"
+   ],
+   "total": 29233918.664106984,
+   "saving_pct": 5.658260737862298,
+   "van_share": 0.36845825553480926
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 479.65855429707074,
+    "van_km": 1.3437024799344424,
+    "site_team": 295312.22296744783,
+    "handling": 2.4354015193694405,
+    "collect_kg": 0.7528183601454577,
+    "truck_fill": 0.36212679066418285,
+    "holding": 0.1275790955872786,
+    "stock_days": 26.711701008274435,
+    "inflation": 1.493516241343681
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Feira de Santana"
+   ],
+   "total": 26908042.503253,
+   "saving_pct": 3.6794708692375666,
+   "van_share": 0.3314083755668178
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 371.45553690924265,
+    "van_km": 1.184626323643134,
+    "site_team": 252676.0068865365,
+    "handling": 2.3393618037501076,
+    "collect_kg": 0.6357972414828541,
+    "truck_fill": 0.41076381289937935,
+    "holding": 0.24693791973075005,
+    "stock_days": 23.71253854856771,
+    "inflation": 1.6549926142443008
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 28901345.480709802,
+   "saving_pct": 6.638309708413981,
+   "van_share": 0.38218191517738065
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 403.7776202213524,
+    "van_km": 1.142592187541098,
+    "site_team": 271803.50685576943,
+    "handling": 3.314320814255062,
+    "collect_kg": 0.3803327158066271,
+    "truck_fill": 0.6907217139229371,
+    "holding": 0.11921108137746883,
+    "stock_days": 24.7477102834966,
+    "inflation": 1.5210262035361317
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 25698091.263634846,
+   "saving_pct": 9.67439573968143,
+   "van_share": 0.3821419045078688
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 307.1751180657425,
+    "van_km": 0.8239304688736205,
+    "site_team": 305801.3930113615,
+    "handling": 4.243350336982729,
+    "collect_kg": 0.6458764779861746,
+    "truck_fill": 0.6558098470424745,
+    "holding": 0.2511046806674111,
+    "stock_days": 23.963534008467636,
+    "inflation": 1.5724031346393934
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 27686023.747046433,
+   "saving_pct": 5.866676878742494,
+   "van_share": 0.3900773539610563
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 385.02059108980137,
+    "van_km": 1.299875546339341,
+    "site_team": 193894.30138800573,
+    "handling": 2.0363517556533264,
+    "collect_kg": 0.8135196257579973,
+    "truck_fill": 0.5606824512866204,
+    "holding": 0.24893574783086247,
+    "stock_days": 31.787937435104794,
+    "inflation": 1.6464873250289727
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 29522964.968442436,
+   "saving_pct": 4.137603070535212,
+   "van_share": 0.38218191517738065
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 411.9683490946743,
+    "van_km": 1.1526344325305946,
+    "site_team": 106892.22124597541,
+    "handling": 3.4427404994844997,
+    "collect_kg": 0.7702225199424642,
+    "truck_fill": 0.5674954856735362,
+    "holding": 0.26063043906584094,
+    "stock_days": 29.88297358968494,
+    "inflation": 1.6992803672812895
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 30424013.997241355,
+   "saving_pct": 4.280994702052066,
+   "van_share": 0.38218191517738065
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 327.0755845427357,
+    "van_km": 1.4005604238257292,
+    "site_team": 190243.30357922125,
+    "handling": 1.818368861005808,
+    "collect_kg": 0.6335331129431407,
+    "truck_fill": 0.4547016722857379,
+    "holding": 0.18567452050654662,
+    "stock_days": 40.56087123643667,
+    "inflation": 1.300331958199942
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "total": 24045496.280010805,
+   "saving_pct": 1.1387236582582672,
+   "van_share": 0.3314083755668178
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 454.23370232824203,
+    "van_km": 1.0310001187371711,
+    "site_team": 232629.86383296468,
+    "handling": 3.2479328322125034,
+    "collect_kg": 0.29389035258954405,
+    "truck_fill": 0.48040692191173506,
+    "holding": 0.2724210980948216,
+    "stock_days": 20.137027357721173,
+    "inflation": 1.2325536338574767
+   },
+   "cities": [
+    "Rio de Janeiro"
+   ],
+   "total": 22946362.354775306,
+   "saving_pct": 0.46983469066843586,
+   "van_share": 0.08954387836756468
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 316.8913241908178,
+    "van_km": 1.0678365625080808,
+    "site_team": 353102.05449673126,
+    "handling": 1.6548291464563298,
+    "collect_kg": 0.8936506593843014,
+    "truck_fill": 0.4912238870095359,
+    "holding": 0.12402805438868539,
+    "stock_days": 27.55618125053193,
+    "inflation": 1.3376590457968769
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 23630600.10460387,
+   "saving_pct": 5.5556407710961375,
+   "van_share": 0.3450920245398773
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 478.53786702369825,
+    "van_km": 1.1332109523724736,
+    "site_team": 167749.187086178,
+    "handling": 2.393979228462044,
+    "collect_kg": 0.8068838111256635,
+    "truck_fill": 0.5948089108202194,
+    "holding": 0.18723700841496815,
+    "stock_days": 27.16533700208455,
+    "inflation": 1.6220910879104826
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 28384085.96028184,
+   "saving_pct": 6.4494425747915525,
+   "van_share": 0.3821419045078688
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 542.6836572389477,
+    "van_km": 0.763674105301395,
+    "site_team": 132952.57643658062,
+    "handling": 2.7681434493830315,
+    "collect_kg": 0.5554003556192878,
+    "truck_fill": 0.2821339361230888,
+    "holding": 0.11069792247143909,
+    "stock_days": 21.583867547429453,
+    "inflation": 1.4334865826865015
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Feira de Santana"
+   ],
+   "total": 25383779.417205714,
+   "saving_pct": 5.330658297701751,
+   "van_share": 0.36845825553480926
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 484.8204802820912,
+    "van_km": 1.1879314515168602,
+    "site_team": 97885.1057714732,
+    "handling": 1.6575449872363894,
+    "collect_kg": 0.516420808303901,
+    "truck_fill": 0.6436827940022976,
+    "holding": 0.2829994235215182,
+    "stock_days": 25.95316284928807,
+    "inflation": 1.7025198002819537
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 29547414.195239022,
+   "saving_pct": 7.2158030856900535,
+   "van_share": 0.3821419045078688
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 532.2810770911573,
+    "van_km": 1.0252912110271628,
+    "site_team": 291439.7536592766,
+    "handling": 2.778698212438775,
+    "collect_kg": 0.3075039085713127,
+    "truck_fill": 0.5088390798403573,
+    "holding": 0.11728446245526283,
+    "stock_days": 34.90059473825097,
+    "inflation": 1.660576209694715
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Feira de Santana"
+   ],
+   "total": 28593141.860338397,
+   "saving_pct": 7.944493545994414,
+   "van_share": 0.36845825553480926
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 528.8514857401967,
+    "van_km": 1.0584199880158138,
+    "site_team": 121693.89579457341,
+    "handling": 4.658720298728426,
+    "collect_kg": 0.8092589442149831,
+    "truck_fill": 0.6854245981118436,
+    "holding": 0.2187957698605526,
+    "stock_days": 35.20210662420326,
+    "inflation": 1.426683103892882
+   },
+   "cities": [],
+   "total": 26685836.051663585,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 345.78399438910094,
+    "van_km": 0.9333720102052521,
+    "site_team": 284577.2656202118,
+    "handling": 2.63744272015897,
+    "collect_kg": 0.6841105357332202,
+    "truck_fill": 0.4759716441215922,
+    "holding": 0.18979921834913444,
+    "stock_days": 44.02883707340054,
+    "inflation": 1.3155158666800302
+   },
+   "cities": [],
+   "total": 24606474.02762065,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 421.79019844906657,
+    "van_km": 0.8277717125148838,
+    "site_team": 343113.382256072,
+    "handling": 3.2101679419801448,
+    "collect_kg": 0.4323762109478786,
+    "truck_fill": 0.32574413194020524,
+    "holding": 0.21882013986170695,
+    "stock_days": 26.968767765621344,
+    "inflation": 1.2946385016755746
+   },
+   "cities": [],
+   "total": 24215966.88684115,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 308.0934380441619,
+    "van_km": 1.013042079932619,
+    "site_team": 247455.47514885972,
+    "handling": 3.3158878730976085,
+    "collect_kg": 0.8300194231839486,
+    "truck_fill": 0.6602283261097417,
+    "holding": 0.28725948721823025,
+    "stock_days": 38.990779488422476,
+    "inflation": 1.482664746846356
+   },
+   "cities": [],
+   "total": 27732962.033377986,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 430.9487795188579,
+    "van_km": 1.0178520479409825,
+    "site_team": 197876.82394192362,
+    "handling": 1.6455288602716682,
+    "collect_kg": 0.7591757296690409,
+    "truck_fill": 0.36070913837433516,
+    "holding": 0.1058678087787445,
+    "stock_days": 28.994380585709493,
+    "inflation": 1.6115657442395899
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 27015103.43317043,
+   "saving_pct": 10.379923206968932,
+   "van_share": 0.4192317951453721
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 409.00794752638967,
+    "van_km": 0.9913066297941098,
+    "site_team": 267802.3140919554,
+    "handling": 2.0699916439241326,
+    "collect_kg": 0.20793231496266537,
+    "truck_fill": 0.5165903566620755,
+    "holding": 0.20609010722091958,
+    "stock_days": 40.974615144178024,
+    "inflation": 1.4495351565145875
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 26459689.764266696,
+   "saving_pct": 2.410588464771213,
+   "van_share": 0.3450920245398773
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 496.5288249038211,
+    "van_km": 0.7143406814427682,
+    "site_team": 97365.01952034645,
+    "handling": 3.5949790656617955,
+    "collect_kg": 0.35836776089888056,
+    "truck_fill": 0.2802694645784773,
+    "holding": 0.12554991350472455,
+    "stock_days": 26.24229219276909,
+    "inflation": 1.4072908208421022
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Feira de Santana"
+   ],
+   "total": 25124360.762869492,
+   "saving_pct": 4.553969710001471,
+   "van_share": 0.3314083755668178
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 440.9481223446304,
+    "van_km": 1.4100762386886916,
+    "site_team": 188732.9437221745,
+    "handling": 2.1445483145917414,
+    "collect_kg": 0.6046211734448292,
+    "truck_fill": 0.25097100018076757,
+    "holding": 0.17696367327082224,
+    "stock_days": 24.51710662794702,
+    "inflation": 1.4342547842239537
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "total": 26159722.574290626,
+   "saving_pct": 2.489017766050017,
+   "van_share": 0.3314083755668178
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 312.70025774149104,
+    "van_km": 1.1433735088941863,
+    "site_team": 258525.2829385123,
+    "handling": 4.123129137363459,
+    "collect_kg": 0.8702175749932468,
+    "truck_fill": 0.40963417998116036,
+    "holding": 0.23125803530030728,
+    "stock_days": 28.26126655093077,
+    "inflation": 1.3417838509840845
+   },
+   "cities": [
+    "Rio de Janeiro"
+   ],
+   "total": 25083191.04822762,
+   "saving_pct": 0.058254595537121645,
+   "van_share": 0.08954387836756468
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 522.3238038209934,
+    "van_km": 1.2967251058525293,
+    "site_team": 344553.0023553802,
+    "handling": 4.375397092041572,
+    "collect_kg": 0.842227610208877,
+    "truck_fill": 0.3076215607535515,
+    "holding": 0.10314290714505102,
+    "stock_days": 20.957616884079783,
+    "inflation": 1.4475257193421536
+   },
+   "cities": [
+    "Rio de Janeiro",
+    "Feira de Santana"
+   ],
+   "total": 26883875.911686398,
+   "saving_pct": 0.708448332087408,
+   "van_share": 0.08954387836756468
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 471.9107539310167,
+    "van_km": 1.0507689466821875,
+    "site_team": 228603.49563423818,
+    "handling": 4.163472394112253,
+    "collect_kg": 0.2494224053775566,
+    "truck_fill": 0.5552350981014749,
+    "holding": 0.10974573167615494,
+    "stock_days": 22.459455947626083,
+    "inflation": 1.6139359932236772
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 27084707.32280098,
+   "saving_pct": 10.280975226926481,
+   "van_share": 0.3821419045078688
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 470.7670649762724,
+    "van_km": 1.0242291917255468,
+    "site_team": 169530.57213699544,
+    "handling": 4.3983771670160685,
+    "collect_kg": 0.39232737226424547,
+    "truck_fill": 0.26404510668620945,
+    "holding": 0.14945345812371386,
+    "stock_days": 15.635801452214094,
+    "inflation": 1.6613761744837028
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 28517472.557771638,
+   "saving_pct": 8.23231866134747,
+   "van_share": 0.3821419045078688
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 330.5674594105652,
+    "van_km": 1.4791760328956438,
+    "site_team": 147505.59532667708,
+    "handling": 2.5712499524918,
+    "collect_kg": 0.6096346003787414,
+    "truck_fill": 0.38869364817287133,
+    "holding": 0.17585877706028488,
+    "stock_days": 18.12630581644667,
+    "inflation": 1.435156038291397
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 24601678.103758566,
+   "saving_pct": 8.354253403892741,
+   "van_share": 0.3821419045078688
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 306.30823497197144,
+    "van_km": 0.8791735379367926,
+    "site_team": 335556.98898031213,
+    "handling": 2.482717659154769,
+    "collect_kg": 0.3896288414884703,
+    "truck_fill": 0.5556680978995756,
+    "holding": 0.27658065424976097,
+    "stock_days": 23.87533032445342,
+    "inflation": 1.4283192247333096
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 25298892.26141093,
+   "saving_pct": 5.305898361387906,
+   "van_share": 0.38218191517738065
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 478.6680886773795,
+    "van_km": 1.3337167804029404,
+    "site_team": 255724.35630914202,
+    "handling": 2.1264909233573124,
+    "collect_kg": 0.32651472416685023,
+    "truck_fill": 0.5910787089947191,
+    "holding": 0.2413659479021428,
+    "stock_days": 41.888367730754666,
+    "inflation": 1.6448017346751809
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "total": 30560662.301397614,
+   "saving_pct": 0.6664604457961021,
+   "van_share": 0.3314083755668178
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 405.30416399215943,
+    "van_km": 0.806619577850817,
+    "site_team": 330427.45853604155,
+    "handling": 3.9344009524907286,
+    "collect_kg": 0.6034627716109502,
+    "truck_fill": 0.55684115046578,
+    "holding": 0.1770289981310907,
+    "stock_days": 25.29840393179722,
+    "inflation": 1.535151610454284
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 27219709.83977811,
+   "saving_pct": 5.206420446677374,
+   "van_share": 0.38218191517738065
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 420.6868091447461,
+    "van_km": 1.2671758053291358,
+    "site_team": 342745.1491509562,
+    "handling": 4.465531918832962,
+    "collect_kg": 0.4712293058235492,
+    "truck_fill": 0.41761449314028787,
+    "holding": 0.2853664538101978,
+    "stock_days": 26.838657278519122,
+    "inflation": 1.6557682276807708
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "total": 30649706.338953376,
+   "saving_pct": 1.0368575071644015,
+   "van_share": 0.3314083755668178
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 323.1854774260831,
+    "van_km": 1.0608863334055678,
+    "site_team": 229384.44067784902,
+    "handling": 4.330933689277653,
+    "collect_kg": 0.8143271060914998,
+    "truck_fill": 0.3186966521553031,
+    "holding": 0.22343116387379353,
+    "stock_days": 33.87418734246302,
+    "inflation": 1.307708908200412
+   },
+   "cities": [],
+   "total": 24460446.354424857,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 508.3929894916788,
+    "van_km": 1.1427709025922266,
+    "site_team": 349663.43197569,
+    "handling": 2.1520894934441412,
+    "collect_kg": 0.5674790717616929,
+    "truck_fill": 0.395553278047458,
+    "holding": 0.22849501345701886,
+    "stock_days": 33.24223911843364,
+    "inflation": 1.5013426232343403
+   },
+   "cities": [
+    "Rio de Janeiro"
+   ],
+   "total": 28067392.82206787,
+   "saving_pct": 0.05318410872724444,
+   "van_share": 0.08954387836756468
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 381.2140720031123,
+    "van_km": 1.1031546423637981,
+    "site_team": 190509.0884876494,
+    "handling": 4.617730343945098,
+    "collect_kg": 0.523066345572835,
+    "truck_fill": 0.46385510184063394,
+    "holding": 0.1517118024626778,
+    "stock_days": 22.615056191073432,
+    "inflation": 1.738208387635207
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Belo Horizonte",
+    "Salvador"
+   ],
+   "total": 29079569.369985297,
+   "saving_pct": 10.559785094901253,
+   "van_share": 0.4230728194185116
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 378.5010542753632,
+    "van_km": 1.3946733161991578,
+    "site_team": 250589.72548566596,
+    "handling": 4.931818893565346,
+    "collect_kg": 0.31485220835358907,
+    "truck_fill": 0.6737082642724779,
+    "holding": 0.25449394469926195,
+    "stock_days": 32.04036599294003,
+    "inflation": 1.6067369977682213
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "total": 29569450.29720743,
+   "saving_pct": 1.6113138394975635,
+   "van_share": 0.3314083755668178
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 480.60904474573795,
+    "van_km": 1.0587074321802268,
+    "site_team": 261309.10309772342,
+    "handling": 2.299960202056492,
+    "collect_kg": 0.21495210859973532,
+    "truck_fill": 0.5544275808268798,
+    "holding": 0.19489140450932346,
+    "stock_days": 42.166967695542354,
+    "inflation": 1.3680693796406844
+   },
+   "cities": [],
+   "total": 25589477.48997349,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 504.4902852690218,
+    "van_km": 1.4890619104323186,
+    "site_team": 332482.3718819472,
+    "handling": 4.875419424243994,
+    "collect_kg": 0.31134618311898293,
+    "truck_fill": 0.3242859389508879,
+    "holding": 0.145661273181576,
+    "stock_days": 25.844487746075966,
+    "inflation": 1.2883183909457863
+   },
+   "cities": [],
+   "total": 24097750.417953774,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 337.6727327307656,
+    "van_km": 0.7147816217997913,
+    "site_team": 341988.0189113355,
+    "handling": 2.7637848919903516,
+    "collect_kg": 0.6382219569333512,
+    "truck_fill": 0.4545409546605901,
+    "holding": 0.24861024494714734,
+    "stock_days": 39.183985789417875,
+    "inflation": 1.4318931135691373
+   },
+   "cities": [
+    "S\u00e3o Paulo"
+   ],
+   "total": 26698268.66995449,
+   "saving_pct": 0.3174353374613359,
+   "van_share": 0.27895438783675647
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 433.831314645357,
+    "van_km": 0.7779934099831438,
+    "site_team": 167078.62910800724,
+    "handling": 2.279656580355903,
+    "collect_kg": 0.4159914173452953,
+    "truck_fill": 0.3960034764212762,
+    "holding": 0.21500089394741767,
+    "stock_days": 24.983100218537675,
+    "inflation": 1.4017773546683785
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 24951219.61710242,
+   "saving_pct": 4.838902217915997,
+   "van_share": 0.3450920245398773
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 507.8210688461842,
+    "van_km": 0.709714426104745,
+    "site_team": 91420.1144729616,
+    "handling": 1.699908218570275,
+    "collect_kg": 0.8058816429337345,
+    "truck_fill": 0.535183023610877,
+    "holding": 0.2455926418398546,
+    "stock_days": 43.73066281549643,
+    "inflation": 1.3433680097533052
+   },
+   "cities": [],
+   "total": 25127443.065322734,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 530.0000406053105,
+    "van_km": 0.8940802850217286,
+    "site_team": 230093.74600680082,
+    "handling": 3.8837457712345547,
+    "collect_kg": 0.7580811598603576,
+    "truck_fill": 0.361649988387623,
+    "holding": 0.19540482201398185,
+    "stock_days": 16.36772208629407,
+    "inflation": 1.3808612274859624
+   },
+   "cities": [
+    "Rio de Janeiro",
+    "Feira de Santana"
+   ],
+   "total": 25519744.168770194,
+   "saving_pct": 1.1963507436761112,
+   "van_share": 0.08954387836756468
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 545.2419139922632,
+    "van_km": 1.4240826676243263,
+    "site_team": 247164.4520380015,
+    "handling": 4.252727086617593,
+    "collect_kg": 0.8315473618150904,
+    "truck_fill": 0.3993347797742436,
+    "holding": 0.2961000949542071,
+    "stock_days": 28.45586728847821,
+    "inflation": 1.3116558750952043
+   },
+   "cities": [],
+   "total": 24534273.619336292,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 432.51856664979186,
+    "van_km": 1.17491412647402,
+    "site_team": 277065.3365249365,
+    "handling": 3.8483352487502,
+    "collect_kg": 0.2290116046907321,
+    "truck_fill": 0.5375700136474357,
+    "holding": 0.2843249939825813,
+    "stock_days": 35.10318651514913,
+    "inflation": 1.7496520165054754
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro"
+   ],
+   "total": 32225524.358029723,
+   "saving_pct": 1.5320230124883372,
+   "van_share": 0.36849826620432113
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 427.876922731148,
+    "van_km": 1.3481668051066897,
+    "site_team": 127873.5620101802,
+    "handling": 4.6343945260512704,
+    "collect_kg": 0.5055066273101796,
+    "truck_fill": 0.6445012001150381,
+    "holding": 0.16416569419555835,
+    "stock_days": 33.72960898853678,
+    "inflation": 1.6806397584078876
+   },
+   "cities": [
+    "S\u00e3o Paulo",
+    "Rio de Janeiro",
+    "Salvador"
+   ],
+   "total": 29512823.57585347,
+   "saving_pct": 6.117891950827503,
+   "van_share": 0.3450920245398773
+  },
+  {
+   "volume": 10,
+   "change": {
+    "van_day": 477.83923283882666,
+    "van_km": 1.1959431519975046,
+    "site_team": 352074.67698162224,
+    "handling": 1.8079884073495962,
+    "collect_kg": 0.2713966953909819,
+    "truck_fill": 0.4982111380384307,
+    "holding": 0.2909380245236002,
+    "stock_days": 35.59432492484361,
+    "inflation": 1.392539717382676
+   },
+   "cities": [],
+   "total": 26047190.502295427,
+   "saving_pct": 0.0,
+   "van_share": 0.0
+  }
+ ],
+ "ranges": {
+  "van_day": [
+   300,
+   550
+  ],
+  "van_km": [
+   0.7,
+   1.5
+  ],
+  "site_team": [
+   90000,
+   360000
+  ],
+  "handling": [
+   1.5,
+   5.0
+  ],
+  "collect_kg": [
+   0.2,
+   0.9
+  ],
+  "truck_fill": [
+   0.25,
+   0.7
+  ],
+  "holding": [
+   0.1,
+   0.3
+  ],
+  "stock_days": [
+   15,
+   45
+  ],
+  "inflation": [
+   1.2264,
+   1.7629499999999998
+  ]
+ }
+}
